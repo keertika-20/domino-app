@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?><note xmlns="http://www.lotus.com/dxl" class="form" maintenanceversion="1.6" replicaid="8625866C004C8F85" version="11.0">
+<noteinfo noteid="d5e" sequence="7" unid="33F5675B208EDD348625757B0073B060">
+<created><datetime dst="true">20090316T160337,92-05</datetime></created>
+<modified><datetime dst="true">20251029T025520,10-05</datetime></modified>
+<revised><datetime dst="true">20251029T025520,09-05</datetime></revised>
+<lastaccessed><datetime dst="true">20251029T025520,10-05</datetime></lastaccessed>
+<addedtofile><datetime>20210129T075701,53-06</datetime></addedtofile></noteinfo>
+<updatedby><name>CN=Ezequiel X. Cabrera/OU=IS/OU=LTD/O=Sprint/C=US</name><name>CN=J. Michael Parman/OU=IS/OU=LTD/O=Sprint/C=US</name><name>CN=James M. Parman/O=Embarq</name><name>CN=Rajani Kumar/O=Embarq</name><name>CN=James M. Parman/O=Embarq</name><name>CN=Keertika Kulkarni/O=Embarq</name></updatedby>
+<wassignedby><name>CN=Keertika Kulkarni/O=Embarq</name></wassignedby>
+<item name="$TITLE"><text>right_corner1.gif</text></item>
+<item name="$ImagesWide" sign="true"><number>1</number></item>
+<item name="$ImagesHigh" sign="true"><number>1</number></item>
+<item name="$ImagesColorize" sign="true"><number>0</number></item>
+
+<item name="$ImageNames" sign="true"><text>right_corner1.gif</text></item>
+<item name="$DesignerVersion" sign="true"><text>5</text></item>
+<item name="$EditFilePath" sign="true"><text>C:\Users\ab29052\AppData\Local\Temp\2\notesE74D11\~right_corner1.gif</text></item>
+<item name="$Flags"><text>34CiQ$</text></item></note>

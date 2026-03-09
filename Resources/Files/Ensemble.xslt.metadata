@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?><note xmlns="http://www.lotus.com/dxl" class="form" maintenanceversion="1.6" replicaid="8625866C004C8F85" version="11.0">
+<noteinfo noteid="16d2" sequence="10" unid="D30B4D2DCF708D0D86257C940053BCCE">
+<created><datetime>20140307T091438,22-06</datetime></created>
+<modified><datetime dst="true">20251029T025520,99-05</datetime></modified>
+<revised><datetime dst="true">20251029T025520,98-05</datetime></revised>
+<lastaccessed><datetime dst="true">20251029T025520,99-05</datetime></lastaccessed>
+<addedtofile><datetime>20210129T075713,21-06</datetime></addedtofile></noteinfo>
+<updatedby><name>CN=James M. Parman/O=Embarq</name><name>CN=Keertika Kulkarni/O=Embarq</name></updatedby>
+<wassignedby><name>CN=Keertika Kulkarni/O=Embarq</name></wassignedby>
+<item name="$Flags"><text>345CgQ</text></item>
+
+
+<item name="$FileNames" sign="true"><text>test1a.xlst</text></item>
+<item name="$TITLE" sign="true"><text>Ensemble.xslt</text></item>
+<item name="$DesignerVersion" sign="true"><text>8.5.3</text></item>
+<item name="$MimeCharSet" sign="true"><text>UTF-8</text></item></note>

@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='utf-8'?>
+<note class='view' xmlns='http://www.lotus.com/dxl' version='11.0' maintenanceversion='1.6'
+ replicaid='8625866C004C8F85'>
+<noteinfo noteid='b9e' unid='2B242304BC9BD98D86257A25004724B7' sequence='28'>
+<created><datetime dst='true'>20120622T075704,55-05</datetime></created>
+<modified><datetime dst='true'>20251029T025518,00-05</datetime></modified>
+<revised><datetime dst='true'>20251029T025517,99-05</datetime></revised>
+<lastaccessed><datetime dst='true'>20251029T025518,00-05</datetime></lastaccessed>
+<addedtofile><datetime>20210129T075659,29-06</datetime></addedtofile></noteinfo>
+<updatedby><name>CN=James M. Parman/O=Embarq</name><name>CN=Keertika Kulkarni/O=Embarq</name></updatedby>
+<wassignedby><name>CN=Keertika Kulkarni/O=Embarq</name></wassignedby>
+<item name='$FormulaClass' sign='true'><text>1</text></item>
+<item name='$TITLE' sign='true'><text>(ProjectManagerEmail)</text></item>
+<item name='$Index' sign='true'><text>/O</text></item>
+<item name='$Formula' summary='true' sign='true'><formula compiled='true'>
+ugACABwABwBQTUVtYWlsAAUABwBQTUVtYWlsAAMAAgAYAAYAUE1OYW1lBQAGAFBNTmFtZQMABQA2
+ADIABAAHAAYAEAAJAFBNRW1haWxQTU5hbWVTZWNvbmRhcnlQTUVtYWlsJENvbmZsaWN0BAAEAAAA
+NAAFAAQAZm9ybQEADgBQcm9qZWN0TWFuYWdlcgoCBQAJACRDb25mbGljdABZARwCAwAHABYAEAAJ
+TDFTMlMzUzRTNVM3UzhT
+</formula></item>
+<item name='$Collation' summary='true'>
+<rawitemdata type='2'>
+IQACAABEAGYAAAAHAABmAAcABgBQTUVtYWlsUE1OYW1l
+</rawitemdata></item>
+<item name='$ViewFormat' summary='true' sign='true'>
+<rawitemdata type='5'>
+AQADAA0ACgoAAFZDgQAHAD8AHgAAAOAAAQAACgAAAAAAAAAAAAICAAAAVkOBAAYAPgAaAAAA5AAB
+AAAKAAAAAAAAAAAAAgIAAABWQ4AAEABLAAAAAADgAAEAAAoAAAAAAAAAAAACAgAAAFBNRW1haWxQ
+TSBFbWFpbFs8aW1nIHNyYz0iL2ljb25zL2VjYmxhbmsuZ2lmIiBoZWlnaHQ9IjEiIHdpZHRoPSIx
+MDAiPl0eAAIAHAAHAFBNRW1haWwABQAHAFBNRW1haWwAAwBQTU5hbWVQTSBOYW1lWzxpbWcgc3Jj
+PSIvaWNvbnMvZWNibGFuay5naWYiIGhlaWdodD0iMSIgd2lkdGg9IjEwMCI+XRoAAgAYAAYAUE1O
+YW1lBQAGAFBNTmFtZQMAU2Vjb25kYXJ5UE1FbWFpbFNlY29uZGFyeSBQTSdzIEVtYWlsWzxpbWcg
+c3JjPSIvaWNvbnMvZWNibGFuay5naWYiIGhlaWdodD0iMSIgd2lkdGg9IjUzNSI+XSYAAQAAAAEB
+AAkBAAAKAQEOCgAAFQCtKwEAAQABAAAAAAAAAAAAV0MBAAAKAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAA//8AAAAAAAAAAAAAAAAAAFdDAQAACgAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAP//AAAAAAAA
+AAAAAAAAAABXQwEAAAoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD//wAAAAAAAAAAAAAAAAAAQgAA
+AAAAAQD///8ABQDg/98AAQAAAAAAAAAAAAAAAAABAP///wABAP///wAAAAEAAAAAAAEAgICAAAEA
+AAAAAAAACAAAAAAAAQA=
+</rawitemdata></item>
+<item name='$Comment' sign='true'><text>This is a lookup view </text></item>
+<item name='$Flags'><text>Y</text></item>
+<item name='$DesignerVersion' sign='true'><text>8.5.3</text></item>
+<item name='$V5ACTIONS' sign='true'>
+<rawitemdata type='1'>
+vRwPAAAAAQABAAAAAAAAAAAAAAAAAAAACAAAAHn/bAABAMDAwAABAAAAAAABAAAAAAABAMDAwAAA
+AB8AAAAAAAAAAAADAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAPz/OgAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAEAAAAAAAAAAAAAAAAAAAC+/yYAAAAFAAAAnQEAAAsAAAAAAAAAQ2F0ZWdvcmlfemUA
+AQBOfL7/KAAAAAUAAACdAQAADgAAAAAAAABfRWRpdCBEb2N1bWVudAIAAgq+/ygAAAAFAAAAnQEA
+AA4AAAAAAAAAU2VuZCBEb2N1X21lbnQDAAMKvv8iAAAABQAAAJ0BAAAIAAAAAAAAAF9Gb3J3YXJk
+BAAECr7/LAAAAAUAAACdAQAAEgAAAAAAAABfTW92ZSBUbyBGb2xkZXIuLi4FAD18vv8uAAAABQAA
+AJ0BAAATAAAAAAAAAF9SZW1vdmUgRnJvbSBGb2xkZXJkBgA+fA==
+</rawitemdata></item>
+<item name='$ACTIONS' sign='true'>
+<rawitemdata type='1'>
+vRwPAAAAAQABAAAAAAAAAAAAAAAAAAAACAAAAL7/JgAAAAUAAACdAQAACwAAAAAAAABDYXRlZ29y
+aV96ZQABAE58vv8oAAAABQAAAJ0BAAAOAAAAAAAAAF9FZGl0IERvY3VtZW50AgACCr7/KAAAAAUA
+AACdAQAADgAAAAAAAABTZW5kIERvY3VfbWVudAMAAwq+/yIAAAAFAAAAnQEAAAgAAAAAAAAAX0Zv
+cndhcmQEAAQKvv8sAAAABQAAAJ0BAAASAAAAAAAAAF9Nb3ZlIFRvIEZvbGRlci4uLgUAPXy+/y4A
+AAAFAAAAnQEAABMAAAAAAAAAX1JlbW92ZSBGcm9tIEZvbGRlcmUGAD58
+</rawitemdata></item></note>
+

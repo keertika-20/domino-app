@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xp:view xmlns:xp="http://www.ibm.com/xsp/core"
+	xmlns:xe="http://www.ibm.com/xsp/coreex">
+
+	<xp:button value="Send" id="button1">
+		<xp:eventHandler event="onclick" submit="true"
+			refreshMode="complete">
+			<xp:this.action><![CDATA[#{javascript:var dialog1=getComponent("dialog1");
+dialog1.show()}]]></xp:this.action>
+		</xp:eventHandler></xp:button>
+	<xp:br></xp:br>
+	<xp:br></xp:br>
+	<xe:dialog id="dialog1">
+		<xp:br></xp:br>
+		<xp:br></xp:br>
+		<xp:label value="New Document Warning" id="label1" style="font-size:11pt;font-weight:bold"></xp:label>
+		<xp:br></xp:br>
+		<xp:br></xp:br>
+		<xp:inputTextarea id="msg" style="width:553.0px"></xp:inputTextarea>
+		<xp:br></xp:br>
+		<xp:br></xp:br>
+		<xp:button value="Ok" id="button2">
+			<xp:eventHandler event="onclick" submit="true"
+				refreshMode="complete">
+				<xp:this.action><![CDATA[#{javascript:var Receiver = "kkeertik@in.ibm.com"
+var DocUNID = main.getDocument().getUniversalID()
+var mailDoc:NotesDocument = database.createDocument()
+mailDoc.appendItemValue("Form","Memo");
+mailDoc.appendItemValue("SendTo",Receiver);
+mailDoc.appendItemValue("Subject","<Subject>");
+var rtItem = mailDoc.createRichTextItem("Body");
+rtItem.appendText(facesContext.getExternalContext().getRequest().getRequestURL().toString()+"#content=main&action=readDocument&documentId="+DocUNID);
+mailDoc.send()
+}]]></xp:this.action>
+			</xp:eventHandler></xp:button>
+		<xp:br></xp:br></xe:dialog>
+</xp:view>

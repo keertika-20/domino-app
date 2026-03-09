@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?><note xmlns="http://www.lotus.com/dxl" class="form" maintenanceversion="1.6" replicaid="8625866C004C8F85" version="11.0">
+<noteinfo noteid="da2" sequence="7" unid="3EA5AEE4C338ABCD8625766C0071C872">
+<created><datetime>20091112T144248,82-06</datetime></created>
+<modified><datetime dst="true">20251029T025217,83-05</datetime></modified>
+<revised><datetime dst="true">20251029T025217,82-05</datetime></revised>
+<lastaccessed><datetime dst="true">20251029T025217,83-05</datetime></lastaccessed>
+<addedtofile><datetime>20210129T075701,87-06</datetime></addedtofile></noteinfo>
+<updatedby><name>CN=J. Michael Parman/OU=IS/OU=LTD/O=Sprint/C=US</name><name>CN=James M. Parman/O=Embarq</name><name>CN=Rajani Kumar/O=Embarq</name><name>CN=James M. Parman/O=Embarq</name><name>CN=Keertika Kulkarni/O=Embarq</name></updatedby>
+<wassignedby><name>CN=Keertika Kulkarni/O=Embarq</name></wassignedby>
+<item name="$TITLE"><text>left_corner2.gif</text></item>
+<item name="$Flags"><text>34CiQ</text></item>
+<item name="$ImagesWide" sign="true"><number>1</number></item>
+<item name="$ImagesHigh" sign="true"><number>1</number></item>
+<item name="$ImagesColorize" sign="true"><number>0</number></item>
+
+<item name="$ImageNames" sign="true"><text>left_corner2.gif</text></item>
+<item name="$DesignerVersion" sign="true"><text>5</text></item></note>

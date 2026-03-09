@@ -1,0 +1,167 @@
+<?xml version='1.0' encoding='utf-8'?>
+<note class='form' xmlns='http://www.lotus.com/dxl' version='11.0' maintenanceversion='1.6'
+ replicaid='8625866C004C8F85'>
+<noteinfo noteid='c9a' unid='F10682FBB87CCD338625757B006F55E1' sequence='59'>
+<created><datetime dst='true'>20090316T151604,81-05</datetime></created>
+<modified><datetime dst='true'>20210505T101850,90-05</datetime></modified>
+<revised><datetime dst='true'>20210505T101850,89-05</datetime></revised>
+<lastaccessed><datetime dst='true'>20210505T101850,90-05</datetime></lastaccessed>
+<addedtofile><datetime>20210129T075700,55-06</datetime></addedtofile></noteinfo>
+<updatedby><name>CN=James M. Parman/O=Embarq</name><name>CN=Keertika Kulkarni/O=Embarq</name></updatedby>
+<wassignedby><name>CN=Keertika Kulkarni/O=Embarq</name></wassignedby>
+<item name='ArchiveDate' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='CLODate' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='nwopendt' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='nwinsedt' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='nwclosdt' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='nwcncldt' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='OriginalModTime' sign='true'><datetime dst='true'>20100915T113052,98-05</datetime></item>
+<item name='SkillAssignDate1' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='SkillAssignDate2' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='SkillAssignDate3' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='SkillAssignDate4' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='SkillAssignDate5' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='SkillAssignDate6' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='SkillAssignDate7' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='SkillAssignDate8' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='SkillAssignDate9' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='SkillAssignDate10' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='$HTMLCode' sign='true'>
+<rawitemdata type='1'>
+X/8QAAIADwAHAAAAAAAAAA==
+</rawitemdata></item>
+<item name='$TITLE'><text>HiddenFields</text></item>
+<item name='$Info' sign='true'>
+<rawitemdata type='1'>
+hhgBAIAAAAAAgAAAAQABAP///wAQAAAA
+</rawitemdata></item>
+<item name='$Flags'><text>CUAx3</text></item>
+<item name='$DesignerVersion' sign='true'><text>8.5.2</text></item>
+<item name='UNID' placeholder='true'>
+<rawitemdata type='0'>
+</rawitemdata></item>
+<item name='Date' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='udocid' placeholder='true'>
+<rawitemdata type='0'>
+</rawitemdata></item>
+<item name='SaveOptions' placeholder='true'>
+<rawitemdata type='0'>
+</rawitemdata></item>
+<item name='ComplexReminder' placeholder='true'>
+<rawitemdata type='0'>
+</rawitemdata></item>
+<item name='TotalLineItems' placeholder='true'>
+<rawitemdata type='0'>
+</rawitemdata></item>
+<item name='SaveExitContinue' placeholder='true'>
+<rawitemdata type='0'>
+</rawitemdata></item>
+<item name='$Fields'><textlist><text>SaveExitContinue</text><text>TotalLineItems</text><text
+>ComplexReminder</text><text>SaveOptions</text><text>udocid</text><text>date</text><text
+>UNID</text></textlist></item>
+<item name='$$ScriptName' summary='false' sign='true'><text>HiddenFields</text></item>
+<item name='$Body' sign='true'>
+<rawitemdata type='1'>
+gQKC/1oAAQAAAAAAAAAAAKAFAACgBQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAADBhAAAAAJSEoAUMAKAFDAAAAAAAAQAAAAQAAACDBAEA3QYAAIX/hf8WAAEEAghIaWRk
+ZW4gRmllbGRzOtIIAQD/AAAA3gYAAIX/gQKC/1oAAgAAAAAAAAAAAKAFAACgBQAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADBrAAAAAJSEoAUMAKAFDAAAAAAAAQAAAAQA
+AAC7/yAAAgATAKJoo2MUABIAAAAQAAAAAAAAAAAA8D8DAIMEAgCF/wgAAQAACt0GAACK//7/UAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAiv9AAIgBAAUAMAIAAAAAAAACAQAKCBgAAAAAAAAABAAAAAAAGAAA
+AAoAkABWAQMABwAMAAUACTJTM1MAVU5JRGIOAQCEAAAAAAAAAAAA3gYAAIr/3QYAAIX/hf8IAAEA
+CgrSCAEAAACAAN4GAACF/90GAACK//7/VAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAyAAgAAAAAAAQECAgEBAQEHBAIAAAAAAAAAAAAAAAAAIC8vOor/MgCAAAAE
+ADAAAAgAAAEAAgEACggKAAAAAAAAAAQAAAAAAAoAAAAIAGkAAwBkYXRl3gYAAIr/3QYAAIX/hf8I
+AAEACgjSCAEAAACAAN4GAACF/90GAACK//7/UAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAiv9CAIgBAAUA
+MAAACAAAAAACAQAKCBgAAAAAAAAABgAAAAAAGAAAAAoAkABWAQMABwAMAAUACTJTM1MAdWRvY2lk
+Yg4BAIQAAAAAAAAAAADeBgAAiv/dBgAAhf+F/wgAAQAKCtIIAQAAAIAA3gYAAIX/3QYAAIr//v9U
+AAAAAQAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAuLCQAiv80AIABAAMAMAABAAAAAAACAQAKCAoAAAAAAAAABgAA
+AAAACgAAAAgA4wADAEhpZGVJdN4GAACK/90GAACF/4X/CAABAAoK0ggBAAAAgADeBgAAhf/dBgAA
+iv/+/1AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIr/ogGAAQAFADACAAAAAAAAAgEACgh2AQAAAAAAAAgA
+AAAAAHYBAAAeAQUACABVc2VyUm9sZQEABgBSZWFkZXIKAq8A/gAOAAEAAwBZZXMArgDwAAUACABV
+c2VyUm9sZQEABQBTYWxlcwAKAgUABgBTdGF0dXMBAAAACwIFAAYAU3RhdHVzAQARAFJldHVybmVk
+IHRvIFNhbGVzAAsCHAIFAAYAU3RhdHVzAQAJAENhbmNlbGxlZAALAhwCBAAcAgQArwB+AA4AAQAD
+AFllcwCuAHAABQAIAFVzZXJSb2xlAQADAEdTTQAKAgUABgBTdGF0dXMBAAAACwIFAAYAU3RhdHVz
+AQARAFJldHVybmVkIHRvIFNhbGVzAAsCHAIEABwCBACvABwADgABAAMAWWVzAK4ADgABAAIATm+u
+AAQAtQcDAAcAVgBPAAkxUzNTNFMxMFMxMVMxMlMxM1MxNVMxNlMxN1MxOFMxOVMyMFMyMVMyMlMy
+M1MyNFMzMlMzM1MzNFMzNVMzN1MzOFMzOVM0MFM0MVM0MlMARWRpdEhpZGViDgEAhAAAAAAAAAAA
+AN4GAACK/90GAACF/4X/CAABAAoI0ggBAAAAgADeBgAAhf/dBgAAiv/+/1AAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAIr/PgCIAQAFADACAAAAAAAAAgEACggOAAAAAAAAAAsAAAAAAA4AAAAMAAEAAQAxAAMA
+U2F2ZU9wdGlvbnMAYg4BAIQAAAAAAAAAAADeBgAAiv+F/wgAAQAACt0GAACK//7/UAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAiv9QAIgBAAUAMAIAAAAAAAACAQAACBwAAAAAAAAADwAAAAAAHAAAABoABQAP
+AENvbXBsZXhSZW1pbmRlcgADAENvbXBsZXhSZW1pbmRlcgBiDgEAhAAAAAAAAAAAAN4GAACK/90G
+AACF/4X/CAABAAoI0ggBAAAAgADeBgAAhf+BAoL/WgADAAAAAAAAAAAAoAUAAKAFCADQAqAFcAhA
+CxAO4BCwE4AWAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAkAAAAAlISgBQoAoAUKAAAAZAABAAAA
+BAAAAIMEAwC8BgIAAwCF/wgAAQAACt0GAACK//7/UAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAiv9MAIAA
+AAUAMAIAAAAAAAACAQAKCBoAAAAAAAAADgAAAAAAGgAAABgABQAOAFRvdGFsTGluZUl0ZW1zAwBU
+b3RhbExpbmVJdGVtc2IOAQCEAAAAAAAAAAAA3gYAAIr/hf8IAAEAAArdBgAAiv/+/1AAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAIr/UACIAQAFADACAAAAAAAAAgEAAAgcAAAAAAAAABAAAAAAABwAAAAaAAUA
+EABTYXZlRXhpdENvbnRpbnVlAwBTYXZlRXhpdENvbnRpbnVlYg4BAIQAAAAAAAAAAADeBgAAiv+F
+/wgAAQAACt0GAACK//7/UAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAiv88AIABAAUAMAIAAAAAAAACAQAA
+CBIAAAAAAAAABgAAAAAAEgAAABAABQAGAERvY1VSTAMARG9jVVJMYg4BAIQAAAAAAAAAAADeBgAA
+iv+F/wgAAQAACt0GAACK//7/UAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAiv9AAIABAAUAMAIAAAAAAAAC
+AQAACBQAAAAAAAAABwAAAAAAFAAAABIABQAHAExvY2tLZXkAAwBMb2NrS2V5AGIOAQCEAAAAAAAA
+AAAA3gYAAIr/hf8IAAEAAAo=
+</rawitemdata></item></note>
+

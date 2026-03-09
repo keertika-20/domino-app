@@ -1,0 +1,113 @@
+<?xml version='1.0' encoding='utf-8'?>
+<note class='filter' xmlns='http://www.lotus.com/dxl' version='11.0' maintenanceversion='1.6'
+ replicaid='8625866C004C8F85'>
+<noteinfo noteid='1d6' unid='16063FB4647F9F1986257A930056D069' sequence='26'>
+<created><datetime dst='true'>20121010T104814,49-05</datetime></created>
+<modified><datetime dst='true'>20210505T101840,89-05</datetime></modified>
+<revised><datetime dst='true'>20210505T101840,88-05</datetime></revised>
+<lastaccessed><datetime dst='true'>20210505T101840,89-05</datetime></lastaccessed>
+<addedtofile><datetime>20210129T075647,33-06</datetime></addedtofile></noteinfo>
+<updatedby><name>CN=James M. Parman/O=Embarq</name><name>CN=Keertika Kulkarni/O=Embarq</name></updatedby>
+<wassignedby><name>CN=Keertika Kulkarni/O=Embarq</name></wassignedby>
+<item name='$TITLE' sign='true'><text>Refresh All views</text></item>
+<item name='$AssistType' sign='true'><number>65413</number></item>
+<item name='$AssistLastRun' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='$AssistDocCount' sign='true'><number>0</number></item>
+<item name='$FlagsExt' sign='true'><text/></item>
+<item name='$AssistFlags' sign='true'><text>Es</text></item>
+<item name='$AssistTrigger' sign='true'><text>4</text></item>
+<item name='$AssistInfo' sign='true'>
+<rawitemdata type='11'>
+AQAEAAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+</rawitemdata></item>
+<item name='$AssistQuery' sign='true'>
+<rawitemdata type='f'>
+gQYAAAAA
+</rawitemdata></item>
+<item name='$Restricted' sign='true'><number>1</number></item>
+<item name='$Flags'><text>fL3</text></item>
+<item name='$DesignerVersion' sign='true'><text>8.5.2</text></item>
+<item name='$AssistRunInfo' summary='true'>
+<rawitemdata type='3'>
+BgAAAgAACADSAQAAAAAAAAUAAAAwAAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAAAAAAABAAAAAA
+AAAALsY/AMV6JWUAAAAAPY5ZALF6JYZdrQAA4HglhgAAAAAAAAAAAAAAAAAAAAAAAAAAU3RhcnRl
+ZCBydW5uaW5nIGFnZW50ICdSZWZyZXNoIEFsbCB2aWV3cycgb24gMTEvMjkvMjAxMiAwNDoyNjo1
+NSBQTQ0KUmFuIExvdHVzU2NyaXB0IGNvZGUNCkRvbmUgcnVubmluZyBhZ2VudCAnUmVmcmVzaCBB
+bGwgdmlld3MnIG9uIDExLzI5LzIwMTIgMDU6MDY6MzUgUE0NCgANCo8LoO1psKM6mlRbAJN6JYaq
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq
+qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq
+qqqqqqqqqqqqqqqqqqqqqqqq
+</rawitemdata></item>
+<item name='$AssistAction' sign='true'>
+<rawitemdata type='10'>
+gQKF/9ECAAAAAMUCAAAnKytMb3R1c1NjcmlwdCBEZXZlbG9wbWVudCBFbnZpcm9ubWVudDoyOjU6
+KE9wdGlvbnMpOjA6NzQKJVJFTQoJQWdlbnQgUmVmcmVzaCBBbGwgdmlld3MKCUNyZWF0ZWQgT2N0
+IDEwLCAyMDEyIGJ5IEphbWVzIE0uIFBhcm1hbi9FbWJhcnEKCURlc2NyaXB0aW9uOiBDb21tZW50
+cyBmb3IgQWdlbnQKJUVORCBSRU0KT3B0aW9uIFB1YmxpYwpPcHRpb24gRGVjbGFyZQoKCicrK0xv
+dHVzU2NyaXB0IERldmVsb3BtZW50IEVudmlyb25tZW50OjI6NTooRm9yd2FyZCk6MDoxCkRlY2xh
+cmUgU3ViIEluaXRpYWxpemUKCicrK0xvdHVzU2NyaXB0IERldmVsb3BtZW50IEVudmlyb25tZW50
+OjI6NTooRGVjbGFyYXRpb25zKTowOjIKCicrK0xvdHVzU2NyaXB0IERldmVsb3BtZW50IEVudmly
+b25tZW50OjI6MjpJbml0aWFsaXplOjE6MTAKU3ViIEluaXRpYWxpemUKICBEaW0gc2Vzc2lvbiBB
+cyBOZXcgTm90ZXNTZXNzaW9uCiAgRGltIGRiIEFzIE5vdGVzRGF0YWJhc2UKICBEaW0gdmlldyBB
+cyBOb3Rlc1ZpZXcKICBEaW0gdmlld3MgQXMgVmFyaWFudAogIFNldCBkYiA9IHNlc3Npb24uQ3Vy
+cmVudERhdGFiYXNlCiAgdmlld3MgPSBkYi5WaWV3cwogIEZvckFsbCB2IEluIHZpZXdzCiAgICAg
+ICBTZXQgdmlldyA9IHYKICAgICAgIHZpZXcucmVmcmVzaAogICAgICAgUHJpbnQgdmlldy5uYW1l
+ICsgIiBSZWZyZXNoZWQiCiAgRW5kIEZvckFsbAogCkVuZCBTdWIAIg==
+</rawitemdata></item>
+<item name='$POID'><datetime dst='true'>20130416T134731,44-05</datetime></item>
+<item name='$AssistAction_Ex' sign='true'>
+<rawitemdata type='14'>
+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
+</rawitemdata></item>
+<item name='$AssistVersion'><datetime dst='true'>20210505T101840,88-05</datetime></item></note>
+

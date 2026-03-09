@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?><note xmlns="http://www.lotus.com/dxl" class="form" maintenanceversion="1.6" replicaid="8625866C004C8F85" version="11.0">
+<noteinfo noteid="dde" sequence="6" unid="9D9A89B32AF798F08625757F004E388E">
+<created><datetime dst="true">20090320T091422,86-05</datetime></created>
+<modified><datetime dst="true">20251029T025217,92-05</datetime></modified>
+<revised><datetime dst="true">20251029T025217,91-05</datetime></revised>
+<lastaccessed><datetime dst="true">20251029T025217,92-05</datetime></lastaccessed>
+<addedtofile><datetime>20210129T075702,17-06</datetime></addedtofile></noteinfo>
+<updatedby><name>CN=Lotus Notes Template Development/O=Lotus Notes</name><name>CN=James M. Parman/O=Embarq</name><name>CN=Rajani Kumar/O=Embarq</name><name>CN=James M. Parman/O=Embarq</name><name>CN=Keertika Kulkarni/O=Embarq</name></updatedby>
+<wassignedby><name>CN=Keertika Kulkarni/O=Embarq</name></wassignedby>
+<item name="$Flags"><text>34CiQ</text></item>
+<item name="$ImagesWide" sign="true"><number>1</number></item>
+<item name="$ImagesHigh" sign="true"><number>1</number></item>
+<item name="$ImagesColorize" sign="true"><number>0</number></item>
+
+<item name="$ImageNames" sign="true"><text>refresh.gif</text></item>
+<item name="$TITLE" sign="true"><text>btnRefresh.gif</text></item>
+<item name="$DesignerVersion" sign="true"><text>6</text></item>
+<item name="$LANGUAGE" sign="true"><text>en</text></item></note>

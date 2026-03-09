@@ -1,0 +1,68 @@
+.required {
+	   color: red}
+
+#OrdersDisplay TH {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    color: #000000;
+    background-color: #BDE98D;
+    border-left: 1px solid #BDE98D;
+    border-right: 1px solid #BDE98D;
+    text-align:left;
+    }
+  #OrdersDisplay TD { 
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    color: Black;
+    border-bottom: 1px solid #BDE98D; 
+   } 
+  #OrdersDisplay a {
+    cursor: hand
+    } 
+  #OrdersDisplay {
+   overflow: auto;
+   height: 450px;
+   width: 990px;
+   }	
+.Ordersmain {
+  border: 1px solid #008000;
+  padding: 1px 0;
+  text-align:left; 
+  -webkit-border-radius: 0px;
+  -moz-border-radius: 0px;
+  border-radius: 0px;
+  -webkit-box-shadow: #666 0px 2px 3px;
+  -moz-box-shadow: #666 0px 2px 3px;
+  box-shadow: #666 0px 0px 0px;
+  background: #B9F4B0;
+  background: -webkit-gradient(linear, 0 0, 0 bottom, from(#FFFFFF), to(#B9F4B0));
+  background: -webkit-linear-gradient(#FFFFFF, #B9F4B0);
+  background: -moz-linear-gradient(#FFFFFF, #B9F4B0);
+  background: -ms-linear-gradient(#FFFFFF, #B9F4B0);
+  background: -o-linear-gradient(#FFFFFF, #B9F4B0);
+  background: linear-gradient(#FFFFFF, #B9F4B0);
+  -pie-background: linear-gradient(#FFFFFF, #B9F4B0);
+  behavior: url(PIE.htc);
+  width:710px;
+  height: 385px;
+}
+.CreateOrders {
+  border: 1px solid #008000;
+  padding: 1px 0;
+  text-align:left; 
+  -webkit-border-radius: 3px;
+  -moz-border-radius: 3px;
+  border-radius: 3px;
+  -webkit-box-shadow: #666 0px 2px 3px;
+  -moz-box-shadow: #666 0px 2px 3px;
+  box-shadow: #666 0px 2px 2px;
+  background: #B9F4B0;
+  background: -webkit-gradient(linear, 0 0, 0 bottom, from(#FFFFFF), to(#B9F4B0));
+  background: -webkit-linear-gradient(#FFFFFF, #B9F4B0);
+  background: -moz-linear-gradient(#FFFFFF, #B9F4B0);
+  background: -ms-linear-gradient(#FFFFFF, #B9F4B0);
+  background: -o-linear-gradient(#FFFFFF, #B9F4B0);
+  background: linear-gradient(#FFFFFF, #B9F4B0);
+  -pie-background: linear-gradient(#FFFFFF, #B9F4B0);
+  behavior: url(PIE.htc);
+}

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?><note xmlns="http://www.lotus.com/dxl" class="filter" maintenanceversion="1.6" replicaid="8625866C004C8F85" version="11.0">
+<noteinfo noteid="93e" sequence="252" unid="E49539A3B48D3F0F86257A230053D753">
+<created><datetime dst="true">20120620T101546,11-05</datetime></created>
+<modified><datetime dst="true">20251029T042906,03-05</datetime></modified>
+<revised><datetime dst="true">20251029T042906,02-05</datetime></revised>
+<lastaccessed><datetime dst="true">20251029T042906,03-05</datetime></lastaccessed>
+<addedtofile><datetime>20210129T075656,33-06</datetime></addedtofile></noteinfo>
+<updatedby><name>CN=James M. Parman/O=Embarq</name><name>CN=Keertika Kulkarni/O=Embarq</name></updatedby>
+<wassignedby><name>CN=Keertika Kulkarni/O=Embarq</name></wassignedby>
+<item name="$POID"><datetime dst="true">20210819T010213,46-05</datetime></item>
+<item name="$TITLE" sign="true"><text>Functions.js</text></item>
+<item name="$Flags"><text>h534Q</text></item>
+<item name="$PublicAccess" sign="true"><text>1</text></item>
+<item name="$DesignerVersion"><text>8.5.3</text></item>
+</note>

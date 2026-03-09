@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<note class='form' xmlns='http://www.lotus.com/dxl' version='11.0' maintenanceversion='1.6'
+ replicaid='8625866C004C8F85'>
+<noteinfo noteid='d4a' unid='4EE8F6FF1685F372862575E700465F0A' sequence='62'>
+<created><datetime dst='true'>20090702T074838,50-05</datetime></created>
+<modified><datetime dst='true'>20210505T101851,29-05</datetime></modified>
+<revised><datetime dst='true'>20210505T101851,28-05</datetime></revised>
+<lastaccessed><datetime dst='true'>20210505T101851,29-05</datetime></lastaccessed>
+<addedtofile><datetime>20210129T075701,43-06</datetime></addedtofile></noteinfo>
+<updatedby><name>CN=James M. Parman/O=Embarq</name><name>CN=Rajani Kumar/O=Embarq</name><name
+>CN=James M. Parman/O=Embarq</name><name>CN=Keertika Kulkarni/O=Embarq</name></updatedby>
+<wassignedby><name>CN=Keertika Kulkarni/O=Embarq</name></wassignedby>
+<item name='OriginalModTime' sign='true'><datetime dst='true'>20100830T134736,55-05</datetime></item>
+<item name='$HTMLCode' sign='true'>
+<rawitemdata type='1'>
+X/8QAAIADwAHAAAAAAAAAA==
+</rawitemdata></item>
+<item name='$TITLE'><text>ProgressBar</text></item>
+<item name='$Info' sign='true'>
+<rawitemdata type='1'>
+hhgBAIAAAAAAgAAAAQABAP///wAQAAAA
+</rawitemdata></item>
+<item name='$Flags'><text>CUAx3</text></item>
+<item name='$DesignerVersion' sign='true'><text>6.5</text></item>
+<item name='$Fonts'>
+<rawitemdata type='1'>
+i/8oAAEABSZUYWhvbWEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==
+</rawitemdata></item>
+<item name='$$ScriptName' summary='false' sign='true'><text>ProgressBar</text></item>
+<item name='$Body' sign='true'>
+<rawitemdata type='1'>
+gQKC/1oAAQAAAAAAAAAAAKAFAACgBQgA0AKgBXAIQAsQDuAQsBOAFgAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAABAAAAAJSEoAUKAKAFCgAAAGQAAQAAAAQAAACDBAEAzP8IAAAAAACF/2MABQEACjxk
+aXYgaWQ9ImJhciIgc3R5bGU9InBvc2l0aW9uOmFic29sdXRlOyBsZWZ0OjBweDsgdG9wOjM3MHB4
+O3otaW5kZXg6OTk7IHZpc2liaWxpdHk6aGlkZGVuIj4AgQKDBAEAhf8eAAEAAAo8dGFibGUgYWxp
+Z249ImNlbnRlciIghf8zAAUAAAp3aWR0aD0iOTkwIiBjZWxsU3BhY2luZz0iMCIgY2VsbFBhZGRp
+bmc9IjAiAIX/CQABAAAKPgCBAoMEAQCF/zAAAQAACjx0cj48dGQgY2xhc3M9IndlYmZvcm0gc3Bh
+Y2VyIiBiZ2NvbG9yPSKF/w8ABQAACiNERUYzQkQAhf8JAAEAAAoiAIX/uAABAAAKPjxjZW50ZXI+
+PGZvbnQgY29sb3I9InJlZCI+PGI+UHJvY2Vzc2luZyBEZWxldGUgUmVxdWVzdCwgd2hlbiB0aGlz
+IG1lc3NhZ2UgZGlzYXBwZWFycyB0aGUgZG9jdW1lbnQgaGFzIGJlZW4gZGVsZXRlZCBhbmQgdGhl
+IHZpZXcgd2lsbCByZWZyZXNoIC4uLi48L2ZvbnQ+PC9iPjwvY2VudGVyPjwvdGQ+PC90cj6BAoME
+AQCF/xAAAQAACjwvdGFibGU+gQKDBAEAhf8OAAEAAAo8L2Rpdj7N/wgAAAAAAA==
+</rawitemdata></item></note>
+

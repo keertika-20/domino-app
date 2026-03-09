@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?><note xmlns="http://www.lotus.com/dxl" class="form" maintenanceversion="1.6" replicaid="8625866C004C8F85" version="11.0">
+<noteinfo noteid="25e2" sequence="5" unid="0278B1D27D953C1F86257E4B006E708F">
+<created><datetime dst="true">20150520T150617,75-05</datetime></created>
+<modified><datetime dst="true">20251029T025525,01-05</datetime></modified>
+<revised><datetime dst="true">20251029T025525,00-05</datetime></revised>
+<lastaccessed><datetime dst="true">20251029T025525,01-05</datetime></lastaccessed>
+<addedtofile><datetime>20210129T075732,27-06</datetime></addedtofile></noteinfo>
+<updatedby><name>CN=James M. Parman/O=Embarq</name><name>CN=Keertika Kulkarni/O=Embarq</name></updatedby>
+<wassignedby><name>CN=Keertika Kulkarni/O=Embarq</name></wassignedby>
+<item name="$TITLE"><text>jspdf.js</text></item>
+<item name="$Flags"><text>345CgQ</text></item>
+<item name="$FlagsExt" sign="true"><text>D</text></item>
+
+<item name="$FileModDT" sign="true"><datetime dst="true">20150520T142336,16-05</datetime></item>
+
+<item name="$FileNames" sign="true"><text>jspdf.js</text></item>
+<item name="$DesignerVersion" sign="true"><text>8.5.3</text></item></note>

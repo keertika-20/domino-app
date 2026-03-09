@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='utf-8'?>
+<note class='view' xmlns='http://www.lotus.com/dxl' version='11.0' maintenanceversion='1.6'
+ replicaid='8625866C004C8F85'>
+<noteinfo noteid='bde' unid='7C009192069667588625757F006305AA' sequence='45'>
+<created><datetime dst='true'>20090320T130135,14-05</datetime></created>
+<modified><datetime dst='true'>20210505T101853,21-05</datetime></modified>
+<revised><datetime dst='true'>20210505T101853,20-05</datetime></revised>
+<lastaccessed><datetime dst='true'>20210505T101853,21-05</datetime></lastaccessed>
+<addedtofile><datetime>20210129T075659,61-06</datetime></addedtofile></noteinfo>
+<updatedby><name>CN=James M. Parman/O=Embarq</name><name>CN=Rajani Kumar/O=Embarq</name><name
+>CN=James M. Parman/O=Embarq</name><name>CN=Keertika Kulkarni/O=Embarq</name></updatedby>
+<wassignedby><name>CN=Keertika Kulkarni/O=Embarq</name></wassignedby>
+<item name='$FormulaClass' sign='true'><text>1</text></item>
+<item name='$Index' sign='true'><text/></item>
+<item name='$FormulaTV' sign='true'><text/></item>
+<item name='$Flags'><text>Y</text></item>
+<item name='$DesignerVersion' sign='true'><text>6.5</text></item>
+<item name='$TITLE' sign='true'><text>URLLinks</text></item>
+<item name='$ViewFormat' summary='true' sign='true'>
+<rawitemdata type='5'>
+AQACAA8ACEkAAFZDCQAKAAAAIgAAAEsAAQAACgAAAAAAAAAAAAICAAAAVkMBAAMAAAB6AAAAjQIB
+AAAIACAAAAAAAAAAAgIAAABMaW5rSGVhZGVyIgACACAACgBMaW5rSGVhZGVyBQAKAExpbmtIZWFk
+ZXIDACQxM3oAAgBgAAMAJDEzAAEACAA8YSBocmVmPQUABwBMaW5rVVJMACICAQAZACBjbGFzcz1t
+ZW51NCB0YXJnZXQ9X25ldz4AIgIFAAoATGlua0hlYWRlciICAQAEADwvYT4iAgMABwAYABEACTFT
+MlMzUzRTNVM2UzdTOFMAJgABAAAAAQEACQEAAAoBAQ4KAAAVAK0rAQABAAEBAAAAAAAAAABXQwEB
+AAkAAAAAAAAAAAAAAAAAAAAAAQAEAAAAAAD//wAAAAAAAAAAAAAAAAAAV0MBAQAIAAAAAAAAAAAA
+AAAAAAAAAAEABAAAAAAA//8AAAAAAAAAAAAAAAAAAEIAAAAAAAEA////AAUA4P/fAAEAAAAAAAAA
+AAAAAAAAAQD///8AAQD///8AAAABAAAAAAABAICAgAAAAAAAAAAAAAgAAAAAAAEA
+</rawitemdata></item>
+<item name='$Formula' summary='true' sign='true'><formula compiled='true'>
+egEFACoAJgAEAAoAAwAJAAQATGlua0hlYWRlciQxMyRDb25mbGljdCRSRUYCACAACgBMaW5rSGVh
+ZGVyBQAKAExpbmtIZWFkZXIDAAIAYAADACQxMwABAAgAPGEgaHJlZj0FAAcATGlua1VSTAAiAgEA
+GQAgY2xhc3M9bWVudTQgdGFyZ2V0PV9uZXc+ACICBQAKAExpbmtIZWFkZXIiAgEABAA8L2E+IgID
+AAcAGAARAAkxUzJTM1M0UzVTNlM3UzhTAAQABAAAAHgABQAEAEZvcm0BAAUATGlua3MACgIFAAoA
+TGlua0V4cGlyZQEAAAAKAgUACgBMaW5rRXhwaXJlSwEtAEsBDQIdAgQAHAIFAAsAVHJhaW5pbmdD
+YXQAAQAEAE5vbmUKAhwCBQAJACRDb25mbGljdABZARwCAwAHADoAMwAJTDFTMlMzUzRTNVM3UzhT
+OVMxMFMxNFMxNVMyMFMyMVMyMlMyM1MyNFMyNVMyN1MyOFMA
+</formula></item>
+<item name='$V5ACTIONS' sign='true'>
+<rawitemdata type='1'>
+vRwPAAAAAQABAAAAAAAAAAAAAAAAAAAACAAAAHn/bAABAMDAwAABAAAAAAABAAAAAAABAMDAwAAA
+AB8AAAAAAAAAAAADAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAPz/OgAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAEAAAAAAAAAAAAAAAAAAAA=
+</rawitemdata></item>
+<item name='$Collation' summary='true'>
+<rawitemdata type='2'>
+IQACAABEgGYAAAAKAIBmAAoAAwBMaW5rSGVhZGVyJDEz
+</rawitemdata></item></note>
+

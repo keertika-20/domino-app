@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<note class='view' xmlns='http://www.lotus.com/dxl' version='11.0' maintenanceversion='1.6'
+ replicaid='8625866C004C8F85'>
+<noteinfo noteid='d9a92' unid='1D39C0BFE6551F52862586D60060163F' sequence='7'>
+<created><datetime dst='true'>20210515T122931,51-05</datetime></created>
+<modified><datetime dst='true'>20251029T025529,89-05</datetime></modified>
+<revised><datetime dst='true'>20251029T025529,88-05</datetime></revised>
+<lastaccessed><datetime dst='true'>20251029T025529,89-05</datetime></lastaccessed>
+<addedtofile><datetime dst='true'>20220321T040458,82-05</datetime></addedtofile></noteinfo>
+<updatedby><name>CN=Keertika Kulkarni/O=Embarq</name></updatedby>
+<wassignedby><name>CN=Keertika Kulkarni/O=Embarq</name></wassignedby>
+<item name='$FormulaClass' sign='true'><text>1</text></item>
+<item name='$TITLE' sign='true'><text>MissingDoc</text></item>
+<item name='$Index' sign='true'><text/></item>
+<item name='$Formula' summary='true' sign='true'><formula compiled='true'>
+XgAFACYAIgADAAsACQAEAEFTUENvbnRyYWN0JENvbmZsaWN0JFJFRgQABAAAACQABQAEAEZvcm0B
+ABAAQ29udHJhY3QgU3VtbWFyeQoCAwAHAA4ACAAJTDFTMlMzUw==
+</formula></item>
+<item name='$Collation' summary='true'>
+<rawitemdata type='2'>
+BgAAAABE
+</rawitemdata></item>
+<item name='$ViewFormat' summary='true' sign='true'>
+<rawitemdata type='5'>
+AQABAAEACAAAAFZDAAALAAEAAAAAAFAAAQAACgAAAAAAAAAAAAICAAAAQVNQQ29udHJhY3QjJgAB
+AAAAAQEACQEAAAoBAQ4KAAABAK0rAQABAAEAAAAAAAAAAABXQwEBAAkAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAD//wAAAAAAAAAAAAAAAAAAQgAAAAAAAQD///8ABQD///8AAQAAAAAAAAAAAAAAAAAB
+AP///wABAP///wAAAAEAAAAAAAEAAAAAAAEAAAAAAAAACAAAAAAAAQA=
+</rawitemdata></item>
+<item name='$Comment' sign='true'><text/></item>
+<item name='$DesignerVersion' sign='true'><text>8.5.3</text></item>
+<item name='$Flags'><text>Y</text></item></note>
+

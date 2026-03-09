@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<note class='view' xmlns='http://www.lotus.com/dxl' version='11.0' maintenanceversion='1.6'
+ replicaid='8625866C004C8F85'>
+<noteinfo noteid='baa' unid='4F66D46379A2A3F98625760F007288CD' sequence='48'>
+<created><datetime dst='true'>20090811T155101,25-05</datetime></created>
+<modified><datetime dst='true'>20251029T025518,01-05</datetime></modified>
+<revised><datetime dst='true'>20251029T025518,00-05</datetime></revised>
+<lastaccessed><datetime dst='true'>20251029T025518,01-05</datetime></lastaccessed>
+<addedtofile><datetime>20210129T075659,35-06</datetime></addedtofile></noteinfo>
+<updatedby><name>CN=Keertika Kulkarni/O=Embarq</name></updatedby>
+<wassignedby><name>CN=Keertika Kulkarni/O=Embarq</name></wassignedby>
+<item name='$FormulaClass' sign='true'><text>1</text></item>
+<item name='$TITLE' sign='true'><text>TemplatesByUNID</text></item>
+<item name='$Index' sign='true'><text/></item>
+<item name='$Formula' summary='true' sign='true'><formula compiled='true'>
+UgECABQABABVTklEBQAEAFVOSUQDAAIA0gACACQ0BQAFAFRpdGxlAAEAAQB8ACICBQAHAFNlY0Nv
+bXAAIgIFAAoAQ2F0ZWdvcmllcyICBQASAENlbnR1cmlvbkFncmVlbWVudCICBQAPAENQRVR5cGVQ
+dXJjaGFzZQAiAgUADABDb250cmFjdFR5cGUiAgUADQBGaW5hbmNlQnVuZGxlACICBQAKAFBlcmZv
+cm1BbnkiAgUABwBHb3ZUeXBlACICBQANAFF1b3RlTm9uUXVvdGUAIgIFAAwAT3RoZXJPcHRpb25z
+IgIDAAUAJAAfAAQABAACAAkABABVTklEJDQkQ29uZmxpY3QkUkVGAAQABAAAADAABQAEAEZvcm0B
+AAkAVGVtcGxhdGVzAAoCBQAJACRDb25mbGljdABZARwCAwAHABIADAAJTDFTNFM1UzdTOFM=
+</formula></item>
+<item name='$Collation' summary='true'>
+<rawitemdata type='2'>
+EQABAABEAGYAAAAEAFVOSUQ=
+</rawitemdata></item>
+<item name='$ViewFormat' summary='true' sign='true'>
+<rawitemdata type='5'>
+AQACAAYACAAAAFZDAQAEAAEAFgAAAHsCAQAACgAAAAAAAAAAAAICAAAAVkMAAAIAAAAUAQAAAQEB
+AAAKAAAAAAAAAAAAAgIAAABVTklEIxYAAgAUAAQAVU5JRAUABABVTklEAwAkNBQBAgDSAAIAJDQF
+AAUAVGl0bGUAAQABAHwAIgIFAAcAU2VjQ29tcAAiAgUACgBDYXRlZ29yaWVzIgIFABIAQ2VudHVy
+aW9uQWdyZWVtZW50IgIFAA8AQ1BFVHlwZVB1cmNoYXNlACICBQAMAENvbnRyYWN0VHlwZSICBQAN
+AEZpbmFuY2VCdW5kbGUAIgIFAAoAUGVyZm9ybUFueSICBQAHAEdvdlR5cGUAIgIFAA0AUXVvdGVO
+b25RdW90ZQAiAgUADABPdGhlck9wdGlvbnMiAgMABwBAADoACTFTMlMzUzRTNVM2UzdTOFM5UzEw
+UzExUzEyUzEzUzE0UzE1UzE2UzE3UzE4UzE5UzIwUzIxUzIyUyYAAQAAAAEBAAkBAAAKAQEOCgAA
+AQCtKwEAAQABAAAAAAAAAAAAV0MBAQAJAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAA//8AAAAAAAAA
+AAAAAAAAAFdDAQEACQAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAP//AAAAAAAAAAAAAAAAAABCAAAA
+AAABAP///wAFAP///wABAAAAAAAAAAAAAAAAAAEA////AAEA////AAAAAQAAAAAAAQAAAAAAAQAA
+AAAAAAAIAAAAAAABAA==
+</rawitemdata></item>
+<item name='$Comment' sign='true'><text/></item>
+<item name='$Flags'><text>Y</text></item>
+<item name='$DesignerVersion' sign='true'><text>8.5.3</text></item></note>
+

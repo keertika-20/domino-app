@@ -1,0 +1,662 @@
+<?xml version='1.0' encoding='utf-8'?>
+<note class='form' xmlns='http://www.lotus.com/dxl' version='11.0' maintenanceversion='1.6'
+ replicaid='8625866C004C8F85'>
+<noteinfo noteid='d7e' unid='47E9DE85C424262C862575A10068C310' sequence='69'>
+<created><datetime dst='true'>20090423T140416,80-05</datetime></created>
+<modified><datetime dst='true'>20251029T025520,15-05</datetime></modified>
+<revised><datetime dst='true'>20251029T025520,14-05</datetime></revised>
+<lastaccessed><datetime dst='true'>20251029T025520,15-05</datetime></lastaccessed>
+<addedtofile><datetime>20210129T075701,69-06</datetime></addedtofile></noteinfo>
+<updatedby><name>CN=Keertika Kulkarni/O=Embarq</name></updatedby>
+<wassignedby><name>CN=Keertika Kulkarni/O=Embarq</name></wassignedby>
+<item name='ContactLevel' summary='false' sign='true'><number>0</number></item>
+<item name='CompanyLevel' summary='false' sign='true'><number>0</number></item>
+<item name='DivisionLevel' summary='false' sign='true'><number>0</number></item>
+<item name='EhDate' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='AlreadySubmitted' summary='false' sign='true'><number>0</number></item>
+<item name='row_id' summary='false' sign='true'><number>0</number></item>
+<item name='IACStatusDate' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='EmployeePaidAmt' summary='false' sign='true'><number>0</number></item>
+<item name='EmployeePaidDate' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='PayPeriodAmount' summary='false' sign='true'><number>0</number></item>
+<item name='PayPeriodStart' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='PayPeriodEnd' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='SalesDate' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='RegComp' summary='false' sign='true'><number>0</number></item>
+<item name='NonRegComp' summary='false' sign='true'><number>0</number></item>
+<item name='LDDComp' summary='false' sign='true'><number>0</number></item>
+<item name='MaintComp' summary='false' sign='true'><number>0</number></item>
+<item name='TOTALCOMPAMOUNT' summary='false' sign='true'><number>0</number></item>
+<item name='TotalContractValue' summary='false' sign='true'><number>0</number></item>
+<item name='TrackingID' summary='false' sign='true'><number>0</number></item>
+<item name='TotalContractValueOld' summary='false' sign='true'><number>0</number></item>
+<item name='DecisionDate' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='Date_Created' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='EhRev' summary='false' sign='true'><number>0</number></item>
+<item name='DateOpened' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='TimeOpened' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='GlobalTotal' summary='false' sign='true'><number>0</number></item>
+<item name='DateClosd' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='TimeClosed' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='DateTimeClosed' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='DurationCheck' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='XClosed' summary='false' sign='true'><number>0</number></item>
+<item name='FirstEdit' summary='false' sign='true'><number>0</number></item>
+<item name='EmailSent' summary='false' sign='true'><number>0</number></item>
+<item name='StatusResolved' summary='false' sign='true'><number>0</number></item>
+<item name='AwardDate' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='SellBranchRC' summary='false' sign='true'><number>0</number></item>
+<item name='SellWorkO' summary='false' sign='true'><number>0</number></item>
+<item name='AppLev1Date' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='AppLev2Date' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='AppLev3Date' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='AppLev4Date' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='AppLev5Date' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='ACRDALDT' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='CustFollow_1' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='NITDate_1' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='CustFollow_2' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='CustFollow_1_1' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='NITDate_2' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='CustFollow_3' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='CustFollow_1_2' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='EGMBefore' summary='false' sign='true'><number>0</number></item>
+<item name='AHrOther' summary='false' sign='true'><number>0</number></item>
+<item name='nwopendt' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='nwinsedt' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='nwclosdt' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='nwcncldt' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='AAcct' summary='false' sign='true'><number>0</number></item>
+<item name='EST_LABOR_1' summary='false' sign='true'><number>0</number></item>
+<item name='EHrTech_1' summary='false' sign='true'><number>0</number></item>
+<item name='AHrTech_1' summary='false' sign='true'><number>0</number></item>
+<item name='ACT_LABOR_1' summary='false' sign='true'><number>0</number></item>
+<item name='EST_Over' summary='false' sign='true'><number>0</number></item>
+<item name='EHrOver' summary='false' sign='true'><number>0</number></item>
+<item name='AHrOver' summary='false' sign='true'><number>0</number></item>
+<item name='Var_Over' summary='false' sign='true'><number>0</number></item>
+<item name='EST_MATERIAL_1' summary='false' sign='true'><number>0</number></item>
+<item name='ACT_MATERIAL_1' summary='false' sign='true'><number>0</number></item>
+<item name='VARMAT_1' summary='false' sign='true'><number>0</number></item>
+<item name='EST_CON_LAB_1' summary='false' sign='true'><number>0</number></item>
+<item name='ACT_CON_LAB_1' summary='false' sign='true'><number>0</number></item>
+<item name='VARCONT_1' summary='false' sign='true'><number>0</number></item>
+<item name='PMDate' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='EST_CON_over' summary='false' sign='true'><number>0</number></item>
+<item name='VARCONOver' summary='false' sign='true'><number>0</number></item>
+<item name='EST_Expense' summary='false' sign='true'><number>0</number></item>
+<item name='VARExpense' summary='false' sign='true'><number>0</number></item>
+<item name='EST_OVER_MATERIAL' summary='false' sign='true'><number>0</number></item>
+<item name='VAR_OVER_MATERIAL' summary='false' sign='true'><number>0</number></item>
+<item name='ACT_OVERHEAD' summary='false' sign='true'><number>0</number></item>
+<item name='AGMBefore' summary='false' sign='true'><number>0</number></item>
+<item name='TechHrs' summary='false' sign='true'><number>0</number></item>
+<item name='EST_OVERHEAD' summary='false' sign='true'><number>0</number></item>
+<item name='EST_BEN' summary='false' sign='true'><number>0</number></item>
+<item name='VarTech' summary='false' sign='true'><number>0</number></item>
+<item name='VarOver' summary='false' sign='true'><number>0</number></item>
+<item name='VarBen' summary='false' sign='true'><number>0</number></item>
+<item name='VarOther' summary='false' sign='true'><number>0</number></item>
+<item name='ELABOR' summary='false' sign='true'><number>0</number></item>
+<item name='ALABOR' summary='false' sign='true'><number>0</number></item>
+<item name='LABORVAR' summary='false' sign='true'><number>0</number></item>
+<item name='HR_QN' summary='false' sign='true'><number>0</number></item>
+<item name='COS_TRN_AM_1' summary='false' sign='true'><number>0</number></item>
+<item name='COS_TRN_AM_2' summary='false' sign='true'><number>0</number></item>
+<item name='COS_TRN_AM_3' summary='false' sign='true'><number>0</number></item>
+<item name='Hours' summary='false' sign='true'><number>0</number></item>
+<item name='TECHHOURS' summary='false' sign='true'><number>0</number></item>
+<item name='enghours' summary='false' sign='true'><number>0</number></item>
+<item name='pmhours' summary='false' sign='true'><number>0</number></item>
+<item name='sdhours' summary='false' sign='true'><number>0</number></item>
+<item name='UNhours' summary='false' sign='true'><number>0</number></item>
+<item name='LaborOverAmt' summary='false' sign='true'><number>0</number></item>
+<item name='MatOverAmt' summary='false' sign='true'><number>0</number></item>
+<item name='ExpOverAmt' summary='false' sign='true'><number>0</number></item>
+<item name='EST_REV' summary='false' sign='true'><number>0</number></item>
+<item name='ACT_REV' summary='false' sign='true'><number>0</number></item>
+<item name='EST_LABOR' summary='false' sign='true'><number>0</number></item>
+<item name='EHrTech' summary='false' sign='true'><number>0</number></item>
+<item name='AHrTech' summary='false' sign='true'><number>0</number></item>
+<item name='Consumed' summary='false' sign='true'><number>0</number></item>
+<item name='ACT_LABOR' summary='false' sign='true'><number>0</number></item>
+<item name='EST_OTHER' summary='false' sign='true'><number>0</number></item>
+<item name='ACT_OTHER' summary='false' sign='true'><number>0</number></item>
+<item name='ACT_BEN' summary='false' sign='true'><number>0</number></item>
+<item name='ACT_Over' summary='false' sign='true'><number>0</number></item>
+<item name='ESPRINTLAB' summary='false' sign='true'><number>0</number></item>
+<item name='ASPRINTLAB' summary='false' sign='true'><number>0</number></item>
+<item name='SPRINTLAB' summary='false' sign='true'><number>0</number></item>
+<item name='EST_CON_LAB' summary='false' sign='true'><number>0</number></item>
+<item name='ACT_CON_LAB' summary='false' sign='true'><number>0</number></item>
+<item name='VarCont' summary='false' sign='true'><number>0</number></item>
+<item name='ACT_CON_Over' summary='false' sign='true'><number>0</number></item>
+<item name='EST_JOB_LABOR' summary='false' sign='true'><number>0</number></item>
+<item name='ACT_JOB_LABOR' summary='false' sign='true'><number>0</number></item>
+<item name='VAR_JOB_LABOR' summary='false' sign='true'><number>0</number></item>
+<item name='EST_MATERIAL' summary='false' sign='true'><number>0</number></item>
+<item name='ACT_MATERIAL' summary='false' sign='true'><number>0</number></item>
+<item name='VarMat' summary='false' sign='true'><number>0</number></item>
+<item name='ACT_Expense' summary='false' sign='true'><number>0</number></item>
+<item name='ACT_OVER_MATERIAL' summary='false' sign='true'><number>0</number></item>
+<item name='Est_Total_Material' summary='false' sign='true'><number>0</number></item>
+<item name='Act_Total_Material' summary='false' sign='true'><number>0</number></item>
+<item name='Var_Total_Material' summary='false' sign='true'><number>0</number></item>
+<item name='ETotal' summary='false' sign='true'><number>0</number></item>
+<item name='ATotal' summary='false' sign='true'><number>0</number></item>
+<item name='VarTotal' summary='false' sign='true'><number>0</number></item>
+<item name='EMargin' summary='false' sign='true'><number>0</number></item>
+<item name='AMargin' summary='false' sign='true'><number>0</number></item>
+<item name='VarMargin' summary='false' sign='true'><number>0</number></item>
+<item name='EPerc' summary='false' sign='true'><number>0</number></item>
+<item name='APerc' summary='false' sign='true'><number>0</number></item>
+<item name='VPERC' summary='false' sign='true'><number>0</number></item>
+<item name='OPENALDT' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='CDDFCDT' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='INSEALDT' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='ENDDATE' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='CLODate' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='NITDate' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='CutDate' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='CustFollow' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='OriginalModTime' sign='true'><datetime dst='true'>20091010T154651,21-05</datetime></item>
+<item name='SkillAssignDate1' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='SkillAssignDate2' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='SkillAssignDate3' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='SkillAssignDate4' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='SkillAssignDate5' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='SkillAssignDate6' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='SkillAssignDate7' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='SkillAssignDate8' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='$FileSize' sign='true'><number>1561</number></item>
+<item name='$FileData' sign='true'>
+<rawitemdata type='1'>
+YQAYAAAAAAAZBgAAAQAAAAAAAAAAAAAAYAArBgAAGQYaBgAAAAAAAAAAPD94bWwgdmVyc2lvbj0i
+MS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHByb2plY3REZXNjcmlwdGlvbj4KICA8bmFtZT5hc3B3
+ZWIyMDEyLm5zZjwvbmFtZT4KICA8Y29tbWVudC8+CiAgPHByb2plY3RzLz4KICA8YnVpbGRTcGVj
+PgogICAgPGJ1aWxkQ29tbWFuZD4KICAgICAgPG5hbWU+Y29tLmlibS5kZXNpZ25lci5kb21pbm8u
+amF2YWxpYi5qYXZhbGlibWFya2VyYnVpbGRlcjwvbmFtZT4KICAgICAgPGFyZ3VtZW50cy8+CiAg
+ICA8L2J1aWxkQ29tbWFuZD4KICAgIDxidWlsZENvbW1hbmQ+CiAgICAgIDxuYW1lPmNvbS5pYm0u
+ZGVzaWduZXIuZG9taW5vLmxzY3JpcHQuTFNCdWlsZGVyPC9uYW1lPgogICAgICA8YXJndW1lbnRz
+Lz4KICAgIDwvYnVpbGRDb21tYW5kPgogICAgPGJ1aWxkQ29tbWFuZD4KICAgICAgPG5hbWU+Y29t
+LmlibS5kZXNpZ25lci5kb21pbm8uaWRlLnJlc291cmNlcy5MV1BEQnVpbGRlcjwvbmFtZT4KICAg
+ICAgPGFyZ3VtZW50cy8+CiAgICA8L2J1aWxkQ29tbWFuZD4KICAgIDxidWlsZENvbW1hbmQ+CiAg
+ICAgIDxuYW1lPmNvbS5pYm0uZGVzaWduZXIuZG9taW5vLmRlc2lnbi5qc3ZhbGlkYXRpb25idWls
+ZGVyPC9uYW1lPgogICAgICA8YXJndW1lbnRzLz4KICAgIDwvYnVpbGRDb21tYW5kPgogICAgPGJ1
+aWxkQ29tbWFuZD4KICAgICAgPG5hbWU+Y29tLmlibS5kZXNpZ25lci5kb21pbm8uaWRlLnJlc291
+cmNlcy5wbHVnaW5YTUxidWlsZGVyPC9uYW1lPgogICAgICA8YXJndW1lbnRzLz4KICAgIDwvYnVp
+bGRDb21tYW5kPgogICAgPGJ1aWxkQ29tbWFuZD4KICAgICAgPG5hbWU+Y29tLmlibS5kZXNpZ25l
+ci5kb21pbm8uaWRlLnJlc291cmNlcy5mYWNlc0NvbmZpZ2J1aWxkZXI8L25hbWU+CiAgICAgIDxh
+cmd1bWVudHMvPgogICAgPC9idWlsZENvbW1hbmQ+CiAgICA8YnVpbGRDb21tYW5kPgogICAgICA8
+bmFtZT5jb20uaWJtLmRlc2lnbmVyLmRvbWluby5pZGUucmVzb3VyY2VzLkJ1aWxkUHJvcGVydGll
+c0J1aWxkZXI8L25hbWU+CiAgICAgIDxhcmd1bWVudHMvPgogICAgPC9idWlsZENvbW1hbmQ+CiAg
+ICA8YnVpbGRDb21tYW5kPgogICAgICA8bmFtZT5jb20uaWJtLmRlc2lnbmVyLmRvbWluby54c3Au
+ZWRpdG9yLnhwYWdlc2J1aWxkZXI8L25hbWU+CiAgICAgIDxhcmd1bWVudHMvPgogICAgPC9idWls
+ZENvbW1hbmQ+CiAgICA8YnVpbGRDb21tYW5kPgogICAgICA8bmFtZT5vcmcuZWNsaXBzZS5qZHQu
+Y29yZS5qYXZhYnVpbGRlcjwvbmFtZT4KICAgICAgPGFyZ3VtZW50cy8+CiAgICA8L2J1aWxkQ29t
+bWFuZD4KICA8L2J1aWxkU3BlYz4KICA8bmF0dXJlcz4KICAgIDxuYXR1cmU+Y29tLmlibS53b3Jr
+cGxhY2Uubm90ZXMuZmlsZXN5c3RlbS5ERE5hdHVyZTwvbmF0dXJlPgogICAgPG5hdHVyZT5vcmcu
+ZWNsaXBzZS5wZGUuUGx1Z2luTmF0dXJlPC9uYXR1cmU+CiAgICA8bmF0dXJlPm9yZy5lY2xpcHNl
+LmpkdC5jb3JlLmphdmFuYXR1cmU8L25hdHVyZT4KICAgIDxuYXR1cmU+b3JnLmVjbGlwc2Uud3N0
+LmpzZHQuY29yZS5qc05hdHVyZTwvbmF0dXJlPgogIDwvbmF0dXJlcz4KPC9wcm9qZWN0RGVzY3Jp
+cHRpb24+ClQ=
+</rawitemdata></item>
+<item name='$FileNames' sign='true'><text>.project</text></item>
+<item name='$HTMLCode' sign='true'>
+<rawitemdata type='1'>
+3QYAAPn/+f8gAAEAAAAPAAQACAcAAAAAAAAAAAAAAAAAAAAAAADc/xoH+f8IByBOAAAAAAAAAABm
+dW5jdGlvbiB2YWxpZGF0ZUZpZWxkcygpIHsNdmFyIGYgPSBkb2N1bWVudC5mb3Jtc1swXQ1kb2N1
+bWVudC5mb3Jtc1swXS5zdWJtaXQoKTt9IA1mdW5jdGlvbiBzZXRmaWxVUkxzKCkge2ZvciAodmFy
+IGkgPSAwOyBpIDwgZG9jdW1lbnQubGlua3MubGVuZ3RoOyBpKyspIHtpZiAoICggIiIgKyBkb2N1
+bWVudC5saW5rc1tpXSkuaW5kZXhPZiggIiRGSUxFIiApICE9IC0xICkge2RvY3VtZW50Lmxpbmtz
+W2ldLnRhcmdldCA9ICJfcmVzb3VyY2Vfd2luIiA7fX19IA1mdW5jdGlvbiBzaG93TG9jaygpew0g
+ICAgICAgICAgdmFyIGxvY2sxPWRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCdsb2NrJyk7DSAgICAg
+ICAgICBsb2NrMS5zdHlsZS52aXNpYmlsaXR5PSd2aXNpYmxlJzsNICAgICAgICAgICAgfQ0NZnVu
+Y3Rpb24gaGlkZUxvY2soKXsNICAgICAgICAgICAgICAgICAgICAgICAgdmFyIGxvY2sxPWRvY3Vt
+ZW50LmdldEVsZW1lbnRCeUlkKCdsb2NrJyk7DSAgICAgICAgICAgICAgICAgICAgICAgIGxvY2sx
+LnN0eWxlLnZpc2liaWxpdHk9J2hpZGRlbic7DSAgICAgICAgICAgIH0NDWZ1bmN0aW9uIHNob3d1
+bkxvY2soKXsNICAgICAgICAgIHZhciB1bmxvY2sxPWRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCd1
+bkxvY2snKTsNICAgICAgICAgIHVubG9jazEuc3R5bGUudmlzaWJpbGl0eT0ndmlzaWJsZSc7DSAg
+ICAgICAgICAgIH0NDWZ1bmN0aW9uIGhpZGV1bkxvY2soKXsNICAgICAgICAgICB2YXIgdW5sb2Nr
+MT1kb2N1bWVudC5nZXRFbGVtZW50QnlJZCgndW5Mb2NrJyk7DSAgICAgICAgICAgdW5sb2NrMS5z
+dHlsZS52aXNpYmlsaXR5PSdoaWRkZW4nOyAgICAgICAgICAgDSAgICAgICAgICAgIH0NdmFyIGll
+PWRvY3VtZW50LmFsbDsNdmFyIG5uNj1kb2N1bWVudC5nZXRFbGVtZW50QnlJZCYmIWRvY3VtZW50
+LmFsbDsNdmFyIGlzZHJhZz1mYWxzZTsNdmFyIHgseTsNdmFyIGRvYmo7DQ1mdW5jdGlvbiBtb3Zl
+bW91c2UoZSkNew0gIGlmIChpc2RyYWcpDSAgew0gICAgZG9iai5zdHlsZS5sZWZ0ID0gbm42ID8g
+dHggKyBlLmNsaWVudFggLSB4IDogdHggKyBldmVudC5jbGllbnRYIC0geDsNICAgIGRvYmouc3R5
+bGUudG9wICA9IG5uNiA/IHR5ICsgZS5jbGllbnRZIC0geSA6IHR5ICsgZXZlbnQuY2xpZW50WSAt
+IHk7DSAgICByZXR1cm4gZmFsc2U7DSAgfQ19DQ1mdW5jdGlvbiBzZWxlY3Rtb3VzZShlKQ17DSAg
+dmFyIGZvYmogICAgICAgPSBubjYgPyBlLnRhcmdldCA6IGV2ZW50LnNyY0VsZW1lbnQ7DSAgdmFy
+IHRvcGVsZW1lbnQgPSBubjYgPyAiSFRNTCIgOiAiQk9EWSI7DSAgd2hpbGUgKGZvYmoudGFnTmFt
+ZSAhPSB0b3BlbGVtZW50ICYmIGZvYmouY2xhc3NOYW1lICE9ICJkcmFnbWUiKQ0gIHsNICAgIGZv
+YmogPSBubjYgPyBmb2JqLnBhcmVudE5vZGUgOiBmb2JqLnBhcmVudEVsZW1lbnQ7DSAgfQ0gIGlm
+IChmb2JqLmNsYXNzTmFtZT09ImRyYWdtZSIpDSAgew0gICAgaXNkcmFnID0gdHJ1ZTsNICAgIGRv
+YmogPSBmb2JqOw0gICAgdHggPSBwYXJzZUludChkb2JqLnN0eWxlLmxlZnQrMCwxMCk7DSAgICB0
+eSA9IHBhcnNlSW50KGRvYmouc3R5bGUudG9wKzAsMTApOw0gICAgeCA9IG5uNiA/IGUuY2xpZW50
+WCA6IGV2ZW50LmNsaWVudFg7DSAgICB5ID0gbm42ID8gZS5jbGllbnRZIDogZXZlbnQuY2xpZW50
+WTsNICAgIGRvY3VtZW50Lm9ubW91c2Vtb3ZlPW1vdmVtb3VzZTsNICAgIHJldHVybiBmYWxzZTsN
+ICB9DX0NZG9jdW1lbnQub25tb3VzZWRvd249c2VsZWN0bW91c2U7DWRvY3VtZW50Lm9ubW91c2V1
+cD1uZXcgRnVuY3Rpb24oImlzZHJhZz1mYWxzZSIpOwD2/y4AAAAAAAMAGgAMAAAAAAAAAAAAAAAA
+AAAAAAAAAAAARnVuY3Rpb25zLmpz9v8uAAAAAAADABoADAAAAAAAAAAAAAAAAAAAAAAAAAAAAEZ1
+bmN0aW9ucy5qc/b/MwAAAAAAAwAaABEAAAAAAAAAAAAAAAAAAAAAAAAAAABEYXRlUGlja2VyIDEu
+NC5qcz/eBgAA+f/5/yAAAAAAABEABAAMAAAAAAAAAAAAAAAAAAAAAAAAANz/HgD5/wwAIE4AAAAA
+AAAAAGNsb3NlRG9jKCkAAPn/IAAAAAAADQAEAFwAAAAAAAAAAAAAAAAAAAAAAAAA3P9uAPn/XAAg
+TgAAAAAAAAAAaWYgKGRvY3VtZW50LmZvcm1zWzBdLmhhc2JlZW51bmxvY2tlZC52YWx1ZSA9PSAi
+WWVzIikgDQlzaG93dW5Mb2NrKCk7DWVsc2UNCWhpZGV1bkxvY2soKTsNAABf/xAAAgAPAAcAAAAA
+AAAAX/8QAAIADQAHAAAAAAAAAA==
+</rawitemdata></item>
+<item name='$TITLE'><text>Entities</text></item>
+<item name='$Info' sign='true'>
+<rawitemdata type='1'>
+hhgBAIAAAAAAgAAAAQABAP///wAAAAAA
+</rawitemdata></item>
+<item name='$SubForms' sign='true'><textlist><text>Default Fields</text><text
+>HiddenFields</text><text>Searchnav</text><text>Edit Nav</text></textlist></item>
+<item name='$SubForm_RepIDs' sign='true'><textlist><text>0000000000000000</text><text
+>0000000000000000</text><text>0000000000000000</text><text>0000000000000000</text></textlist></item>
+<item name='$HTMLHeadTag' sign='true'><formula>@NewLine + "&lt;base href=\"https://" + Server_Name + "/" + DBPath + "/\" /&gt;" + @NewLine +
+"&lt;script type=\"text/javascript\" src=\"functions.js\"&gt;&lt;/script&gt;" + @NewLine  +
+"&lt;script language=\"javascript\" type=\"text/javascript\" src=\"lib/prototype.js\"&gt;&lt;/script&gt;" + @NewLine+
+"&lt;script language=\"javascript\" type=\"text/javascript\" src=\"util/effects.js\"&gt;&lt;/script&gt;"  + @NewLine +
+"&lt;script language=\"javascript\" type=\"text/javascript\" src=\"/"+@WebDbName+"/js/NamePicker.js\"&gt;&lt;/script&gt;"</formula></item>
+<item name='$StyleSheetList' sign='true'>
+<rawitemdata type='1'>
+9v8qAAAAAAADACEACAAAAAAAAAAAAAAAAAAAAAAAAAAAAG1lbnUuY3Nz9v8yAAAAAAADACEAEAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAGNzcy9OYW1lUGljay5DU1P2/y8AAAAAAAMAIQANAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAZ2xvYmFsYXBwLmNzcz/2/zEAAAAAAAMAIQAPAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAQVNQV2ViRm9ybXMuY3NzPw==
+</rawitemdata></item>
+<item name='$Flags'><text>CD</text></item>
+<item name='$WebFlags' sign='true'><text>F</text></item>
+<item name='$DesignerVersion' sign='true'><text>8.5.3</text></item>
+<item name='$ConflictAction' sign='true'><text>2</text></item>
+<item name='$Fonts'>
+<rawitemdata type='1'>
+i/8oAAEABSZUYWhvbWEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==
+</rawitemdata></item>
+<item name='Query' placeholder='true'>
+<rawitemdata type='0'>
+</rawitemdata></item>
+<item name='SFDCAccount' placeholder='true'>
+<rawitemdata type='0'>
+</rawitemdata></item>
+<item name='SFDCTypeKey' placeholder='true'>
+<rawitemdata type='0'>
+</rawitemdata></item>
+<item name='SPWEdit' placeholder='true'>
+<rawitemdata type='0'>
+</rawitemdata></item>
+<item name='UNID' placeholder='true'>
+<rawitemdata type='0'>
+</rawitemdata></item>
+<item name='Date' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='udocid' placeholder='true'>
+<rawitemdata type='0'>
+</rawitemdata></item>
+<item name='SaveOptions' placeholder='true'>
+<rawitemdata type='0'>
+</rawitemdata></item>
+<item name='ComplexReminder' placeholder='true'>
+<rawitemdata type='0'>
+</rawitemdata></item>
+<item name='TotalLineItems' placeholder='true'>
+<rawitemdata type='0'>
+</rawitemdata></item>
+<item name='SaveExitContinue' placeholder='true'>
+<rawitemdata type='0'>
+</rawitemdata></item>
+<item name='FormName' placeholder='true'>
+<rawitemdata type='0'>
+</rawitemdata></item>
+<item name='ReasonID' placeholder='true'>
+<rawitemdata type='0'>
+</rawitemdata></item>
+<item name='ParentID' placeholder='true'>
+<rawitemdata type='0'>
+</rawitemdata></item>
+<item name='Depth' placeholder='true'>
+<rawitemdata type='0'>
+</rawitemdata></item>
+<item name='RegionName' placeholder='true'>
+<rawitemdata type='0'>
+</rawitemdata></item>
+<item name='CompanyName' placeholder='true'>
+<rawitemdata type='0'>
+</rawitemdata></item>
+<item name='CompanyNumber' placeholder='true'>
+<rawitemdata type='0'>
+</rawitemdata></item>
+<item name='CompanyAddress' placeholder='true'>
+<rawitemdata type='0'>
+</rawitemdata></item>
+<item name='$$Return' placeholder='true'>
+<rawitemdata type='0'>
+</rawitemdata></item>
+<item name='$Fields'><textlist><text>$$Return</text><text>CompanyAddress</text><text
+>CompanyNumber</text><text>CompanyName</text><text>RegionName</text><text
+>Depth</text><text>ParentID</text><text>ReasonID</text><text>Formname</text><text
+>SaveExitContinue</text><text>TotalLineItems</text><text>ComplexReminder</text><text
+>SaveOptions</text><text>udocid</text><text>date</text><text>UNID</text><text
+>SPWEdit</text><text>SFDCTypeKey</text><text>SFDCAccount</text><text>Query</text></textlist></item>
+<item name='$V5ACTIONS' sign='true'>
+<rawitemdata type='1'>
+vRwRAAAAAQABAAAAAQAAAAAAAAAAAAAACAACAHn/bAABAOzp2AABAAAAAAABAAAAAAABAOzp2AAA
+AB8AAAAAAAAAAAADAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAPz/OgAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAEAAAAAAAAAAAAAAAAAAAC+/yYAAAAFAAAAnQEAAAsAAAAAAAAAQ2F0ZWdvcmlfemUA
+AQBOfL7/KAAAAAUAAACdAQAADgAAAAAAAABfRWRpdCBEb2N1bWVudAIAAgq+/ygAAAAFAAAAnQEA
+AA4AAAAAAAAAX1NlbmQgRG9jdW1lbnQDAAMKvv8iAAAABQAAAJ0BAAAIAAAAAAAAAF9Gb3J3YXJk
+BAAECr7/LAAAAAUAAACdAQAAEgAAAAAAAABfTW92ZSBUbyBGb2xkZXIuLi4FAD18vv8uAAAABQAA
+AJ0BAAATAAAAAAAAAF9SZW1vdmUgRnJvbSBGb2xkZXIABgA+fA==
+</rawitemdata></item>
+<item name='$ACTIONS' sign='true'>
+<rawitemdata type='1'>
+vRwRAAAAAQABAAAAAQAAAAAAAAAAAAAACAACAL7/JgAAAAUAAACdAQAACwAAAAAAAABDYXRlZ29y
+aV96ZQABAE58vv8oAAAABQAAAJ0BAAAOAAAAAAAAAF9FZGl0IERvY3VtZW50AgACCr7/KAAAAAUA
+AACdAQAADgAAAAAAAABfU2VuZCBEb2N1bWVudAMAAwq+/yIAAAAFAAAAnQEAAAgAAAAAAAAAX0Zv
+cndhcmQEAAQKvv8sAAAABQAAAJ0BAAASAAAAAAAAAF9Nb3ZlIFRvIEZvbGRlci4uLgUAPXy+/y4A
+AAAFAAAAnQEAABMAAAAAAAAAX1JlbW92ZSBGcm9tIEZvbGRlckAGAD58
+</rawitemdata></item>
+<item name='$PublicAccess' sign='true'><text>1</text></item>
+<item name='$$ScriptName' summary='false' sign='true'><text>Entities</text></item>
+<item name='$Body' sign='true'>
+<rawitemdata type='1'>
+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
+PC9kaXY+zf8IAAAAAACBAoMECACF/wgAAQAACt0GAACK//7/UAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+iv8sAogBAAUAMAIAAAAAAAACAQAACvoBAAAAAAAADgAAAAAA+gEBAB4BBgBTdHJlZXQFAA4AQ29t
+cGFueVN0cmVldDEBAAAACwIFAA4AQ29tcGFueVN0cmVldDIBAAAACwIcAq8A3AA0AAUADgBDb21w
+YW55U3RyZWV0MQEAAgAsICICBQAOAENvbXBhbnlTdHJlZXQyIgKuAKgABQAOAENvbXBhbnlTdHJl
+ZXQxAQAAAAsCBQAOAENvbXBhbnlTdHJlZXQyAQAAAAoCHAKvAHIAGAAFAA4AQ29tcGFueVN0cmVl
+dDGuAFoABQAOAENvbXBhbnlTdHJlZXQxAQAAAAoCBQAOAENvbXBhbnlTdHJlZXQyAQAAAAsCHAKv
+ACQAGAAFAA4AQ29tcGFueVN0cmVldDKuAAwAAQAAAK4ABAC1BwMABwBaAFQACTFTMlM1UzZTN1M4
+UzlTMTBTMTJTMTNTMTRTMTVTMTZTMThSMTlTMjBTMjFTMjJTMjNTMjRTMjZTMjhSMjlTMzBTMzFT
+MzJTMzNTMzRTMzZTMzhTAABcAAUABgBTdHJlZXQBAAIALCAiAgUACwBDb21wYW55Q2l0eQAiAgEA
+AgAsICICBQAMAENvbXBhbnlTdGF0ZSICAQACACwgIgIFAAoAQ29tcGFueVpJUCICAwAHACQAHgAJ
+MFIxUzJTM1M0UzVTNlM3UzhTOVMxMFMxMVMxMlNDb21wYW55QWRkcmVzc3r/LAAAABAAAAAAAAEA
+AAAAAAAAAAAAAAAAIGlucHV0MSB3aWR0aDM2MCAAYg4BAIQAAAAAAAAAAADeBgAAiv/M/wgAAAAA
+AIX/CAABAAAKgQKDBAgAhf8IAAUAAArdBgAAiv/+/1AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIr/QgCA
+AQAFADACAAAAAAAAAgUAAAcOAAAAAAAAAA8AAAAAAA4AAAAMAAEAAgBObwMAaGFzYmVlbnVubG9j
+a2VkAGIOAQCEAAAAAAAAAAAA3gYAAIr/hf8IAAUAAArN/wgAAAAAAIECgv9aAAkAAAAAAAAAAACg
+BQAAoAUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACQAAAACUhKAF
+DQCgBQ0AAAAAAAEAAAAEAAAAgwQJALwGAQAJAIX/CAAFAAAK3QYAAIr//v9QAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAACK/9QAiAEABQAwAgAAAAAAAAIFAAAKqAAAAAAAAAAIAAAAAACoAAAAnAAFAAoASGlk
+ZUNyZWF0ZQEAAQBZAAoCrwB+AD4AAQAyADxzY3JpcHQ+c2V0VGltZW91dCgiaGlzdG9yeS5nbygt
+MikiLDMwMCk7PC9TY3JpcHQ+wgGuAEAAAQAyADxzY3JpcHQ+c2V0VGltZW91dCgiaGlzdG9yeS5n
+bygtMykiLDMwMCk7PC9TY3JpcHQ+wgGuAAQAtQMDAAcACgADAAkxUwAkJFJldHVybmIOAQCEAAAA
+AAAAAAAA3gYAAIr/zP8IAAAAAACF/wgABQAACoECgv9aAAoAAAAAAAAAAACgBQAAoAUAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAACUhwAAAAAAAAAAAAAAAAEA
+AAAEAAAAgwQKAIX/GwAFAAAKPCEtLSBOYW1lUGlja2VyIC0tPgCBAoL/WgALAAAAAAAAAAAAoAUA
+AKAFFABEB+gIjAowDNQNeA8cEcASZBQIFqwXUBn0GpgcPB7gH4QhKCPMJHAmAAEAAAAAlICgBQoA
+oAUKADAqZAABAAAABAAAAIMECwCF/z8ABQAACjxkaXYgaWQ9Ik5hbWVzUGlja2VyIiBzdHlsZT0i
+ZGlzcGxheTpub25lOyB6LWluZGV4OjEiID4AgQKDBAoAhf+JAAUAAAo8c3BhbiBjbGFzcz0icmln
+aHQiPjxpbWcgY2xhc3M9ImxpbmsiIHNyYz0iaW1hZ2VzL2ljb25zL2Nyb3NzLmdpZiIgYWx0PSJD
+bG9zZSIgY2xhc3M9ImxpbmsiIG9uY2xpY2s9Ik5hbWVQaWNrZXIuY2xvc2UoKTsiPjwvc3Bhbj4A
+gQKDBAoAhf89AAUAAAo8c3BhbiBpZD0iTmFtZXNQaWNrZXJMYWJlbCI+U2VsZWN0IFNraWxsIEFn
+ZW50PC9zcGFuPgCBAoMECgCF/74ABQAACjxpbnB1dCBpZD0ic2VhcmNoX3RleHQiIGF1dG9jb21w
+bGV0ZT0ib2ZmIiBuYW1lPSJxIiBzaXplPSIzNSIgdGl0bGU9IlR5cGUgbmFtZSBvZiBBZ2VudCIg
+Lz4gPGltZyBhbHQ9IlNwaW5uZXIiIGlkPSJzZWFyY2hfc3Bpbm5lciIgc3JjPSJzcGFjZXIuZ2lm
+IiBzdHlsZT0iZGlzcGxheTpub25lOyB6LWluZGV4OjEiIC8+gQKDBAoAhf8nAAUAAAo8ZGl2IGlk
+PSJzZWFyY2hfcmVzdWx0cyI+PC9kaXY+AIECgwQKAIX/DgAFAAAKPC9kaXY+gQKDBAoAhf8nAAUA
+AAo8c2NyaXB0IHR5cGU9InRleHQvamF2YXNjcmlwdCI+AIECgwQKAIX/GgAFAAAKTmFtZVBpY2tl
+ci5pbml0KCB7gQKDBAoAhf95AAUAAAogIHByb21wdDogJzxwPjxmb250IHNpemU9IjEiPkJlZ2lu
+IGJ5IGVudGVyaW5nIGZpcnN0IG5hbWUsIHRoZW4gY2xpY2sgdGhlIGRlc2lyZWQgbmFtZSB0byBz
+ZWxlY3QgaXQuPC9mb250PjwvcD4nLACBAoMECgCF/yUABQAACiAgYWRkcmVzc2Jvb2s6ICcvYXNw
+d2ViLm5zZicsAIECgwQKAIX/JAAFAAAKICB2aWV3bmFtZTogJ1NraWxsZWRBZ2VudHMnLIECgwQK
+AIX/EwAFAAAKICBjb2x1bW46IDEAgQKDBAoAhf8LAAUAAAp9KTsAgQKDBAoAhf8RAAUAAAo8L3Nj
+cmlwdD4AgQKDBAoAhf8cAAUAAAo8IS0tIC9OYW1lUGlja2VyIC0tPoECgwQKAIX/DgAFAAAKPC9k
+aXY+gQKDBAoAhf8YAAUAAAo8ZGl2IGlkPSJsb2NrIiA+gQKDBAgAhf8aAAUAAAo8dGFibGUgYm9y
+ZGVyPSIwIiCF/wkABQAACCAAhf81AAUAAAp3aWR0aD0iMzAwIiBjZWxscGFkZGluZz0iMCIgY2Vs
+bHNwYWNpbmc9IjAiID4AgQKDBAgAhf8MAAUAAAo8dHI+gQKDBAgAhf9OAAUAAAo8dGQgIHdpZHRo
+PSIzMDAiIGNsYXNzPSJtZW51MSI+PGI+RG9jdW1lbnQgaXMgbG9ja2VkIGZyb20gZWRpdGluZyBi
+eTog3QYAAIr//v9QAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACK/0AAgAEABQAwAgAAAAAAAAIFAAAKFAAA
+AAAAAAAHAAAAAAAUAAAAEgAFAAgATG9ja2VkYnkDAExvY2tlZDEAYg4BAIQAAAAAAAAAAADeBgAA
+iv+F/xYABQAACjwvYj48L3RkPjwvdHI+gQKDBAgAhf8MAAUAAAo8dHI+gQKDBAgAhf9+AAUAAAo8
+dGQgIHdpZHRoPSIzMDAiIGFsaWduPWNlbnRlcj48YSBocmVmPSJqYXZhc2NyaXB0OnZvaWQoMCki
+IGNsYXNzPSJ2aWV3bmF2cyIgb25jbGljaz1oaWRlTG9jaygpPkNsaWNrIHRvIENsb3NlPC9hPjwv
+dGQ+gQKDBAgAhf8NAAUAAAo8L3RyPgCBAoMECACF/xAABQAACjwvdGFibGU+gQKDBAoAhf8OAAUA
+AAo8L2Rpdj6BAoMECgCF/xkABQAACjxkaXYgaWQ9InVuTG9jayI+AIECgwQIAIX/GgAFAAAKPHRh
+YmxlIGJvcmRlcj0iMCIghf8JAAUAAAggAIX/NQAFAAAKd2lkdGg9IjMwMCIgY2VsbHBhZGRpbmc9
+IjAiIGNlbGxzcGFjaW5nPSIwIiA+AIECgwQIAIX/DAAFAAAKPHRyPoECgwQIAIX/wwAFAAAKPHRk
+ICB3aWR0aD0iMzAwIiBjbGFzcz0ibWVudTEiPjxiPkRvY3VtZW50IGhhcyBiZWVuIHVubG9ja2Vk
+LiAgTm90ZTogVGhhdCB0aGUgY2xpZW50J3MgZG9jdW1lbnQgaXMgc3RpbGwgbG9ja2VkLiBUaGV5
+IG11c3QgcmVvcGVuIHRoZSBkb2N1bWVudCBiZWZvcmUgZWRpdGluZyB3aWxsIGJlIGFsbG93ZWQ8
+L2I+PC90ZD48L3RyPgCBAoMECACF/wwABQAACjx0cj6BAoMECACF/4AABQAACjx0ZCAgd2lkdGg9
+IjMwMCIgYWxpZ249Y2VudGVyPjxhIGhyZWY9ImphdmFzY3JpcHQ6dm9pZCgwKSIgY2xhc3M9InZp
+ZXduYXZzIiBvbmNsaWNrPWhpZGV1bkxvY2soKT5DbGljayB0byBDbG9zZTwvYT48L3RkPoECgwQI
+AIX/DQAFAAAKPC90cj4AgQKDBAgAhf8QAAUAAAo8L3RhYmxlPoECgwQKAIX/DgAFAAAKPC9kaXY+
+gQKDBAgAhf8IAAUAAArN/wgAAAAAAA==
+</rawitemdata></item></note>
+

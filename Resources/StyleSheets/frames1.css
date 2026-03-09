@@ -1,0 +1,34 @@
+#framecontentrightbottom{
+z-index: -1;
+position: absolute;
+top: 550;
+left: 0; /* was 845*/
+width: 990px; /* was 150*/
+height: 45px; /* was 250*/
+background: #E0E0E0;
+color: black;
+border-top: 0px solid black;
+border-left: 1px solid black;
+border-right: 1px solid black;
+border-bottom: 1px solid black;
+}
+
+div#framecontentrightbottom a span {display: none;}
+div#framecontentrightbottom a:hover span {
+display: block;
+position: absolute; 
+top: -150px; 
+left: 250px; 
+width: 425px;
+padding-left: 3px;
+padding-right: 3px;
+padding-top: 3px;
+padding-bottom: 3px;
+border:1px solid #226e0b;
+background-color:#e1f2e4; color:#000;
+margin: 10px; 
+z-index: 100;
+color: #000000; 
+font:11px Arial, Helvetica, sans-serif;
+text-align: left;
+text-decoration: none;}

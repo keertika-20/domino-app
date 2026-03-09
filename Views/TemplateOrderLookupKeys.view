@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<note class='view' xmlns='http://www.lotus.com/dxl' version='11.0' maintenanceversion='1.6'
+ replicaid='8625866C004C8F85'>
+<noteinfo noteid='be2' unid='749823DFCAF55BD5862575F3006309E2' sequence='46'>
+<created><datetime dst='true'>20090714T130145,94-05</datetime></created>
+<modified><datetime dst='true'>20251029T025518,12-05</datetime></modified>
+<revised><datetime dst='true'>20251029T025518,11-05</datetime></revised>
+<lastaccessed><datetime dst='true'>20251029T025518,12-05</datetime></lastaccessed>
+<addedtofile><datetime>20210129T075659,63-06</datetime></addedtofile></noteinfo>
+<updatedby><name>CN=Keertika Kulkarni/O=Embarq</name></updatedby>
+<wassignedby><name>CN=Keertika Kulkarni/O=Embarq</name></wassignedby>
+<item name='$FormulaClass' sign='true'><text>1</text></item>
+<item name='$TITLE' sign='true'><text>TemplateOrderLookupKeys</text></item>
+<item name='$Index' sign='true'><text/></item>
+<item name='$Formula' summary='true' sign='true'><formula compiled='true'>
+SAICAMAAAgAkMgUABwBTZWNDb21wAAUACgBDYXRlZ29yaWVzhQEiAgUADABDb250cmFjdFR5cGUi
+AgUAEgBDZW50dXJpb25BZ3JlZW1lbnQiAgUADwBDUEVUeXBlUHVyY2hhc2UAIgIFAA0ARmluYW5j
+ZUJ1bmRsZQAiAgUACgBQZXJmb3JtQW55IgIFAAcAR292VHlwZQAiAgUADQBRdW90ZU5vblF1b3Rl
+ACICBQAMAE90aGVyT3B0aW9ucyICAwACANIAAgAkNAUABQBUaXRsZQABAAEAfAAiAgUABwBTZWND
+b21wACICBQAKAENhdGVnb3JpZXMiAgUAEgBDZW50dXJpb25BZ3JlZW1lbnQiAgUADwBDUEVUeXBl
+UHVyY2hhc2UAIgIFAAwAQ29udHJhY3RUeXBlIgIFAA0ARmluYW5jZUJ1bmRsZQAiAgUACgBQZXJm
+b3JtQW55IgIFAAcAR292VHlwZQAiAgUADQBRdW90ZU5vblF1b3RlACICBQAMAE90aGVyT3B0aW9u
+cyICAwAFACIAHQAEAAIAAgAJAAQAJDIkNCRDb25mbGljdCRSRUYABAAEAAAAagAFAAQARm9ybQEA
+CQBUZW1wbGF0ZXMACgIFAAQAVHlwZQEABQBPcmRlcgAKAhwCBQAMAE90aGVyT3B0aW9ucwEADABB
+bHdheXMgUHJpbnQLAhwCBQAJACRDb25mbGljdABZARwCAwAHACQAHgAJTDFTNFM1UzhTOVMxMFMx
+MVMxMlMxM1MxNVMxNlM=
+</formula></item>
+<item name='$Collation' summary='true'>
+<rawitemdata type='2'>
+DwABAABEAGYAAAACACQy
+</rawitemdata></item>
+<item name='$ViewFormat' summary='true' sign='true'>
+<rawitemdata type='5'>
+AQACAAYACAAAAFZDAQACAAEA+gAAACYBAQAACgAAAAAAAAAAAAICAAAAVkMAAAIAAAAUAQAAAQEB
+AAAKAAAAAAAAAAAAAgIAAAAkMiP6AAIAwAACACQyBQAHAFNlY0NvbXAABQAKAENhdGVnb3JpZXOF
+ASICBQAMAENvbnRyYWN0VHlwZSICBQASAENlbnR1cmlvbkFncmVlbWVudCICBQAPAENQRVR5cGVQ
+dXJjaGFzZQAiAgUADQBGaW5hbmNlQnVuZGxlACICBQAKAFBlcmZvcm1BbnkiAgUABwBHb3ZUeXBl
+ACICBQANAFF1b3RlTm9uUXVvdGUAIgIFAAwAT3RoZXJPcHRpb25zIgIDAAcAOAAxAAkxUzJTNlM3
+UzhTOVMxMFMxMVMxMlMxM1MxNFMxNVMxNlMxN1MxOFMxOVMyMFMyMVMAJDQUAQIA0gACACQ0BQAF
+AFRpdGxlAAEAAQB8ACICBQAHAFNlY0NvbXAAIgIFAAoAQ2F0ZWdvcmllcyICBQASAENlbnR1cmlv
+bkFncmVlbWVudCICBQAPAENQRVR5cGVQdXJjaGFzZQAiAgUADABDb250cmFjdFR5cGUiAgUADQBG
+aW5hbmNlQnVuZGxlACICBQAKAFBlcmZvcm1BbnkiAgUABwBHb3ZUeXBlACICBQANAFF1b3RlTm9u
+UXVvdGUAIgIFAAwAT3RoZXJPcHRpb25zIgIDAAcAQAA6AAkxUzJTM1M0UzVTNlM3UzhTOVMxMFMx
+MVMxMlMxM1MxNFMxNVMxNlMxN1MxOFMxOVMyMFMyMVMyMlMmAAEAAAABAQAJAQAACgEBDgoAAAEA
+rSsBAAEAAQAAAAAAAAAAAFdDAQEACQAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAP//AAAAAAAAAAAA
+AAAAAABXQwEBAAkAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAD//wAAAAAAAAAAAAAAAAAAQgAAAAAA
+AQD///8ABQD///8AAQAAAAAAAAAAAAAAAAABAP///wABAP///wAAAAEAAAAAAAEAAAAAAAEAAAAA
+AAAACAAAAAAAAQA=
+</rawitemdata></item>
+<item name='$Comment' sign='true'><text/></item>
+<item name='$Flags'><text>Y</text></item>
+<item name='$DesignerVersion' sign='true'><text>8.5.3</text></item></note>
+

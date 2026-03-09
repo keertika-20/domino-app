@@ -1,0 +1,61 @@
+.view tr {
+ font-size: 9pt;
+ font-family : Tahoma; Times New Roman; Helvetica; Arial Narrow, sans-serif; 
+ background-color: #F8F8F0;
+ height: 12px;
+}
+
+.view td {
+    font-family : Tahoma; Times New Roman; Helvetica; Arial Narrow, sans-serif; 
+    font-size: 8pt;
+    font-style: normal; 
+    color: #000000; 
+    font-weight: normal ; 
+    text-decoration: none;
+    height: 10px
+    padding-left: 3px;
+    padding-right: 3px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+}
+
+.view th {
+    font-family : Tahoma; Times New Roman; Helvetica; Arial Narrow, sans-serif; 
+    font-size: 8pt;
+    font-style: normal; 
+    color: #000000; 
+    font-weight: normal ; 
+    text-decoration: none;
+    padding-left: 0px;
+    padding-right: 0px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    height: 10px;
+}
+
+.view a {
+    font-family : Tahoma; Times New Roman; Helvetica; Arial Narrow, sans-serif; 
+    font-size: 8pt;
+    font-style: normal; 
+    font-weight: normal ; 
+    text-decoration: none;
+    color: #0000FF;
+}
+
+.view a:link {
+ color: #0000FF;
+}
+
+.view a:visited {
+ color: #0000FF;
+}
+
+.view a:active {
+ color: #0000FF;
+}
+
+.view a:hover {
+ color: #FF0000;
+ text-decoration: underline;
+ cursor: hand;
+}

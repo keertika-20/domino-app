@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='utf-8'?>
+<note class='view' xmlns='http://www.lotus.com/dxl' version='11.0' maintenanceversion='1.6'
+ replicaid='8625866C004C8F85'>
+<noteinfo noteid='16ce' unid='AA2541DBC4DC8B1D86257C7F007AEE49' sequence='20'>
+<created><datetime>20140214T162243,93-06</datetime></created>
+<modified><datetime dst='true'>20251029T025520,98-05</datetime></modified>
+<revised><datetime dst='true'>20251029T025520,97-05</datetime></revised>
+<lastaccessed><datetime dst='true'>20251029T025520,98-05</datetime></lastaccessed>
+<addedtofile><datetime>20210129T075713,19-06</datetime></addedtofile></noteinfo>
+<updatedby><name>CN=James M. Parman/O=Embarq</name><name>CN=Keertika Kulkarni/O=Embarq</name></updatedby>
+<wassignedby><name>CN=Keertika Kulkarni/O=Embarq</name></wassignedby>
+<item name='$FormulaClass' sign='true'><text>1</text></item>
+<item name='$TITLE' sign='true'><text>XMLSFDCOrderKey</text></item>
+<item name='$Index' sign='true'><text>/O</text></item>
+<item name='$Formula' summary='true' sign='true'><formula compiled='true'>
+gAACACwAAwAkNTYABQALAE9yZGVyTnVtYmVyAAUACgBTRkRDT1BQS0VZIgIDAAUAJgAhAAMAAwAL
+AAkAJDU2U0ZEQ09yZGVySUQkQ29uZmxpY3QABAAEAAAAGgAFAAQAZm9ybQEABgBPcmRlcnMKAgMA
+BwAOAAgACUwxUzJTM1M=
+</formula></item>
+<item name='$Collation' summary='true'>
+<rawitemdata type='2'>
+IgACAABEiGYAAAADAAhmAAMACwAkNTZTRkRDT3JkZXJJRA==
+</rawitemdata></item>
+<item name='$ViewFormat' summary='true' sign='true'>
+<rawitemdata type='5'>
+AQACADkAiwIAAFZDAQADAAAAOgAAAL8AAQAACgABAAAAAAAAAAICAAAAVkMBBAsAAAAAAAAAigAB
+AAAKAAEAAAAAAAAAAgIAAAAkNTY6AAIALAADACQ1NgAFAAsAT3JkZXJOdW1iZXIABQAKAFNGRENP
+UFBLRVkiAgMABwAMAAUACTFTMlMAU0ZEQ09yZGVySUQmAAEAAAABAQAJAQAACgEBDgoAAC8ArSsB
+AAEAAQEAAAAAAAAAAFdDAQEACQAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAP//AAAAAAAAAAAAAAAA
+AABXQwEBAAkAAAAAAAAAAAAAAAAAAAAAAQAQAAAALAD//wAAAAAAAAAAAAAAAAAAQgAQAAAAAQD/
+//8AAQD39/cAAQAAAAAAAAAAAAAAAAABAP///wABAP///wAAAAEAAAAAAAEAAAAAAAEAAAAAAAAA
+9v8rAAAAAAADABMACQAAAAAAAAAAAAAAAAAAAAAAAAAAAHBsdXM1LmdpZj8IAAAAAAABAA==
+</rawitemdata></item>
+<item name='$Comment' sign='true'><text/></item>
+<item name='$Flags'><text>Y</text></item>
+<item name='$DesignerVersion' sign='true'><text>8.5.3</text></item></note>
+

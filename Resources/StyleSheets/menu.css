@@ -1,0 +1,75 @@
+/* Sets the menu dropdown division style */
+#DDMenu {
+               background: #e1f1e4;
+               width: 990px;
+               border-top: 1px solid #000000;
+               border-bottom: 1px solid #000000;
+}
+
+#sddm
+{	margin: 0;
+	padding: 0;
+	z-index: 30}
+
+#sddm li
+{	margin: 0;
+	padding: 0;
+	list-style: none;
+	float: left;
+	font: bold 11px arial}
+
+/* style for the main menu bar */
+#sddm li a
+{	display: block;
+	margin: 0px 0px 0px 0px;
+	padding: 0px 0px;
+	width: 150px;
+	background: #e1f1e4;
+	color: #000000;
+	text-align: left;
+                font-family: Tahoma, Times New Roman, Helvetica, Arial Narrow, sans-serif; 
+                font-size: 8pt;
+                font-weight: normal;
+                font-style: normal;
+	text-decoration: none;
+                border-top: 0px solid #000000;
+                border-bottom: 0px solid #000000}
+
+/* Sets mouseover main menu bar color */
+#sddm li a:hover
+{	background: #e1f1e4;
+        color: #FF0000;}
+
+#sddm div
+{	position: absolute;
+	visibility: hidden;
+	margin: 0;
+	padding: 0;
+	background: #e1f1e4
+	border: 1px solid #000000}
+
+#sddm div a
+{	position: relative;
+	display: block;
+	margin: 0;
+	padding: 1px 10px;
+	width: auto;
+	white-space: nowrap;
+	text-align: left;
+	text-decoration: none;
+	background: #eaeaea;
+	color: #000000;
+	font-family: Tahoma, Times New Roman, Helvetica, Arial Narrow, sans-serif; 
+                font-size: 8pt;
+                font-weight: normal;
+                font-style: normal;
+                border-left: 2px solid #000000;
+                border-right: 2px solid #000000}
+
+#sddm a.lastone{
+                border-bottom: 2px solid #000000;
+}
+
+#sddm div a:hover
+{	background: #eaeaea;
+	color: #FF0000}

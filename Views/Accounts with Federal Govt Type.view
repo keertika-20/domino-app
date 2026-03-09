@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='utf-8'?>
+<note class='view' xmlns='http://www.lotus.com/dxl' version='11.0' maintenanceversion='1.6'
+ replicaid='8625866C004C8F85'>
+<noteinfo noteid='3b06' unid='DECC4BFE354A04348625860E004189C3' sequence='17'>
+<created><datetime dst='true'>20201027T065551,07-05</datetime></created>
+<modified><datetime dst='true'>20251029T025524,89-05</datetime></modified>
+<revised><datetime dst='true'>20251029T025524,88-05</datetime></revised>
+<lastaccessed><datetime dst='true'>20251029T025524,89-05</datetime></lastaccessed>
+<addedtofile><datetime>20210129T075759,05-06</datetime></addedtofile></noteinfo>
+<updatedby><name>CN=Keertika Kulkarni/O=Embarq</name></updatedby>
+<wassignedby><name>CN=Keertika Kulkarni/O=Embarq</name></wassignedby>
+<item name='$FormulaClass' sign='true'><text>1</text></item>
+<item name='$TITLE' sign='true'><text>Accounts with Federal Govt Type</text></item>
+<item name='$Index' sign='true'><text/></item>
+<item name='$Formula' summary='true' sign='true'><formula compiled='true'>
+oAAFACYAIgADAAsACQAEAEFTUENvbnRyYWN0JENvbmZsaWN0JFJFRgQABAAAAE4ABQAEAGZvcm0B
+AAcAQ29udFN1bQAKAmwAHQIFAAcAR292VHlwZQABAAcARmVkZXJhbAAKAhwCBQAJACRDb25mbGlj
+dABZARwCAwAHACYAIAAJTDFTMlMzUzRTNVM2UzdTOFM5UzEwUzExUzEzUzE0Uw==
+</formula></item>
+<item name='$Collation' summary='true'>
+<rawitemdata type='2'>
+GAABAABEAGYAAAALAEFTUENvbnRyYWN0
+</rawitemdata></item>
+<item name='$ViewFormat' summary='true' sign='true'>
+<rawitemdata type='5'>
+AQABAAEACAAAAFZDAQALAAwAAAAAAFAAAQAACgAAAAAAAAAAAAICAAAAQVNQQ29udHJhY3RTUFcg
+Q29udHJhY3QmAAEAAAABAQAJAQAACgEBDgoAAAEArSsBAAEAAQAAAAAAAAAAAFdDAQEACQAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAP//AAAAAAAAAAAAAAAAAABCAAAAAAABAP///wAFAP///wABAAAA
+AAAAAAAAAAAAAAEA////AAEA////AAAAAQAAAAAAAQAAAAAAAQAAAAAAAAAIAAAAAAABAA==
+</rawitemdata></item>
+<item name='$Comment' sign='true'><text/></item>
+<item name='$DesignerVersion' sign='true'><text>8.5.2</text></item>
+<item name='$Flags'><text>Y</text></item></note>
+

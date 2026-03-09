@@ -1,0 +1,301 @@
+.tableClass {
+	}
+a.training {
+     font:11px Arial, Helvetica, sans-serif;
+     text-decoration:underline;
+     color: blue;
+}
+a.training:hover {
+     font:11px Arial, Helvetica, sans-serif;
+     text-decoration:underline;
+     color: red;
+}
+td a.training {
+     font:11px Arial, Helvetica, sans-serif;
+     text-decoration:underline;
+     color: blue;
+}
+td a.training:hover {
+     font:11px Arial, Helvetica, sans-serif;
+     text-decoration:underline;
+     color: red;
+}
+
+a.info{
+    position:fixed; /*this is the key*/
+    z-index:99; background-color:#e0e0e0;
+    color:#000;
+    text-decoration:none}
+a.info:hover{z-index:99; background-color:#c9f5bb}
+a.info span{display: none}
+a.info:hover span{ /*the span will display just on :hover state*/
+    font:12px Arial, Helvetica, sans-serif;
+    display:block;
+    position:absolute;
+    top:-150px; left:290px; width:400px; height:100px;
+    border:1px solid #226e0b;
+    background-color:#e1f2e4; color:#000;
+    text-align: left;
+    padding: 5px;}
+
+
+.box7 {
+background-color: #F6F2F2;
+border: 1px solid gray;
+padding: 1px 0px 0px 2px;
+}
+.box8 {
+background-color: #F6F2F2; 
+border: 1px solid gray;
+padding: 1px 0px 0px 2px;
+}
+
+iframe {
+/*	filter: alpha(opacity=90); */
+	border: 0px solid #000000;
+	position: absolute;
+	top: 200px;
+	left: 125px;
+        visibility: hidden;
+        padding:0px; 
+        margin:0px;
+}
+.multivalue {font-family: Tahoma, sans-serif; color:green} /* used to set the dropdown text to green for multivalue fields */
+.FieldGroup { height:350; width:650; border:solid thin Gray; overflow:auto }
+.FieldGroup1 { height:95; width:180; border:solid thin Gray; overflow:auto }
+textarea#styled2 {
+	width: 950px;
+	height: 100px;
+	border: 2px solid #cccccc;
+	padding: 5px;
+	font:11px Arial, Helvetica, sans-serif;
+}
+textarea#styled3 {
+	width: 750px;
+	height: 100px;
+	border: 2px solid #cccccc;
+	padding: 5px;
+	font:11px Arial, Helvetica, sans-serif;
+}
+
+textarea#styled4{
+	width: 200px;
+	height: 100px;
+	border: 2px solid #cccccc;
+	padding: 5px;
+	font:11px Arial, Helvetica, sans-serif;
+}
+
+textarea#styled5 {
+	width: 750px;
+	height: 250px;
+	border: 2px solid #cccccc;
+	padding: 5px;
+	font:11px Arial, Helvetica, sans-serif;
+}
+
+input.radiox {
+background-color: transparent;
+border: None
+}
+
+
+.width15 {width:15px}		      	   /* used to set the dropdown box size */	
+.width30 {width:30px}		      	   /* used to set the dropdown box size */
+.width40 {width:40px}		      	   /* used to set the dropdown box size */
+.width50 {width:50px}		      	   /* used to set the dropdown box size */		
+.width55 {width:55px}
+.width60 {width:60px}		      	   /* used to set the dropdown box size */	
+.width80 {width:80px}
+.width100 {width:100px}
+.width120 {width:120px}	
+.width140 {width:140px}                    /* used to set the dropdown box size */
+.width160 {width:160px}
+.width170 {width:170px}
+.width180 {width:180px}			   /* used to set the dropdown box size */
+.width190 {width:190px}
+.width200 {width:200px}
+.width220 {width:220px}
+.width240 {width:240px}			   /* used to set the dropdown box size */
+.width260 {width:260px}	
+.width280 {width:280px}	
+.width300 {width:300px}			   /* used to set the dropdown box size */
+.width320 {width:320px}			   /* used to set the dropdown box size */
+.width340 {width:340px}			   /* used to set the dropdown box size */
+.width360 {width:360px}			   /* used to set the dropdown box size */
+.width380 {width:380px}			   /* used to set the dropdown box size */
+.width400 {width:400px}	
+.width420 {width:420px}			   /* used to set the dropdown box size */
+.width460 {width:460px}
+.width480 {width:480px}			   /* used to set the dropdown box size */
+.width540 {width:540px}			   /* used to set the dropdown box size */
+.width600 {width:600px}			   /* used to set the dropdown box size */
+.width660 {width:660px}			   /* used to set the dropdown box size */
+.width720 {width:720px}			   /* used to set the dropdown box size */
+.width800 {width:800px}			   /* used to set the dropdown box size */
+
+.height15 {height:15px;}
+.height30 {height:30px;}
+.height45 {height:45px;}
+.height60 {height:60px;}
+.height75 {height:75px;}
+.height90 {height:90px;}
+.height105 {height:105px;}
+.height120 {height:120px;}
+.height240 {height:240px;}
+.height360 {height:360px;}
+
+#header {font-weight: bold;
+         }
+         
+
+.xspacer {
+         border-top: 1px solid black;
+         border-bottom: 1px solid black;
+         border-left: 1px solid black;
+         border-right: 1px solid black;
+         margin: 0px 0px 0px 0px;
+         padding: 0px 0px 0px 0px;            
+}
+.spacer {
+         border-top: 1px solid black;
+         border-bottom: 1px solid black;
+         border-left: 1px solid black;
+         border-right: 1px solid black;
+         margin: 0px 0px 0px 0px;
+         padding: 0px 0px 0px 0px;   
+         background-color:#DEF3BD
+}
+.spacerLB {
+         border-top: 1px solid black;
+         border-bottom: 1px solid black;
+         border-left: 1px solid black;
+         border-right: 1px solid black;
+         margin: 0px 0px 0px 0px;
+         padding: 0px 0px 0px 0px;   
+         background-color:#C9FAFA
+}
+.spacerBG {
+         border-top: 1px solid black;
+         border-bottom: 1px solid black;
+         border-left: 1px solid black;
+         border-right: 1px solid black;
+         margin: 0px 0px 0px 0px;
+         padding: 0px 0px 0px 0px;   
+         background-color:#A3F76B
+}
+.spacerBB {
+         border-top: 1px solid black;
+         border-bottom: 1px solid black;
+         border-left: 1px solid black;
+         border-right: 1px solid black;
+         margin: 0px 0px 0px 0px;
+         padding: 0px 0px 0px 0px;   
+         background-color:#86BAF9
+}
+.spacerBY {
+         border-top: 1px solid black;
+         border-bottom: 1px solid black;
+         border-left: 1px solid black;
+         border-right: 1px solid black;
+         margin: 0px 0px 0px 0px;
+         padding: 0px 0px 0px 0px;   
+         background-color:#F3F986
+}
+.buttons {
+        font-weight: bold;
+        font-style: italic;
+        font:9px Arial, Helvetica, sans-serif;
+        border-top: 2px solid #000000;
+        border-bottom: 2px solid #000000;
+        border-left: 2px solid #000000;
+        border-right: 2px solid #000000;
+        background-color: #FDFB00; 
+}
+
+.approval {
+        font-weight: bold;
+        font:9px Arial, Helvetica, sans-serif;
+        background-color: #8DC63F;
+        color: white;
+}
+.reset {
+        font-weight: bold;
+        font:9px Arial, Helvetica, sans-serif;
+        background-color: #F69196;
+        color: white;
+}
+
+.caseInfo {
+        font-weight: bold;
+        font:10px Arial, Helvetica, sans-serif;
+        background-color: green;
+        color: #000000;
+        text-decoration:blink;
+}
+
+.displayonly {background:#F6F2F2;
+              border-width:1px;
+              border-style:solid;
+              border-color:black;}
+.required {
+	   color: green}
+.webform{
+        font:11px Arial, Helvetica, sans-serif;
+        color:#000000;}
+
+.webform a {
+        font:11px Arial, Helvetica, sans-serif;
+        color:#000000;}
+
+input.checkbox {
+        background-color: transparent;
+        margin: 0px 0px 0px 0px;
+        padding: 0px 0px 0px 0px;
+        border: None;
+	width: 15px;
+	height: 15px;}
+
+.select {
+        scrollbar-width:5px;
+        margin: 0px 0px 0px 0px;
+        font:11px Arial, Helvetica, sans-serif;}
+
+.input {height: 16px;
+        margin: 0px 0px 0px 0px;
+        font:11px Arial, Helvetica, sans-serif;} 
+
+
+input.disabled {
+	background:#F6F2F2;
+	color: #000000;
+/*        border: 1px solid #FF0000; */
+}
+
+.input1 {height: 18px;
+        margin: 0px 0px 0px 0px;
+        font:12px Arial, Helvetica, sans-serif;}
+
+.h5 {height: 15px;
+        margin: 0px 0px 0px 0px;
+        border: 1px solid #000000;
+        background-color: #FFE736;
+        font:11px Arial, Helvetica, sans-serif;}
+
+.webform .inputbox{
+        height:18px;
+        width:250px;
+        padding:4px 3px 2px 3px;
+        margin:2px 0 10px 3px;
+        border:1px solid #ccc;}
+
+
+.submit{        
+        margin:2px 0 0 3px;
+        background-color:#eee;
+        height:30px;
+        width:80px;
+        padding:0;
+        border:1px solid #ccc;
+        display:block;
+        color:#666;}

@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<note class='view' xmlns='http://www.lotus.com/dxl' version='11.0' maintenanceversion='1.6'
+ replicaid='8625866C004C8F85'>
+<noteinfo noteid='d9ed2' unid='A0532B4F3EBEB6A5862588310058827B' sequence='17'>
+<created><datetime dst='true'>20220427T110645,71-05</datetime></created>
+<modified><datetime dst='true'>20251029T025217,11-05</datetime></modified>
+<revised><datetime dst='true'>20251029T025217,10-05</datetime></revised>
+<lastaccessed><datetime dst='true'>20251029T025217,11-05</datetime></lastaccessed>
+<addedtofile><datetime dst='true'>20220427T110646,16-05</datetime></addedtofile></noteinfo>
+<updatedby><name>CN=Bernadette Famy/O=Embarq</name><name>CN=Keertika Kulkarni/O=Embarq</name></updatedby>
+<wassignedby><name>CN=Keertika Kulkarni/O=Embarq</name></wassignedby>
+<item name='$FormulaClass' sign='true'><text>1</text></item>
+<item name='$Index' sign='true'><text/></item>
+<item name='$Formula' summary='true' sign='true'><formula compiled='true'>
+dAEFAEQAPwAFAA4ACwALAAkABABCaWxsaW5nQWNjb3VudEFTUENvbnRyYWN0TGl2ZUxpbmtVUkwk
+Q29uZmxpY3QkUkVGAAQABAAKAAQAAADWAAUABABmb3JtAQAHAENvbnRTdW0ACgJsAB0CBQAJACRD
+b25mbGljdABZARwCBQALAExpdmVMaW5rVVJMAAEAAAALAhwCBQAOAEJpbGxpbmdBY2NvdW50aAEF
+AA4AQmlsbGluZ0FjY291bnQBAAAACwIcAgUADgBCaWxsaW5nQWNjb3VudKYBAAAAAAAAAAAiQAoC
+HAIFAA4AQmlsbGluZ0FjY291bnQBAAEALQBHAh4BHAIFAA4AQmlsbGluZ0FjY291bnT7AVQBWwEc
+AgQAHAIDAAcAUABKAAlMMVMyUzNTNFM1UzZTN1M5UzEwUzExUzEyUzEzUzE0UzE1UzJFMTZTMjFT
+MjJTMjNTMjRTMjZTMzBTMzFTMzJTMzNTMzhTNDBT
+</formula></item>
+<item name='$Collation' summary='true'>
+<rawitemdata type='2'>
+GwABAABECGYAAAAOAEJpbGxpbmdBY2NvdW50
+</rawitemdata></item>
+<item name='$Collation1' summary='true'>
+<rawitemdata type='2'>
+GwABAABECGYAAAAOAEJpbGxpbmdBY2NvdW50
+</rawitemdata></item>
+<item name='$ViewFormat' summary='true' sign='true'>
+<rawitemdata type='5'>
+AQADAAMACAAAAFZDAQEOAAMAAAAAAFAAAQAACgABAAAAAAAAAAICAAAAVkMAAAsADAAAAAAAUAAB
+AAAKAAAAAAAAAAAAAgIAAABWQwAACwANAAAAAABQAAEAAAoAAAAAAAAAAAACAgAAAEJpbGxpbmdB
+Y2NvdW50QkFOQVNQQ29udHJhY3RTUFcgQ29udHJhY3RMaXZlTGlua1VSTExpdmUgTGlubCBVUkwm
+AAEAAAABAQAJAQAACgEBDgoAAAEArSsBAAEAAQAAAAAAAAAAAFdDAQEACQAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAP//AAAAAAAAAAAAAAAAAABXQwEBAAkAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAD/
+/wAAAAAAAAAAAAAAAAAAV0MBAQAJAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAA//8AAAAAAAAAAAAA
+AAAAAEIAAAAAAAEA////AAUA////AAEAAAAAAAAAAAAAAAAAAQD///8AAQD///8AAAABAAAAAAAB
+AAAAAAABAAAAAAAAAAgAAAAAAAEA
+</rawitemdata></item>
+<item name='$Comment' sign='true'><text/></item>
+<item name='$Flags'><text>PY</text></item>
+<item name='$TITLE' sign='true'><text>BAN ECMS</text></item>
+<item name='$DesignerVersion' sign='true'><text>8.5.3</text></item></note>
+

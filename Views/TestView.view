@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='utf-8'?>
+<note class='view' xmlns='http://www.lotus.com/dxl' version='11.0' maintenanceversion='1.6'
+ replicaid='8625866C004C8F85'>
+<noteinfo noteid='383a' unid='81852660F185437D6525818B003DA4B4' sequence='17'>
+<created><datetime>20170829T164318,60+0530</datetime></created>
+<modified><datetime dst='true'>20251029T025523,31-05</datetime></modified>
+<revised><datetime dst='true'>20251029T025523,30-05</datetime></revised>
+<lastaccessed><datetime dst='true'>20251029T025523,31-05</datetime></lastaccessed>
+<addedtofile><datetime>20210129T075755,69-06</datetime></addedtofile></noteinfo>
+<updatedby><name>CN=Mihir K Swain/O=Embarq</name><name>CN=Keertika Kulkarni/O=Embarq</name></updatedby>
+<wassignedby><name>CN=Keertika Kulkarni/O=Embarq</name></wassignedby>
+<item name='$FormatNote' summary='true' sign='true'>
+<rawitemdata type='4'>
+AQAz370vbkz6tQoMaABQeyWG
+</rawitemdata></item>
+<item name='$FormulaClass' sign='true'><text>1</text></item>
+<item name='$TITLE' sign='true'><text>TestView</text></item>
+<item name='$Index' sign='true'><text/></item>
+<item name='$Formula' summary='true' sign='true'><formula compiled='true'>
+UAAFACAAGwADAAQABAAJAEZsZDFGbGQxJENvbmZsaWN0AAQABAAAABwABQAEAGZvcm0BAAcAdGVz
+dDEyMwAKAgMABwAOAAgACUwxUzJTM1M=
+</formula></item>
+<item name='$Collation' summary='true'>
+<rawitemdata type='2'>
+BgAAAABE
+</rawitemdata></item>
+<item name='$ViewFormat' summary='true' sign='true'>
+<rawitemdata type='5'>
+AQACADoAiwIAAFZDAAAEAAQAAAAAAFAAAQAACgAAAAAAAAAAAAICAAAAVkMAAAQABAAAAAAAUAAB
+AAAKAAAAAAAAAAAAAgIAAABGbGQxRmxkMUZsZDFGbGQyJgABAAAAAQEACQEAAAoBAQ4KAAAvAK0r
+AQABAAEBAAAAAAAAAABXQwEBAAkAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAD//wAAAAAAAAAAAAAA
+AAAAV0MBAQAJAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAA//8AAAAAAAAAAAAAAAAAAEIAEAAAAAEA
+////AAEA9/f3AAEAAAAAAAAAAAAAAAAAAQD///8AAQD///8AAAABAAAAAAABAAAAAAABAAAAAAAA
+AAgAAAAAAAEA
+</rawitemdata></item>
+<item name='$Comment' sign='true'><text/></item>
+<item name='$Flags'><text>PY</text></item>
+<item name='$DesignerVersion' sign='true'><text>8.5.3</text></item>
+<item name='$V5ACTIONS' sign='true'>
+<rawitemdata type='1'>
+vRw/AAAAAQABAAAAAQAAAAAAAAAAAAAACAACAHn/bAABAPDw8AABAAAAAAAJAAAAAAABAPDw8AAA
+AB8AAAAAAAAAAAADAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAPz/OgAAAAAAAQAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAEAAAAAAAAAAAAAAAAAAAC+/0gAAAABAAAAnwEAAAoAAAAAAAAAKFVudGl0bGVkKSgA
+AAAaAAIAog8AAAAAAAABAAQAcGRmMe0CAwAHAAwABQAJMFMwRQC+/0wAAAABAAAAnwEAAAkAAAAA
+AAAAQ3JlYXRlRG9jniwAAAAeAAIA6AMAAAAAAAABAAcAdGVzdDEyMwDtAgMABwAMAAUACTBTMEUA
+</rawitemdata></item></note>
+

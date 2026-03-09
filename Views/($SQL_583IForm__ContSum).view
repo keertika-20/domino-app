@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<note class='view' xmlns='http://www.lotus.com/dxl' version='11.0' maintenanceversion='1.6'
+ replicaid='8625866C004C8F85'>
+<noteinfo noteid='3742' unid='F3443CAF67128A1886257ED100290D60' sequence='15'>
+<created><datetime dst='true'>20151001T022824,00-05</datetime></created>
+<modified><datetime dst='true'>20251029T025522,70-05</datetime></modified>
+<revised><datetime dst='true'>20251029T025522,69-05</datetime></revised>
+<lastaccessed><datetime dst='true'>20251029T025522,70-05</datetime></lastaccessed>
+<addedtofile><datetime>20210129T075754,47-06</datetime></addedtofile></noteinfo>
+<updatedby><name>CN=Mihir K Swain/O=Embarq</name><name>CN=Keertika Kulkarni/O=Embarq</name></updatedby>
+<wassignedby><name>CN=Keertika Kulkarni/O=Embarq</name></wassignedby>
+<item name='$TITLE'><text>($SQL_583IForm__ContSum)</text></item>
+<item name='$Formula' summary='true' sign='true'><formula compiled='true'>
+kgACACAACgBTRkRDT3BwS2V5BQAKAFNGRENPcHBLZXkDAAQABAAFABQAEAABAAoAU0ZEQ09wcEtl
+eQAAQgAFAAQARm9ybQEABwBDb250U3VtAAoCBQATAEFwcHJvdmFsU3VibWl0dGVkRHQAAgCgn2UA
+qH4lZQ0CHAIDAAcAFgAQAAlMMVMyUzNTNFM1UzZTN1M=
+</formula></item>
+<item name='$ViewFormat' summary='true' sign='true'>
+<rawitemdata type='5'>
+AQABAAAACgAAAFZDAQAKAAoAIgAAABQAAQAACgAAAAAAAAAAAAACAAAgU0ZEQ09wcEtleVNGRENP
+cHBLZXkiAAIAIAAKAFNGRENPcHBLZXkFAAoAU0ZEQ09wcEtleQMAJgABAAAAAQEACgEAAAoBAAAK
+AAAAAK0rAAAAAAAAAAAAAAAAAABXQwEAAAoAAAAAAAAAAAAAAAAAAAAAAAAGAAAAAAAAAAAAAAAA
+AAAAAAAAAAAA
+</rawitemdata></item>
+<item name='$Collation' summary='true'>
+<rawitemdata type='2'>
+FwABAABEwGYAAAAKAFNGRENPcHBLZXk=
+</rawitemdata></item>
+<item name='$SQLVIEWUPDATABLE' sign='true'><number>0</number></item></note>
+

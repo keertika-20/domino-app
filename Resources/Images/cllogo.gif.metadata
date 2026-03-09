@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?><note xmlns="http://www.lotus.com/dxl" class="form" maintenanceversion="1.6" replicaid="8625866C004C8F85" version="11.0">
+<noteinfo noteid="e0e" sequence="13" unid="72423982DC625C058625760E005C80B3">
+<created><datetime dst="true">20090810T115022,59-05</datetime></created>
+<modified><datetime dst="true">20251029T025217,99-05</datetime></modified>
+<revised><datetime dst="true">20251029T025217,98-05</datetime></revised>
+<lastaccessed><datetime dst="true">20251029T025217,99-05</datetime></lastaccessed>
+<addedtofile><datetime>20210129T075702,41-06</datetime></addedtofile></noteinfo>
+<updatedby><name>CN=James M. Parman/O=Embarq</name><name>CN=Rajani Kumar/O=Embarq</name><name>CN=James M. Parman/O=Embarq</name><name>CN=Keertika Kulkarni/O=Embarq</name></updatedby>
+<wassignedby><name>CN=Keertika Kulkarni/O=Embarq</name></wassignedby>
+<item name="$TITLE"><text>cllogo.gif</text></item>
+<item name="$FlagsExt" sign="true"><text>D</text></item>
+<item name="$ImagesWide" sign="true"><number>1</number></item>
+<item name="$ImagesHigh" sign="true"><number>1</number></item>
+<item name="$ImagesColorize" sign="true"><number>0</number></item>
+<item name="$DesignerVersion" sign="true"><text>6.5</text></item>
+<item name="$PublicAccess" sign="true"><text>1</text></item>
+
+
+<item name="$MimeType" sign="true"><text>image/gif</text></item>
+<item name="$FileModDT" sign="true"><datetime>20100217T114506,24-06</datetime></item>
+<item name="$Flags"><text>34CiQ</text></item>
+<item name="$ImageNames" sign="true"><text>cllogo.gif</text></item></note>

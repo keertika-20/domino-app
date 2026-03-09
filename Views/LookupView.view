@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<note class='view' xmlns='http://www.lotus.com/dxl' version='11.0' maintenanceversion='1.6'
+ replicaid='8625866C004C8F85'>
+<noteinfo noteid='c2a' unid='DCBF21612A227C06862577B90050D94D' sequence='34'>
+<created><datetime dst='true'>20101011T094305,09-05</datetime></created>
+<modified><datetime dst='true'>20210505T101852,54-05</datetime></modified>
+<revised><datetime dst='true'>20210505T101852,53-05</datetime></revised>
+<lastaccessed><datetime dst='true'>20210505T101852,54-05</datetime></lastaccessed>
+<addedtofile><datetime>20210129T075659,99-06</datetime></addedtofile></noteinfo>
+<updatedby><name>CN=James M. Parman/O=Embarq</name><name>CN=Rajani Kumar/O=Embarq</name><name
+>CN=James M. Parman/O=Embarq</name><name>CN=Keertika Kulkarni/O=Embarq</name></updatedby>
+<wassignedby><name>CN=Keertika Kulkarni/O=Embarq</name></wassignedby>
+<item name='$FormulaClass' sign='true'><text>1</text></item>
+<item name='$Index' sign='true'><text/></item>
+<item name='$Flags'><text>Y</text></item>
+<item name='$DesignerVersion' sign='true'><text>6.5</text></item>
+<item name='$TITLE' sign='true'><text>LookupView</text></item>
+<item name='$ViewFormat' summary='true' sign='true'>
+<rawitemdata type='5'>
+AQADAAYACgAAAFZDAQACAAEAHAAAAMoAAQAACgABAAAAAAAAAAICAAAAVkMAAAgAAAAAAAAA0wAB
+AAAKAAAAAAAAAAAAAgIAAABWQwAABgAAABoAAABtAAEAAAoAAAAAAAAAAAACAgAAACQ1IxwAAgAO
+AAIAJDWQAFYBAwAHAAwABQAJMFMwRQBDdXN0TmFtZVN0YXR1cxoAAgAYAAYAU3RhdHVzBQAGAFN0
+YXR1cwMAJgABAAAAAQEACQEAAAoBAQ4KAAABAK0rAQABAAEAAAAAAAAAAABXQwEBAAoAAAAAAAAA
+AAAAAAAAAAAAAQAAAAAAAAD//wAAAAAAAAAAAAAAAAAAV0MBAQAKAAAAAAAAAAAAAAAAAAAAAAAA
+BAAAAAAA//8AAAAAAAAAAAAAAAAAAFdDAQEACgAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAP//AAAA
+AAAAAAAAAAAAAABCABAAAAABAP///wAFAP///wABAAAAAAAAAAAAAAAAAAEA////AAEA////AAAA
+AQAAAAAAAQAAAAAAAAAAAAAAAAAIAAAAAAABAA==
+</rawitemdata></item>
+<item name='$Formula' summary='true' sign='true'><formula compiled='true'>
+vAAFACoAJQAEAAIACAAGAAkAJDVDdXN0TmFtZVN0YXR1cyRDb25mbGljdAACAA4AAgAkNZAAVgED
+AAcADAAFAAkwUzBFAAIAGAAGAFN0YXR1cwUABgBTdGF0dXMDAAQABAAAAEIABQAEAEZvcm0BAAcA
+Q29udFN1bQAKAgUABABmb3JtAQADAEpDTwAKAh0CBQAJACRDb25mbGljdABZARwCAwAHABgAEgAJ
+TDFTNFM1UzhTOVMxMVMxMlM=
+</formula></item>
+<item name='$Collation' summary='true'>
+<rawitemdata type='2'>
+DwABAABECGYAAAACACQ1
+</rawitemdata></item></note>
+

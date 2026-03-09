@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<note class='form' xmlns='http://www.lotus.com/dxl' version='11.0' maintenanceversion='1.6'
+ replicaid='8625866C004C8F85'>
+<noteinfo noteid='d46' unid='52CB868BD42A7C6E862577900053B7D7' sequence='46'>
+<created><datetime dst='true'>20100831T101425,51-05</datetime></created>
+<modified><datetime dst='true'>20251029T025520,07-05</datetime></modified>
+<revised><datetime dst='true'>20251029T025520,06-05</datetime></revised>
+<lastaccessed><datetime dst='true'>20251029T025520,07-05</datetime></lastaccessed>
+<addedtofile><datetime>20210129T075701,41-06</datetime></addedtofile></noteinfo>
+<updatedby><name>CN=Surya Achanta/O=Embarq</name><name>CN=Keertika Kulkarni/O=Embarq</name></updatedby>
+<wassignedby><name>CN=Keertika Kulkarni/O=Embarq</name></wassignedby>
+<item name='OriginalModTime' sign='true'><datetime dst='true'>20101011T103132,70-05</datetime></item>
+<item name='$HTMLCode' sign='true'>
+<rawitemdata type='1'>
+X/8QAAIADwAHAAAAAAAAAA==
+</rawitemdata></item>
+<item name='$TITLE'><text>GetWork</text></item>
+<item name='$Info' sign='true'>
+<rawitemdata type='1'>
+hhgBAIAAAAAAgAAAAQABAP///wAQAAAA
+</rawitemdata></item>
+<item name='$Flags'><text>CUAx3</text></item>
+<item name='$DesignerVersion' sign='true'><text>8.5.2</text></item>
+<item name='$$ScriptName' summary='false' sign='true'><text>GetWork</text></item>
+<item name='$Body' sign='true'>
+<rawitemdata type='1'>
+gQKC/1oAAQAAAAAAAAAAAKAFAACgBQgA0AKgBXAIQAsQDuAQsBOAFgAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAABAAAAAJSEoAUKAKAFCgAAAGQAAQAAAAQAAACDBAEAzP8IAAAAAACF/7cAAQAACjxk
+aXYgaWQ9IkdldFdvcmsiIHN0eWxlPSJwb3NpdGlvbjphYnNvbHV0ZTsgd2lkdGg6MTAwJTsgaGVp
+Z2h0OjEwMCU7IGJhY2tncm91bmQtY29sb3I6I0RFRjNCRDsgYm9yZGVyOjIgc29saWQgYmxhY2s7
+IHotaW5kZXg6MTAxOyB2aXNpYmlsaXR5OmhpZGRlbjtmaWx0ZXI6IGFscGhhKG9wYWNpdHk9NTAp
+Ij4AgQKDBAEAhf8OAAEAAAo8L2Rpdj6BAoMEAQCF/8UAAQAACiAgICAgPGRpdiBpZD0ibG9hZGlu
+ZyIgY2xhc3M9ImxvYWRpbmctaW52aXNpYmxlIiBzdHlsZT0icG9zaXRpb246cmVsYXRpdmU7IGxl
+ZnQ6Mzk5cHg7IHRvcDoyNDBweDsgd2lkdGg6MjAwcHg7IGJvcmRlcjoxIHNvbGlkIHJlZDsgYmFj
+a2dyb3VuZC1jb2xvcjojREVGM0JEOyB6LWluZGV4OjEwMjsgdmlzaWJpbGl0eTpoaWRkZW4iPgCB
+AoMEAQCF/1IAAQAACiAgICAgPGZvbnQgc2l6ZT0iMnB0Ij48Yj5Qcm9jZXNzaW5nIEdldFdvcmsv
+R2V0QXBwcm92YWwgcmVxdWVzdDwvYj48L2ZvbnQ+gQKDBAEAhf8IAAEAAAqBAoMEAQCF/w4AAQAA
+CjwvZGl2Ps3/CAAAAAAA
+</rawitemdata></item></note>
+

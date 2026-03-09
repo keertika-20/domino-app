@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?><note xmlns="http://www.lotus.com/dxl" class="filter" maintenanceversion="1.6" replicaid="8625866C004C8F85" version="11.0">
+<noteinfo noteid="a8e" sequence="18" unid="D7F811AE428BF7A78625757F0060A5C8">
+<created><datetime dst="true">20090320T123538,96-05</datetime></created>
+<modified><datetime dst="true">20251029T025517,91-05</datetime></modified>
+<revised><datetime dst="true">20251029T025517,90-05</datetime></revised>
+<lastaccessed><datetime dst="true">20251029T025517,91-05</datetime></lastaccessed>
+<addedtofile><datetime>20210129T075657,97-06</datetime></addedtofile></noteinfo>
+<updatedby><name>CN=James M. Parman/O=Embarq</name><name>CN=Keertika Kulkarni/O=Embarq</name></updatedby>
+<wassignedby><name>CN=Keertika Kulkarni/O=Embarq</name></wassignedby>
+<item name="$TITLE" sign="true"><text>DatePicker 1.4.js</text></item>
+<item name="$Flags"><text>h534Q</text></item>
+<item name="$PublicAccess" sign="true"><text>1</text></item>
+<item name="$DesignerVersion" sign="true"><text>8.5.3</text></item>
+
+<item name="$POID"><datetime dst="true">20140923T093330,94-05</datetime></item></note>

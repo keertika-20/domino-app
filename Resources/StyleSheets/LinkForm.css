@@ -1,0 +1,15 @@
+#Formlinks{
+position: absolute;
+top: 170;
+bottom: 300; 
+left: 100;
+width: 600px; /*Width of frame div*/
+height: 100px;
+overflow: hidden; /*Disable scrollbars. Set to "scroll" to enable*/
+background: #E0E0E0;
+color: black;
+border: 2px solid black;
+}
+.innerlink{
+margin: 15px; /*Margins for inner DIV inside each DIV (to provide padding)*/
+}

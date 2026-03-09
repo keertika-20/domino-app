@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+<note class='view' xmlns='http://www.lotus.com/dxl' version='11.0' maintenanceversion='1.6'
+ replicaid='8625866C004C8F85'>
+<noteinfo noteid='c3e' unid='B9810CE968549FA4862575C8007419EF' sequence='51'>
+<created><datetime dst='true'>20090601T160808,15-05</datetime></created>
+<modified><datetime dst='true'>20251029T025534,74-05</datetime></modified>
+<revised><datetime dst='true'>20251029T025534,73-05</datetime></revised>
+<lastaccessed><datetime dst='true'>20251029T025534,74-05</datetime></lastaccessed>
+<addedtofile><datetime>20210129T075700,09-06</datetime></addedtofile></noteinfo>
+<updatedby><name>CN=James M. Parman/O=Embarq</name><name>CN=Keertika Kulkarni/O=Embarq</name></updatedby>
+<wassignedby><name>CN=Keertika Kulkarni/O=Embarq</name></wassignedby>
+<item name='$FormulaClass' sign='true'><text>1</text></item>
+<item name='$TITLE' sign='true'><text>SFDCOppKEY</text></item>
+<item name='$Index' sign='true'><text/></item>
+<item name='$Formula' summary='true' sign='true'><formula compiled='true'>
+igAFAEAAOwAFAAoACwALAAkABABTRkRDT3BwS2V5c2ZkY3R5cGVrZXlBU1BDb250cmFjdCRDb25m
+bGljdCRSRUYABAAEAAAALgAFAAQARm9ybQEABwBDb250U3VtAAoCBQAJACRDb25mbGljdABZARwC
+AwAHABYAEAAJTDFTMlMzUzRTNVM3UzhT
+</formula></item>
+<item name='$Collation' summary='true'>
+<rawitemdata type='2'>
+FwABAABEQGYAAAAKAFNGRENPcHBLZXk=
+</rawitemdata></item>
+<item name='$ViewFormat' summary='true' sign='true'>
+<rawitemdata type='5'>
+AQADAAUACAAAAFZDAQAKAAEAAAAAALIAAQAACgAAAAAAAAAAAAICAAAAVkMAAAsAAAAAAAAAUAAB
+AAAKAAAAAAAAAAAAAgIAAABWQwAACwAAAAAAAABQAAEAAAoAAAAAAAAAAAACAgAAAFNGRENPcHBL
+ZXkjc2ZkY3R5cGVrZXlBU1BDb250cmFjdCYAAQAAAAEBAAkBAAAKAQEOCgAAAQCtKwEAAQABAAAA
+AAAAAAAAV0MBAQAJAAAAAAAAAAAAAAAAAAAAAAEAAgAAAAAA//8AAAAAAAAAAAAAAAAAAFdDAQEA
+CQAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAP//AAAAAAAAAAAAAAAAAABXQwEBAAkAAAAAAAAAAAAA
+AAAAAAAAAAAEAAAAAAD//wAAAAAAAAAAAAAAAAAAQgAAAAAAAQD///8ABQD///8AAQAAAAAAAAAA
+AAAAAAABAP///wABAP///wAAAAEAAAAAAAEAAAAAAAEAAAAAAAAACAAAAAAAAQA=
+</rawitemdata></item>
+<item name='$FormFormula' summary='true' sign='true'><formula>"Temp"</formula></item>
+<item name='$Comment' sign='true'><text/></item>
+<item name='$Flags'><text>Y</text></item>
+<item name='$DesignerVersion' sign='true'><text>8.5.3</text></item></note>
+

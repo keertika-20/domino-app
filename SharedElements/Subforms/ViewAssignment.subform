@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='utf-8'?>
+<note class='form' xmlns='http://www.lotus.com/dxl' version='11.0' maintenanceversion='1.6'
+ replicaid='8625866C004C8F85'>
+<noteinfo noteid='d22' unid='C99F7E4328A2877C86257627004EAF8D' sequence='35'>
+<created><datetime dst='true'>20090904T091927,49-05</datetime></created>
+<modified><datetime dst='true'>20210505T101851,68-05</datetime></modified>
+<revised><datetime dst='true'>20210505T101851,67-05</datetime></revised>
+<lastaccessed><datetime dst='true'>20210505T101851,68-05</datetime></lastaccessed>
+<addedtofile><datetime>20210129T075701,23-06</datetime></addedtofile></noteinfo>
+<updatedby><name>CN=James M. Parman/O=Embarq</name><name>CN=Rajani Kumar/O=Embarq</name><name
+>CN=James M. Parman/O=Embarq</name><name>CN=Keertika Kulkarni/O=Embarq</name></updatedby>
+<wassignedby><name>CN=Keertika Kulkarni/O=Embarq</name></wassignedby>
+<item name='$HTMLCode' sign='true'>
+<rawitemdata type='1'>
+X/8QAAIADwAHAAAAAAAAAA==
+</rawitemdata></item>
+<item name='$TITLE'><text>ViewAssignment</text></item>
+<item name='$Info' sign='true'>
+<rawitemdata type='1'>
+hhgBAIAAAAAAgAAAAQABAP///wAQAAAA
+</rawitemdata></item>
+<item name='$Flags'><text>CUAx3</text></item>
+<item name='$DesignerVersion' sign='true'><text>6.5</text></item>
+<item name='AssignedView' placeholder='true'>
+<rawitemdata type='0'>
+</rawitemdata></item>
+<item name='$Fields'><text>AssignedView</text></item>
+<item name='$$ScriptName' summary='false' sign='true'><text>ViewAssignment</text></item>
+<item name='$Body' sign='true'>
+<rawitemdata type='1'>
+gQKC/1oAAQAAAAAAAAAAAKAFAACgBQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAABAAAAAJSHAAAAAAAAAAAAAAAAAQAAAAQAAACDBAEAhf8IAAEAAArdBgAAiv/+/1AA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAIr/SACIAQAFADACAAAAAAAAAgEAAAoYAAAAAAAAAAwAAAAAABgA
+AAAWAAUADABBc3NpZ25lZFZpZXcDAEFzc2lnbmVkVmlld94GAACK/4X/CAABAAAK
+</rawitemdata></item></note>
+

@@ -1,0 +1,30 @@
+#popitmenu{
+position: absolute;
+background-color:  #DEF3BD;
+border:1px solid #000000;
+font-family: Tahoma, Times New Roman, Helvetica, Arial Narrow, sans-serif; 
+font-size: 8px;
+font-weight: normal;
+font-style: normal;
+
+line-height: 20px;
+z-index: 9000;
+visibility: hidden;
+}
+
+img.floatLeft { 
+    float: left; 
+    margin: 2px; 
+}
+
+#popitmenu a{
+text-decoration: none;
+padding-left: 2px;
+color: black;
+display: block;
+}
+
+#popitmenu a:hover{ /*hover background color*/
+background-color: #DEF3BD;
+color:red;
+}

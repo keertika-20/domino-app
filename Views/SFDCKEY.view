@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<note class='view' xmlns='http://www.lotus.com/dxl' version='11.0' maintenanceversion='1.6'
+ replicaid='8625866C004C8F85'>
+<noteinfo noteid='c0e' unid='D3DA995103227609862575CA004E0BA3' sequence='38'>
+<created><datetime dst='true'>20090603T091227,87-05</datetime></created>
+<modified><datetime dst='true'>20210505T101852,81-05</datetime></modified>
+<revised><datetime dst='true'>20210505T101852,80-05</datetime></revised>
+<lastaccessed><datetime dst='true'>20220528T020032,37-05</datetime></lastaccessed>
+<addedtofile><datetime>20210129T075659,85-06</datetime></addedtofile></noteinfo>
+<updatedby><name>CN=James M. Parman/O=Embarq</name><name>CN=Rajani Kumar/O=Embarq</name><name
+>CN=James M. Parman/O=Embarq</name><name>CN=Keertika Kulkarni/O=Embarq</name></updatedby>
+<wassignedby><name>CN=Keertika Kulkarni/O=Embarq</name></wassignedby>
+<item name='$FormulaClass' sign='true'><text>1</text></item>
+<item name='$Index' sign='true'><text/></item>
+<item name='$DesignerVersion' sign='true'><text>6.5</text></item>
+<item name='$Flags'><text>Y</text></item>
+<item name='$TITLE' sign='true'><text>SFDCKEY</text></item>
+<item name='$ViewFormat' summary='true' sign='true'>
+<rawitemdata type='5'>
+AQABAAEACAAAAFZDAQALAAEAJgAAAIsAAQAACgAAAAAAAAAAAAICAAAAU0ZEQ0FjY291bnQjJgAC
+ACQACwBTRkRDQWNjb3VudAAFAAsAU0ZEQ0FjY291bnQAAwAmAAEAAAABAQAJAQAACgEBDgoAAAEA
+rSsBAAEAAQAAAAAAAAAAAFdDAQEACQAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAP//AAAAAAAAAAAA
+AAAAAABCAAAAAAABAP///wAFAP///wABAAAAAAAAAAAAAAAAAAEA////AAEA////AAAAAQAAAAAA
+AQAAAAAAAAAAAAAAAAAIAAAAAAABAA==
+</rawitemdata></item>
+<item name='$Formula' summary='true' sign='true'><formula compiled='true'>
+lAAFACYAIgADAAsACQAEAFNGRENBY2NvdW50JENvbmZsaWN0JFJFRgIAJAALAFNGRENBY2NvdW50
+AAUACwBTRkRDQWNjb3VudAADAAQABAAAAC4ABQAEAEZvcm0BAAcAQ29udFN1bQAKAgUACQAkQ29u
+ZmxpY3QAWQEcAgMABwAWABAACUwxUzJTM1M0UzVTN1M4Uw==
+</formula></item>
+<item name='$Collation' summary='true'>
+<rawitemdata type='2'>
+GAABAABEAGYAAAALAFNGRENBY2NvdW50
+</rawitemdata></item></note>
+

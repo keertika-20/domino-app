@@ -1,0 +1,561 @@
+
+
+input.btn {
+  color:#050;
+  font: bold 84% 'trebuchet ms',helvetica,sans-serif;
+  background-color:#fed;
+  border: 1px solid;
+  border-color: #696 #363 #363 #696;
+  filter:progid:DXImageTransform.Microsoft.Gradient
+  (GradientType=0,StartColorStr='#ffffffff',EndColorStr='#ffeeddaa');
+}
+
+div#swat {
+   font-family: Tahoma; Arial Narrow, Helvetica, sans-serif; 
+    font-size: 9pt; 
+    color: #000000;
+    font-weight: bold;
+    padding: 0px;
+    text-decoration: underline;
+    text-align: left;}
+div#swat2 {
+    font-family: Tahoma; Arial Narrow, Helvetica, sans-serif; 
+    font-size: 9pt; 
+    color: #000000;
+    font-weight: bold;
+    padding: 0px;
+    text-decoration: underline;
+    text-align: left;}
+
+p.Company{
+    white-space: nowrap;}
+
+div#consumed a:hover {
+    color: #411; 
+    background: #white;
+    border-right: 0px double white;}
+
+div#consumed a span {display: none;}
+
+div#consumed a:hover span {
+    display: block;
+    position: absolute;
+     top: 80px;
+    left: 275px; 
+    width: 525px;
+    height: 50px;
+    overflow: auto;
+    padding: 5px;
+    PADDING-TOP: 0px;
+    PADDING-Bottom: 0px;
+    margin: 0px;
+    color: #000;
+    background: #ffc;
+    border: 2px solid #000;
+    text-decoration : none;
+    z-index: 9999;
+    font: 11px arial, Verdana, sans-serif; text-align: left;}
+
+div#links a {
+    font-family: Tahoma; Arial Narrow, Helvetica, sans-serif; 
+    font-size: 9pt; 
+    font-style: normal; 
+    color: #000000; 
+    font-weight: normal;
+    text-decoration: none;}
+
+div#links a:hover {
+    color: #411; 
+    background: #white;
+    border-right: 0px double white;}
+
+div#links a span {display: none;}
+
+div#links a:hover span {
+    display: block;
+    position: absolute;
+    top: 130px;
+    left: 265px; 
+    width: 525px;
+    height: 150px;
+    overflow: auto;
+    padding: 5px;
+    margin: 0px;
+    color: #000;
+    background: #E1F2E4;
+    border: 2px solid #000;
+    font-weight: normal;
+    text-decoration : none;
+    z-index: 9999;
+    font-family: Tahoma; Times New Roman; Arial Narrow, Helvetica, sans-serif; 
+    font-size: 9pt; 
+    text-align: left;}
+
+/* The TH style is used for view column header display line */
+TH{
+    font-family: Tahoma; Times New Roman; Arial Narrow, Helvetica, sans-serif; 
+    color: #000000;
+    font-size: 9pt;
+    font-weight: normal;
+    background: #CCCCCC;
+    padding: 0px;
+    text-decoration: underline;
+    text-align: left;}
+
+a{
+    font-family: Tahoma; Times New Roman; Arial Narrow, Helvetica, sans-serif; 
+    font-size: 9pt; 
+    font-style: normal; 
+    color: #800080; 
+    font-weight: normal;
+    text-decoration: none}
+
+body{
+    margin-top : 0pt;
+    margin-left : 0pt;
+    font-family: Tahoma; Times New Roman; Arial Narrow, Helvetica, sans-serif; 
+    font-size: 8pt; 
+    font-style: normal; 
+    background-attachment : scroll;
+    background-position : top right;
+    background-repeat : no-repeat;}
+
+h1{ font : bold 16pt Arial Narrow, Helvetica, sans-serif;}
+
+h2{ font : normal 10pt Arial Narrow, Helvetica, sans-serif; color: #000000;}
+
+h5{ font : normal 8pt Arial Narrow, Helvetica, sans-serif; color : #FFFFFF;}
+
+hr{ color : #999999; height : 1pt;}
+
+td{
+    font-family : Tahoma; Times New Roman; Helvetica; Arial Narrow, sans-serif; 
+    font-size: 9pt;
+    font-style: normal; 
+    vertical-align : top;
+    table-layout: fixed;
+    color : #000000;
+    font-weight: normal ;
+    margin: 0px 0px 0px 0px;
+    padding: 0px 0px 0px 0px;    
+    text-decoration: none;}
+
+td a{
+    font-family: Tahoma; Times New Roman; Arial Narrow, Helvetica, sans-serif; 
+    font-size: 9pt; 
+    font-style: normal; 
+    color: #000000; 
+    font-weight: normal;
+    text-decoration: none}
+
+table{ padding : 0pt; border-spacing: 0;}
+
+/* Use @media so that Netscape ignores this rule. Netscape goes balloon if you try to redefine */
+
+@media all{
+    input, textarea, select{
+	border-top : solid 1pt #847D71;
+	border-right : solid 1pt #CCCCCC;
+	border-left : solid 1pt #847D71;
+	border-bottom : solid 1pt #CCCCCC;
+	color : #666666;
+	font : normal 9pt arial;
+	scrollbar-base-color : ThreedFace;
+	scrollbar-3dlight-color : InactiveBorder;}}
+
+.button{
+	border-bottom : solid 0pt #847D71;
+	border-left : solid 0pt #CCCCCC;
+	border-right : solid 0pt #847D71;
+	border-top : solid 0pt #CCCCCC;
+	background-color: #E8E8E8;}
+
+.noborder{border : none;}
+
+.menu { 
+    font-family: Arial, Helvetica, sans-serif; 
+    font-size: 8pt; 
+    font-style: normal; 
+    color: #999999; 
+    text-align: center; 
+    font-weight: bold ;
+    text-decoration: none}
+
+.menu:hover { 
+    font-family: Arial, Helvetica, sans-serif; font-size: 8pt; 
+    font-style: normal; color: black; 
+    font-weight: bold ; text-decoration: none}
+
+/* Menu1 is used on the HOME links line */
+.menu1 { 
+    font-family : Tahoma; Times New Roman; Helvetica; Arial Narrow, sans-serif; 
+    font-size: 8pt;
+    font-style: normal; color: Black; text-align: center; 
+    first-letter color:#ff0000 font-size:xx-large; 
+    font-weight: none ; text-decoration: none}
+
+.menu1:hover { 
+    font-family : Tahoma; Times New Roman; Helvetica; Arial Narrow, sans-serif; 
+    font-size: 8pt;
+    font-style: normal; color: green; 
+    font-weight: normal ; text-decoration: none}
+
+.menu2 { 
+    font-family : Tahoma; Times New Roman; Helvetica; Arial Narrow, sans-serif; 
+    font-size: 9pt;
+    font-style: normal; color: Black; text-align: center; 
+    font-weight: none ; text-decoration: none}
+
+.menu2:hover { 
+    font-family : Tahoma; Times New Roman; Helvetica; Arial Narrow, sans-serif; 
+    font-size: 9pt;
+    font-style: normal; color: Red; 
+    font-weight: normal ; text-decoration: none}
+
+.menu3 { 
+    font-family: Arial, Helvetica, sans-serif; font-size: 8pt; 
+    font-style: normal; color: #999999; text-align: center; 
+    font-weight: bold ; text-decoration: none}
+
+.menu3:hover { 
+    font-family: Arial, Helvetica, sans-serif; font-size: 8pt; 
+    font-style: normal; color: black; 
+    font-weight: none ; text-decoration: none}
+
+.menu4 { 
+    font-family: Tahoma; Arial Narrow, Helvetica, sans-serif; 
+    font-size: 9pt; 
+    font-style: normal; 
+    color: black; 
+    text-align: left; 
+    font-weight: normal ; 
+    text-decoration: none}
+
+.menu5 { 
+    font-family: Tahoma; Arial Narrow, Helvetica, sans-serif; 
+    font-size: 9pt; 
+    font-style: normal; 
+    color: black; 
+    text-align: right; 
+    font-weight: none ; 
+    text-decoration: none}
+.menu6 { 
+    font-family: Tahoma; Arial Narrow, Helvetica, sans-serif; 
+    font-size: 9pt; 
+    font-style: normal; 
+    color: black; 
+    text-align: left; 
+    font-weight: normal;
+    background: none; 
+    text-decoration: none}
+.menu7 { 
+    font-family: Tahoma; Arial Narrow, Helvetica, sans-serif; 
+    font-size: 9pt; 
+    font-style: normal; 
+    color: black; 
+    font-weight: normal ; 
+    text-decoration: none}
+
+.btns { 
+    font-family: Arial, Helvetica, sans-serif; font-size: 8pt; 
+    font-style: normal; color: red; 
+    font-weight: bold ; text-decoration: none}
+
+.btns:hover { 
+    font-family: Arial, Helvetica, sans-serif; font-size: 8pt; 
+    font-style: normal; color: black; 
+    font-weight: bold ; text-decoration: underline}
+
+.topmenu { 
+    font-family: arial, Helvetica, sans-serif; font-size: 8pt; 
+    font-style: normal; color: white; 
+    font-weight: none ; text-decoration: none}
+
+.topmenu:hover { 
+    font-family: Arial, Helvetica, sans-serif; font-size: 8pt; 
+    font-style: normal; color: black; 
+    font-weight: none ; text-decoration: none}
+
+.site {
+    font-family: Arial, Helvetica, sans-serif; font-size: 8pt; 
+    color: #FFFFFF; text-decoration: none; text-align: justify; 
+    background-color: #000000; border: 1pt #FFFFFF solid; cursor: hand}
+
+.link { 
+    font-family: arial, Helvetica, sans-serif; font-size: 8pt; 
+    color: green; text-decoration: none }
+
+/* Following used for View Dropdown menues */
+a.topMenux
+{
+    color: black;
+    font-family:  Arial, Helvetica, sans-serif;
+    font-size: 8pt;
+    text-decoration: none;
+    font-weight: normal;
+}
+a.topMenux:hover {
+    color: red;
+    font-family:  Arial, Helvetica, sans-serif;
+    font-size: 8pt;
+    text-decoration: none;
+    font-weight: normal;
+}
+a.subMenux
+{
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 8pt;
+    text-decoration: none;
+    font-weight: normal;
+}
+a.subMenux:hover
+{
+    color: red;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 8pt;
+    text-decoration: none;
+    font-weight: normal;
+}
+
+.formfields 
+{
+    font-family: Tahoma; Arial Narrow, Helvetica, sans-serif; 
+    font-size: 9pt; 
+    table-layout: fixed;
+    border-top : solid 0pt #999999;
+    border-right : solid 0pt #999999;
+    border-left : solid 0pt #999999;
+    border-bottom : solid 0pt #999999;
+    color : #666666;
+}
+.viewnavs {
+    font-family: Tahoma; Arial Narrow, Helvetica, sans-serif; 
+    font-size: 9pt; 
+    font-weight: normal;
+    text-decoration : none;
+    table-layout: fixed;
+    border-top : solid 1pt #999999;
+    border-right : solid 0pt #999999;
+    border-left : solid 0pt #999999;
+    border-bottom : solid 1pt #999999;
+    color : #666666;
+}
+.viewnavsb {
+    font : normal 8pt Arial, Helvetica, sans-serif;
+    vertical-align : middle;
+    table-layout: fixed;
+    border-top : solid 1pt #999999;
+    border-right : solid 0pt #999999;
+    border-left : solid 0pt #999999;
+    border-bottom : solid 1pt #999999;
+    color : #666666;
+}
+.viewleft 
+{
+	font : normal 8pt Arial, Helvetica, sans-serif;
+	vertical-align : top;
+	table-layout: fixed;
+	border-top : solid 0pt #999999;
+	border-right : solid 0pt #999999;
+	border-left : solid 0pt #999999;
+	border-bottom : solid 1pt #999999;
+	color : #666666;
+	background-color: #F1F1F1;
+}
+.viewright 
+{
+	font : normal 8pt Arial, Helvetica, sans-serif;
+	vertical-align : top;
+	table-layout: fixed;
+	border-top : solid 0pt #999999;
+	border-right : solid 0pt #999999;
+	border-left : solid 0pt #999999;
+	border-bottom : solid 1pt #999999;
+	color : #666666;
+	background-color: #F1F1F1;
+}
+.viewleftb
+{
+	font : normal 8pt Arial, Helvetica, sans-serif;
+	vertical-align : bottom;
+	table-layout: fixed;
+	border-top : solid 1pt #999999;
+	border-right : solid 0pt #999999;
+	border-left : solid 0pt #999999;
+	border-bottom : solid 0pt #999999;
+	color : #666666;
+	background-color: #F1F1F1;
+}
+.viewrightb 
+{
+	font : normal 8pt Arial, Helvetica, sans-serif;
+	vertical-align : bottom;
+	table-layout: fixed;
+	border-top : solid 1pt #999999;
+	border-right : solid 0pt #999999;
+	border-left : solid 0pt #999999;
+	border-bottom : solid 0pt #999999;
+	color : #666666;
+	background-color: #F1F1F1;
+}
+.popup {
+        font : normal 7pt arial, Helvetica, sans-serif;
+        color : #FF0000;
+        text-decoration : none;
+        font-weight: bold;
+}
+
+/* the following are used to display the popup information windows */
+#Over {
+    position: absolute;
+    background: #ffc;
+    padding: 2px;
+    border: 2px solid #000;
+    z-index: 1;
+    visibility: hidden;
+    top: 1px;
+    left: 1px;
+    width: 670px;
+    height: 250px;
+    overflow: visible;
+    font-family: Tahoma; Arial Narrow, Helvetica, sans-serif; 
+    font-size: 7pt; 
+    font-style: normal; 
+    color: #000000; 
+    font-weight: normal;
+    text-decoration: none;
+}
+
+#note1 {
+    position: absolute;
+    background: #ffc;
+    padding: 2px;
+    border: 2px solid #000;
+    z-index: 1;
+    visibility: hidden;
+    top: 1px;
+    left: 1px;
+    width: 670px;
+    height: 250px;
+    overflow: visible;
+    font-family: Tahoma; Arial Narrow, Helvetica, sans-serif; 
+    font-size: 7pt; 
+    font-style: normal; 
+    color: #000000; 
+    font-weight: normal;
+    text-decoration: none;
+}
+#TotalNIBS {
+    position: absolute;
+    background: #ffc;
+    padding: 2px;
+    border: 2px solid #000;
+    z-index: 1;
+    visibility: hidden;
+    top: 1px;
+    left: 1px;
+    width: 670px;
+    height: 250px;
+    overflow: visible;
+    font-family: Tahoma; Arial Narrow, Helvetica, sans-serif; 
+    font-size: 5pt; 
+    font-style: normal; 
+    color: #000000; 
+    font-weight: normal;
+    text-decoration: none;
+}
+#RevDetail {
+    position: absolute;
+    background: #ffc;
+    padding: 2px;
+    border: 2px solid #000;
+    z-index: 1;
+    visibility: hidden;
+    top: 150px;
+    left: 150px;
+    width: 690px;
+    height: 250px;
+    overflow: scroll;
+    font-family: Tahoma; Arial Narrow, Helvetica, sans-serif; 
+    font-size: 7pt; 
+    font-style: normal; 
+    color: #000000; 
+    font-weight: normal;
+    text-decoration: none;
+}
+
+#link1 {
+    position: absolute;
+    top: 280px;
+    left: 200px;
+    background: #ffc;
+    padding: 10px;
+    border: 1px solid #000;
+    z-index: 1;
+    visibility: hidden;
+    font: bold 8px Arial, Helvetica, sans-serif;
+    color: #000;
+}
+#Inventory {
+    position: absolute;
+    background: #ffc;
+    padding: 2px;
+    border: 2px solid #000;
+    z-index: 1;
+    visibility: hidden;
+    top: 1px;
+    left: 1px;
+    width: 670px;
+    height: 250px;
+    overflow: visible;
+    font-family: Tahoma; Arial Narrow, Helvetica, sans-serif; 
+    font-size: 7pt; 
+    font-style: normal; 
+    color: #000000; 
+    font-weight: normal;
+    text-decoration: none;} 
+
+#lock {
+    position: absolute;
+    top: 100px;
+    left: 350px;
+    background: #ffc;
+    padding: 10px;
+    border: 1px solid #000;
+    z-index: 1;
+    visibility: hidden;
+    font: bold 8px Arial, Helvetica, sans-serif;
+    color: #000;
+}
+#unlock {
+    position: absolute;
+    top: 100px;
+    left: 350px;
+    background: #ffc;
+    padding: 10px;
+    border: 1px solid #000;
+    z-index: 1;
+    visibility: hidden;
+    font: bold 8px Arial, Helvetica, sans-serif;
+    color: #000;
+}
+
+#Delete {
+    position: absolute;
+    background: #ffc;
+    padding: 2px;
+    border: 2px solid #000;
+    z-index: 1;
+    visibility: visible;
+    top: 200px;
+    left: 200px;
+    width: 100px;
+    height: 50px;
+    font-family: Tahoma; Arial Narrow, Helvetica, sans-serif; 
+    font-size: 7pt; 
+    font-style: normal; 
+    color: #000000; 
+    font-weight: normal;
+    text-decoration: none;
+} 

@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<note class='view' xmlns='http://www.lotus.com/dxl' version='11.0' maintenanceversion='1.6'
+ replicaid='8625866C004C8F85'>
+<noteinfo noteid='bd6' unid='6F15747FFE554A348625766A005275FE' sequence='36'>
+<created><datetime>20091110T090041,58-06</datetime></created>
+<modified><datetime dst='true'>20210505T101852,50-05</datetime></modified>
+<revised><datetime dst='true'>20210505T101852,49-05</datetime></revised>
+<lastaccessed><datetime dst='true'>20220826T022823,14-05</datetime></lastaccessed>
+<addedtofile><datetime>20210129T075659,57-06</datetime></addedtofile></noteinfo>
+<updatedby><name>CN=James M. Parman/O=Embarq</name><name>CN=Rajani Kumar/O=Embarq</name><name
+>CN=James M. Parman/O=Embarq</name><name>CN=Keertika Kulkarni/O=Embarq</name></updatedby>
+<wassignedby><name>CN=Keertika Kulkarni/O=Embarq</name></wassignedby>
+<item name='$FormulaClass' sign='true'><text>1</text></item>
+<item name='$Index' sign='true'><text/></item>
+<item name='$Flags'><text>Y</text></item>
+<item name='$DesignerVersion' sign='true'><text>6.5</text></item>
+<item name='$TITLE' sign='true'><text>JCOAlwaysPrint</text></item>
+<item name='$ViewFormat' summary='true' sign='true'>
+<rawitemdata type='5'>
+AQABAAYACAAAAFZDAQAEAAEAFgAAACYBAQAACgAAAAAAAAAAAAICAAAAVU5JRCMWAAIAFAAEAFVO
+SUQFAAQAVU5JRAMAJgABAAAAAQEACQEAAAoBAQ4KAAABAK0rAQABAAEAAAAAAAAAAABXQwEBAAkA
+AAAAAAAAAAAAAAAAAAAAAQAAAAAAAAD//wAAAAAAAAAAAAAAAAAAQgAAAAAAAQD///8ABQD///8A
+AQAAAAAAAAAAAAAAAAABAP///wABAP///wAAAAEAAAAAAAEAAAAAAAAAAAAAAAAACAAAAAAAAQA=
+</rawitemdata></item>
+<item name='$Formula' summary='true' sign='true'><formula compiled='true'>
+xgAFACAAGwADAAQACQAEAFVOSUQkQ29uZmxpY3QkUkVGAAIAFAAEAFVOSUQFAAQAVU5JRAMABAAE
+AAAAaAAFAAQARm9ybQEACQBUZW1wbGF0ZXMACgIFAAQAVHlwZQEAAwBKQ08ACgIcAgUADABPdGhl
+ck9wdGlvbnMBAAwAQWx3YXlzIFByaW50CgIcAgUACQAkQ29uZmxpY3QAWQEcAgMABwAkAB4ACUwx
+UzRTNVM4UzlTMTBTMTFTMTJTMTNTMTVTMTZT
+</formula></item>
+<item name='$Collation' summary='true'>
+<rawitemdata type='2'>
+EQABAABEAGYAAAAEAFVOSUQ=
+</rawitemdata></item></note>
+

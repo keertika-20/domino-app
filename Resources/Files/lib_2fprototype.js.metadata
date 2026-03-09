@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?><note xmlns="http://www.lotus.com/dxl" class="form" maintenanceversion="1.6" replicaid="8625866C004C8F85" version="11.0">
+<noteinfo noteid="d0e" sequence="13" unid="CA54DF48A8BBFD3A8625757F0060D753">
+<created><datetime dst="true">20090320T123745,79-05</datetime></created>
+<modified><datetime dst="true">20251029T025218,52-05</datetime></modified>
+<revised><datetime dst="true">20251029T025218,51-05</datetime></revised>
+<lastaccessed><datetime dst="true">20251029T025218,52-05</datetime></lastaccessed>
+<addedtofile><datetime>20210129T075701,13-06</datetime></addedtofile></noteinfo>
+<updatedby><name>CN=James M. Parman/O=Embarq</name><name>CN=Rajani Kumar/O=Embarq</name><name>CN=James M. Parman/O=Embarq</name><name>CN=Keertika Kulkarni/O=Embarq</name></updatedby>
+<wassignedby><name>CN=Keertika Kulkarni/O=Embarq</name></wassignedby>
+<item name="$FlagsExt" sign="true"><text>D</text></item>
+<item name="$TITLE" sign="true"><text>lib/prototype.js</text></item>
+<item name="$DesignerVersion" sign="true"><text>6.5</text></item>
+
+<item name="$FileModDT" sign="true"><datetime dst="true">20061024T131111,17-05</datetime></item>
+
+
+
+<item name="$FileNames" sign="true"><text>prototype.js</text></item>
+<item name="$EditFilePath" sign="true"><text>C:\WINNT\Temp\notes6030C8\~prototype.js</text></item>
+<item name="$Flags"><text>345CgQ$</text></item></note>

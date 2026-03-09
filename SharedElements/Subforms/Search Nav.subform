@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<note class='form' xmlns='http://www.lotus.com/dxl' version='11.0' maintenanceversion='1.6'
+ replicaid='8625866C004C8F85'>
+<noteinfo noteid='d3e' unid='5C7AC6762B2F3BC68625766C006AD95C' sequence='36'>
+<created><datetime>20091112T132704,60-06</datetime></created>
+<modified><datetime dst='true'>20210505T101851,42-05</datetime></modified>
+<revised><datetime dst='true'>20210505T101851,41-05</datetime></revised>
+<lastaccessed><datetime dst='true'>20210505T101851,42-05</datetime></lastaccessed>
+<addedtofile><datetime>20210129T075701,37-06</datetime></addedtofile></noteinfo>
+<updatedby><name>CN=James M. Parman/O=Embarq</name><name>CN=Rajani Kumar/O=Embarq</name><name
+>CN=James M. Parman/O=Embarq</name><name>CN=Keertika Kulkarni/O=Embarq</name></updatedby>
+<wassignedby><name>CN=Keertika Kulkarni/O=Embarq</name></wassignedby>
+<item name='$Fields'><text>FormName</text></item>
+<item name='OriginalModTime' sign='true'><datetime>20091112T133627,40-06</datetime></item>
+<item name='$HTMLCode' sign='true'>
+<rawitemdata type='1'>
+X/8QAAIADwAHAAAAAAAAAA==
+</rawitemdata></item>
+<item name='$TITLE'><text>Search Nav</text></item>
+<item name='$Comment' sign='true'><text>Used to display menu items.</text></item>
+<item name='$Info' sign='true'>
+<rawitemdata type='1'>
+hhgBAIAAAAAAgAAAAQABAP///wAAAAAA
+</rawitemdata></item>
+<item name='$Flags'><text>CUAx3</text></item>
+<item name='$DesignerVersion' sign='true'><text>6.5</text></item>
+<item name='$Fonts'>
+<rawitemdata type='1'>
+i/8oAAEABSZBcmlhbAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==
+</rawitemdata></item>
+<item name='$$ScriptName' summary='false' sign='true'><text>Search Nav</text></item>
+<item name='$Body' sign='true'>
+<rawitemdata type='1'>
+gQKC/1oAAQAAAAAAAAAAAKAFAACgBQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAABAAAAAJSEoAUKAKAFCgAAAAAAAQAAAAQAAACDBAEAzP8IAAAAAACF/2UABQAACjxk
+aXYgaWQ9Im1haW4iIHN0eWxlPSJwb3NpdGlvbjphYnNvbHV0ZTsgbGVmdDo1MHB4OyB0b3A6OTVw
+eDt6LWluZGV4Oi0xOyB2aXNpYmlsaXR5OnZpc2libGUiPgCBAoL/WgACAAAAAAAAAAAAoAUAAKAF
+CADQAqAFcAhACxAO4BCwE4AWAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAlISgBQoAoAUK
+AAAAZAABAAAABAAAALv/OAACANMAFADJAfjEKgAAABwA9ABiAQEACwBNSUtFLlBBUk1BTgAKAgMA
+BwAMAAUACTRTNVMAgwQCAIX/CQAFAAAIPACF/+EAAQAACnRhYmxlIGJvcmRlcj0iMiIgY2VsbHBh
+ZGRpbmc9IjAiIGNlbGxzcGFjaW5nPSIwIiBTVFlMRT0iYm9yZGVyLXRvcDogc29saWQgMHB4ICM5
+OTk5OTk7IGJvcmRlci1ib3R0b206IHNvbGlkIDBweCAjOTk5OTk5OyBib3JkZXItbGVmdDogZGFz
+aGVkIDBweCAjMDAwMDAwOyBib3JkZXItcmlnaHQ6IGRhc2hlZCAwcHggIzAwMDAwMCIgYmdjb2xv
+cj0iI0YxRjFGMSIgd2lkdGg9IjgwOCIAhf8JAAUAAAg+AIECgwQBAIX/DAAFAAAIPHRyPoECgwQB
+AIX/DAABAAAKPHRkIIX/GQABAAAIY2xhc3M9InZpZXdsZWZ0IiAAhf8ZAAUAAApiZ2NvbG9yPSIj
+RjFGMUYxIgCF/zUAAQAACj48aW1nIHNyYz0ibGVmdF9jb3JuZXIxLmdpZiIgYm9yZGVyPSIwIj48
+L3RkPgCBAoMEAQCF/0gABQAACDx0ZCB3aWR0aD0iODA4IiBjbGFzcz0idmlld25hdnMiPjxmb250
+IGZhY2U9ImFyaWFsIiBzaXplPSIyIj48Yj6F/xcABQAACFNQVyBTRUFSQ0g8L3RkPgCBAoMEAQCF
+/wwAAQAACjx0ZCCF/xoAAQAACGNsYXNzPSJ2aWV3cmlnaHQiIIX/GQAFAAAKYmdjb2xvcj0iI0Yx
+RjFGMSIAhf82AAEAAAo+PGltZyBzcmM9InJpZ2h0X2Nvcm5lcjEuZ2lmIiBib3JkZXI9IjAiPjwv
+dGQ+gQKDBAEAhf8NAAUAAAg8L3RyPgCBAoMEAQCF/xAABQAACDwvdGFibGU+gQKDBAIAhf8JAAUA
+AAg8AIX/DQAEAAAKL2Rpdj4Azf8IAAAAAAA=
+</rawitemdata></item></note>
+

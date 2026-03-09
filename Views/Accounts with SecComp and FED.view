@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='utf-8'?>
+<note class='view' xmlns='http://www.lotus.com/dxl' version='11.0' maintenanceversion='1.6'
+ replicaid='8625866C004C8F85'>
+<noteinfo noteid='dacc6' unid='686D8A7D0FC9D0C4862588C2002939A3' sequence='4'>
+<created><datetime dst='true'>20220919T023017,31-05</datetime></created>
+<modified><datetime dst='true'>20251029T025521,21-05</datetime></modified>
+<revised><datetime dst='true'>20251029T025521,20-05</datetime></revised>
+<lastaccessed><datetime dst='true'>20251029T025521,21-05</datetime></lastaccessed>
+<addedtofile><datetime dst='true'>20220919T023017,32-05</datetime></addedtofile></noteinfo>
+<updatedby><name>CN=Keertika Kulkarni/O=Embarq</name></updatedby>
+<wassignedby><name>CN=Keertika Kulkarni/O=Embarq</name></wassignedby>
+<item name='$FormulaClass' sign='true'><text>1</text></item>
+<item name='$TITLE' sign='true'><text>Accounts with SecComp and FED</text></item>
+<item name='$Index' sign='true'><text/></item>
+<item name='$Formula' summary='true' sign='true'><formula compiled='true'>
+VgEFACYAIgADAAsACQAEAEFTUENvbnRyYWN0JENvbmZsaWN0JFJFRgQABAAAANAABQAEAGZvcm0B
+AAcAQ29udFN1bQAKAmwAHQIFAAoAU2VjQ29tcGFueQEAAAALAgUACQBPcHBTb3VyY2UAAQAMAFRv
+IEItR09WLUZFRAoCHQIFAAkAT3BwU291cmNlAAEADQBCcnRzcGQgR09WIE5DAAoCHQIFAAkAT3Bw
+U291cmNlAAEADgBCcnRzcGQgRmVkZXJhbAoCHQIFAAcAR292VHlwZQABAAcARmVkZXJhbAAKAh0C
+BAAcAgUACQAkQ29uZmxpY3QAWQEcAgMABwBaAFMACUwxUzJTM1M0UzVTNlM3UzlTMTBTMTFTMTJT
+MTNTMTRTMTVTMTZTMTdTMThTMkUxOVMyMFMyMVMyMlMyM1MyNFMyNVMyNlMyOFMyOVMzMVMzMlMA
+</formula></item>
+<item name='$Collation' summary='true'>
+<rawitemdata type='2'>
+GAABAABEAGYAAAALAEFTUENvbnRyYWN0
+</rawitemdata></item>
+<item name='$ViewFormat' summary='true' sign='true'>
+<rawitemdata type='5'>
+AQABAAEACAAAAFZDAQALAAwAAAAAAFAAAQAACgAAAAAAAAAAAAICAAAAQVNQQ29udHJhY3RTUFcg
+Q29udHJhY3QmAAEAAAABAQAJAQAACgEBDgoAAAEArSsBAAEAAQAAAAAAAAAAAFdDAQEACQAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAP//AAAAAAAAAAAAAAAAAABCAAAAAAABAP///wAFAP///wABAAAA
+AAAAAAAAAAAAAAEA////AAEA////AAAAAQAAAAAAAQAAAAAAAQAAAAAAAAAIAAAAAAABAA==
+</rawitemdata></item>
+<item name='$Comment' sign='true'><text/></item>
+<item name='$Flags'><text>Y</text></item>
+<item name='$DesignerVersion' sign='true'><text>8.5.3</text></item></note>
+

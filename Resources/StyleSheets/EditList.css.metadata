@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?><note xmlns="http://www.lotus.com/dxl" class="form" maintenanceversion="1.6" replicaid="8625866C004C8F85" version="11.0">
+<noteinfo noteid="d1a" sequence="75" unid="C21B1A562E7448D5862578EF0072B4E1">
+<created><datetime dst="true">20110817T155254,09-05</datetime></created>
+<modified><datetime dst="true">20251029T025520,03-05</datetime></modified>
+<revised><datetime dst="true">20251029T025520,02-05</datetime></revised>
+<lastaccessed><datetime dst="true">20251029T025520,03-05</datetime></lastaccessed>
+<addedtofile><datetime>20210129T075701,19-06</datetime></addedtofile></noteinfo>
+<updatedby><name>CN=James M. Parman/O=Embarq</name><name>CN=Rajani Kumar/O=Embarq</name><name>CN=James M. Parman/O=Embarq</name><name>CN=Keertika Kulkarni/O=Embarq</name><name>CN=Surya Achanta/O=Embarq</name><name>CN=Keertika Kulkarni/O=Embarq</name></updatedby>
+<wassignedby><name>CN=Keertika Kulkarni/O=Embarq</name></wassignedby>
+<item name="$TITLE"><text>EditList.css</text></item>
+<item name="$MimeType" sign="true"><text>text/css</text></item>
+<item name="$Flags"><text>34C=Q</text></item>
+<item name="$MimeCharSet" sign="true"><text>UTF-8</text></item>
+<item name="$DesignerVersion" sign="true"><text>8.5.3</text></item>
+
+
+<item name="$FileNames" sign="true"><text>EditList.css</text></item></note>

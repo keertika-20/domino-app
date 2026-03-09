@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='utf-8'?>
+<note default='true' class='icon' xmlns='http://www.lotus.com/dxl' version='11.0'
+ maintenanceversion='1.6' replicaid='8625866C004C8F85'>
+<noteinfo noteid='112' unid='8ADE0E36F2C7EFD88625757B005787F5' sequence='13'>
+<created><datetime dst='true'>20090316T105604,37-05</datetime></created>
+<modified><datetime dst='true'>20251029T025516,72-05</datetime></modified>
+<revised><datetime dst='true'>20251029T025516,71-05</datetime></revised>
+<lastaccessed><datetime dst='true'>20251029T025516,72-05</datetime></lastaccessed>
+<addedtofile><datetime>20210129T075646,39-06</datetime></addedtofile></noteinfo>
+<updatedby><name>CN=James M. Parman/O=Embarq</name><name>CN=Denise I. Hoelscher/O=Embarq</name><name
+>CN=James M. Parman/O=Embarq</name><name>CN=Rajani Kumar/O=Embarq</name><name
+>CN=James M. Parman/O=Embarq</name><name>CN=Rajani Kumar/O=Embarq</name><name
+>CN=James M. Parman/O=Embarq</name><name>CN=Mihir K Swain/O=Embarq</name><name
+>CN=KCLISD01/O=Embarq</name><name>CN=Mihir K Swain/O=Embarq</name><name>CN=KCLISD01/O=Embarq</name><name
+>CN=Mihir K Swain/O=Embarq</name><name>CN=KCLISD01/O=Embarq</name><name>CN=Mihir K Swain/O=Embarq</name><name
+>CN=KCLISD01/O=Embarq</name><name>CN=Mihir K Swain/O=Embarq</name><name>CN=Keertika Kulkarni/O=Embarq</name></updatedby>
+<wassignedby><name>CN=Keertika Kulkarni/O=Embarq</name></wassignedby>
+<item name='IconBitmap' summary='true' sign='true'>
+<rawitemdata type='6'>
+AiAgAQAA///////////+P////g////4D///+AA///AAH//wAA//4AAD/+AAAP/gAAB/wAAAD8AAA
+AfAAAAHgAAAB4AAAA+AAAAPAAAADwAAAB4AAAA+AAAAfAAAAHwAAAB+AAAA/4AAAf/wAAP//gAD/
+/4AB///gA///4AP///+H//////8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP8AAAAAAAAAAAAAAAAAAAD///AAAAAAAAAA
+AAAAAAAA///////wAAAAAAAAAAAAAP//////8AAAAAAAAAAAAA///////wAAAAAAAAAAAAD/////
+//ABERAAAAAAAAAA///////wEREREAAAAAAAAHcAAAAAAAEREREAAAAAAAB3AAAAAAAA8REREQAA
+AAAAdwAHd3cPAA8REREQAAAAB3d3d3d3AR8AEREREAAAAAd3d3d3dwEREAERERAAAAAHd3d3d3cP
+ER8BEREAAAAAd3d3fdd3D/8RARERAAAAAHfdd3oAdw//8QEREAAAAAd9ANdw8A0P//8REQAAAAAH
+fQDXcP8AD////xEAAAAA53fdd3D//w/////+AAAAAHd3d3dw////////8AAAAAAA13d3cP///v//
+/wAAAAAAAAAHd3D//+AP//AAAAAAAAAAAAAA///gD//wAAAAAAAAAAAAAP///u//AAAAAAAAAAAA
+AAD/////8AAAAAAAAAAAAAAAAP///wAAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAA==
+</rawitemdata></item>
+<item name='$FlagsNoRefresh' sign='true'><text/></item>
+<item name='$TemplateServerName' sign='true'><text>CN=Keertika Kulkarni/O=Embarq</text></item>
+<item name='$Flags'><text>J7zf2</text></item>
+<item name='$Daos' sign='true'><text>0</text></item>
+<item name='$LargeSummary' sign='true'><text>0</text></item>
+<item name='$TITLE'><text>ASP Web 2021</text></item>
+<item name='$PIRCRefreshModTime' sign='true'><datetime dst='true'>20220417T000100,50-05</datetime></item>
+<item name='$TemplateModTime' sign='true'><datetime dst='true'>20220414T043342,13-05</datetime></item>
+<item name='$TemplateFileName' sign='true'><text>E:\Program Files (x86)\HCL\Notes\Data\ASPWEB_Dev_ToBeReverted.NTF</text></item></note>
+

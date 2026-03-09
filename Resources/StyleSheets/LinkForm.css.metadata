@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?><note xmlns="http://www.lotus.com/dxl" class="form" maintenanceversion="1.6" replicaid="8625866C004C8F85" version="11.0">
+<noteinfo noteid="e86" sequence="15" unid="093451AD875682C38625757F005F80EE">
+<created><datetime dst="true">20090320T122309,26-05</datetime></created>
+<modified><datetime dst="true">20251029T025218,11-05</datetime></modified>
+<revised><datetime dst="true">20251029T025218,10-05</datetime></revised>
+<lastaccessed><datetime dst="true">20251029T025218,11-05</datetime></lastaccessed>
+<addedtofile><datetime>20210129T075703,01-06</datetime></addedtofile></noteinfo>
+<updatedby><name>CN=James M. Parman/O=Embarq</name><name>CN=Rajani Kumar/O=Embarq</name><name>CN=James M. Parman/O=Embarq</name><name>CN=Keertika Kulkarni/O=Embarq</name></updatedby>
+<wassignedby><name>CN=Keertika Kulkarni/O=Embarq</name></wassignedby>
+<item name="$TITLE"><text>LinkForm.css</text></item>
+<item name="$FlagsExt" sign="true"><text>D</text></item>
+<item name="$DesignerVersion" sign="true"><text>6.5</text></item>
+<item name="$FileNames" sign="true"><text>LinkForm.css</text></item>
+
+<item name="$FileModDT" sign="true"><datetime dst="true">20090413T115934,13-05</datetime></item>
+
+<item name="$EditFilePath" sign="true"><text>C:\WINNT\Temp\notes6030C8\~LinkForm.css</text></item>
+<item name="$Flags"><text>34C=Q$</text></item></note>

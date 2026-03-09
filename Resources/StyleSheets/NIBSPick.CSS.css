@@ -1,0 +1,38 @@
+#NIBSsPicker{
+	background-color:#FFFFC6;
+	border:2px solid #000000;
+	padding:2px;
+	width:230px;
+	margin:5px;
+       }
+
+.right{
+	float:right;
+}
+
+#NIBSList{
+	border:0px solid #ccc;
+	width:230px;
+                padding:2px;
+
+}
+
+.gray{
+	color:#999;
+}
+
+.block{
+	display:block;
+}
+
+img.link{
+	cursor:pointer;
+}
+
+#NIBSsList td img, #NIBS_results table tr{
+	cursor:pointer;
+}
+
+#NIBSsPicker input, #NIBSsPickerLabel{
+	margin:2px;
+}

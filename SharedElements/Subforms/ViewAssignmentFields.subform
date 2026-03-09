@@ -1,0 +1,109 @@
+<?xml version='1.0' encoding='utf-8'?>
+<note class='form' xmlns='http://www.lotus.com/dxl' version='11.0' maintenanceversion='1.6'
+ replicaid='8625866C004C8F85'>
+<noteinfo noteid='e3a' unid='83D2261A250813EF8625762B00540FD7' sequence='43'>
+<created><datetime dst='true'>20090908T101810,79-05</datetime></created>
+<modified><datetime dst='true'>20210505T101851,70-05</datetime></modified>
+<revised><datetime dst='true'>20210505T101851,69-05</datetime></revised>
+<lastaccessed><datetime dst='true'>20210505T101851,70-05</datetime></lastaccessed>
+<addedtofile><datetime>20210129T075702,63-06</datetime></addedtofile></noteinfo>
+<updatedby><name>CN=James M. Parman/O=Embarq</name><name>CN=Rajani Kumar/O=Embarq</name><name
+>CN=James M. Parman/O=Embarq</name><name>CN=Keertika Kulkarni/O=Embarq</name></updatedby>
+<wassignedby><name>CN=Keertika Kulkarni/O=Embarq</name></wassignedby>
+<item name='ArchiveDate' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='CLODate' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='nwopendt' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='nwinsedt' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='nwclosdt' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='nwcncldt' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='Date' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='OriginalModTime' sign='true'><datetime dst='true'>20101008T114211,08-05</datetime></item>
+<item name='$HTMLCode' sign='true'>
+<rawitemdata type='1'>
+X/8QAAIADwAHAAAAAAAAAA==
+</rawitemdata></item>
+<item name='$TITLE'><text>ViewAssignmentFields</text></item>
+<item name='$Info' sign='true'>
+<rawitemdata type='1'>
+hhgBAIAAAAAAgAAAAQABAP///wAQAAAA
+</rawitemdata></item>
+<item name='$Flags'><text>CUAx3</text></item>
+<item name='$DesignerVersion' sign='true'><text>8.5.2</text></item>
+<item name='AssignedView' placeholder='true'>
+<rawitemdata type='0'>
+</rawitemdata></item>
+<item name='ReturnToSales' placeholder='true'>
+<rawitemdata type='0'>
+</rawitemdata></item>
+<item name='ICAREEmail' placeholder='true'>
+<rawitemdata type='0'>
+</rawitemdata></item>
+<item name='ReturnToSalesEmail' placeholder='true'>
+<rawitemdata type='0'>
+</rawitemdata></item>
+<item name='CompletedEmail' placeholder='true'>
+<rawitemdata type='0'>
+</rawitemdata></item>
+<item name='SubmittedEmail' placeholder='true'>
+<rawitemdata type='0'>
+</rawitemdata></item>
+<item name='CancelContractEmail' placeholder='true'>
+<rawitemdata type='0'>
+</rawitemdata></item>
+<item name='$Fields'><textlist><text>CancelContractEmail</text><text>SubmittedEmail</text><text
+>CompletedEmail</text><text>ReturnToSalesEmail</text><text>ICAREEmail</text><text
+>ReturnToSales</text><text>AssignedView</text></textlist></item>
+<item name='$$ScriptName' summary='false' sign='true'><text>ViewAssignmentFields</text></item>
+<item name='$Body' sign='true'>
+<rawitemdata type='1'>
+gQKC/1oAAQAAAAAAAAAAAKAFAACgBQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAADBhAAAAAJSEoAUMAKAFDAAAAAAAAQAAAAQAAACDBAEA3QYAAIX/hf8fAAEEAghWaWV3
+IEFzc2lnbm1lbnQgRmllbGRzOgDSCAEA/wAAAN4GAACF/4ECgv9aAAIAAAAAAAAAAACgBQAAoAUA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAwYwAAAACUhKAFDACgBQwA
+AAAAAAEAAAAEAAAAgwQCAIX/CAABAAAK3QYAAIr//v9UAAAAAQAAAAEAAAAAAAAAAAAAAAAAAAAA
+AAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAuLCQA
+iv8wAIIAAAUAMAABAAAAAAACAQAACAAAAAAAAAAADAAAAAAAQXNzaWduZWRWaWV3Yg4BAIQAAAAA
+AAAAAADeBgAAiv+F/wgAAQAACt0GAACK//7/VAAAAAEAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAB
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAALiwkAIr/TACI
+AQAFADAAAQAAAAAAAgEAAAgaAAAAAAAAAA0AAAAAABoAAAAYAAUADQBSZXR1cm5Ub1NhbGVzAAMA
+UmV0dXJuVG9TYWxlcwBiDgEAhAAAAAAAAAAAAN4GAACK/4X/CAABAAAK3QYAAIr//v9UAAAAAQAA
+AAEAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAuLCQAiv9EAIgBAAUAMAABAAAAAAACAQAACBYAAAAAAAAACgAAAAAAFgAA
+ABQABQAKAElDQVJFRW1haWwDAElDQVJFRW1haWxiDgEAhAAAAAAAAAAAAN4GAACK/4X/CAABAAAK
+3QYAAIr//v9UAAAAAQAAAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAuLCQAiv9UAIgBAAUAMAABAAAAAAACAQAACB4A
+AAAAAAAAEgAAAAAAHgAAABwABQASAFJldHVyblRvU2FsZXNFbWFpbAMAUmV0dXJuVG9TYWxlc0Vt
+YWlsYg4BAIQAAAAAAAAAAADeBgAAiv+F/wgAAQAACt0GAACK//7/UAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAiv9MAIgBAAUAMAIAAAAAAAACAQAACBoAAAAAAAAADgAAAAAAGgAAABgABQAOAENvbXBsZXRl
+ZEVtYWlsAwBDb21wbGV0ZWRFbWFpbGIOAQCEAAAAAAAAAAAA3gYAAIr/hf8IAAEAAArdBgAAiv/+
+/1QAAAABAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAC4sJACK/0wAiAEABQAwAAEAAAAAAAIBAAAIGgAAAAAAAAAO
+AAAAAAAaAAAAGAAFAA4AU3VibWl0dGVkRW1haWwDAFN1Ym1pdHRlZEVtYWlsYg4BAIQAAAAAAAAA
+AADeBgAAiv+F/wgAAQAACt0GAACK//7/VAAAAAEAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAALiwkAIr/WACIAQAF
+ADAAAQAAAAAAAgEAAAggAAAAAAAAABMAAAAAACAAAAAeAAUAEwBDYW5jZWxDb250cmFjdEVtYWls
+AAMAQ2FuY2VsQ29udHJhY3RFbWFpbABiDgEAhAAAAAAAAAAAAN4GAACK/4X/CAABAAAK
+</rawitemdata></item></note>
+

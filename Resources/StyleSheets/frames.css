@@ -1,0 +1,49 @@
+#framecontentrighttop{ /* was #framecontentleft */
+z-index: -1;
+position: absolute;
+top: 95;
+left: 0;
+width: 990px; /* was 845*/
+height: 465px; /* was 495*/
+overflow: hidden; /*Disable scrollbars. Set to "scroll" to enable*/
+background: #E0E0E0;
+color: black;
+border-top: 1px solid black;
+border-left: 1px solid black;
+border-right: 1px solid black;
+border-bottom: 1px solid black;
+}
+#framecontentrightbottom{
+z-index: -1;
+position: absolute;
+top: 550;
+left: 0; /* was 845*/
+width: 990px; /* was 150*/
+height: 45px; /* was 250*/
+overflow: hidden; /*Disable scrollbars. Set to "scroll" to enable*/
+background: #E0E0E0;
+color: black;
+border-top: 0px solid black;
+border-left: 1px solid black;
+border-right: 1px solid black;
+border-bottom: 1px solid black;
+}
+#framecontentbottom{
+position: absolute;
+top: 600;
+bottom: 0; 
+left: 0;
+width: 990px; /* was 995*/
+height: 15px;
+font:11px Arial, Helvetica, sans-serif;
+overflow: hidden; /*Disable scrollbars. Set to "scroll" to enable*/
+background: #A1A1A1;
+color: black;
+border-top: 0px solid black;
+border-left: 1px solid black;
+border-right: 1px solid black;
+border-bottom: 1px solid black;
+}
+.innertube{
+margin: 5px; /*Margins for inner DIV inside each DIV (to provide padding)*/
+}

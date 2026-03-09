@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?><note xmlns="http://www.lotus.com/dxl" class="filter" maintenanceversion="1.6" replicaid="8625866C004C8F85" version="11.0">
+<noteinfo noteid="8fe" sequence="10" unid="B96408B85ED818DF8625792700487F02">
+<created><datetime dst="true">20111012T081151,06-05</datetime></created>
+<modified><datetime dst="true">20251029T025220,63-05</datetime></modified>
+<revised><datetime dst="true">20251029T025220,62-05</datetime></revised>
+<lastaccessed><datetime dst="true">20251029T025220,63-05</datetime></lastaccessed>
+<addedtofile><datetime>20210129T075656,01-06</datetime></addedtofile></noteinfo>
+<updatedby><name>CN=James M. Parman/O=Embarq</name><name>CN=Keertika Kulkarni/O=Embarq</name></updatedby>
+<wassignedby><name>CN=Keertika Kulkarni/O=Embarq</name></wassignedby>
+<item name="$TITLE" sign="true"><text>jquery.js</text></item>
+<item name="$Flags"><text>h534Q</text></item>
+<item name="$PublicAccess" sign="true"><text>1</text></item>
+<item name="$POID"><datetime dst="true">20130905T084807,50-05</datetime></item></note>

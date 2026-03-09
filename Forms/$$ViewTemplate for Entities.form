@@ -1,0 +1,115 @@
+<?xml version='1.0' encoding='utf-8'?>
+<note class='form' xmlns='http://www.lotus.com/dxl' version='11.0' maintenanceversion='1.6'
+ replicaid='8625866C004C8F85'>
+<noteinfo noteid='d02' unid='E31546090DAA5E758625761C0059BF90' sequence='47'>
+<created><datetime dst='true'>20090824T112017,44-05</datetime></created>
+<modified><datetime dst='true'>20251029T025518,60-05</datetime></modified>
+<revised><datetime dst='true'>20251029T025518,59-05</datetime></revised>
+<lastaccessed><datetime dst='true'>20251029T025518,60-05</datetime></lastaccessed>
+<addedtofile><datetime>20210129T075701,07-06</datetime></addedtofile></noteinfo>
+<updatedby><name>CN=Keertika Kulkarni/O=Embarq</name></updatedby>
+<wassignedby><name>CN=Keertika Kulkarni/O=Embarq</name></wassignedby>
+<item name='Count' summary='false' sign='true'><number>0</number></item>
+<item name='Hits' summary='false' sign='true'><number>0</number></item>
+<item name='Start' summary='false' sign='true'><number>0</number></item>
+<item name='OriginalModTime' sign='true'><datetime dst='true'>20100921T160353,52-05</datetime></item>
+<item name='$HTMLCode' sign='true'>
+<rawitemdata type='1'>
+3QYAAPn/+f8gAAEAAAAPAAQAAwAAAAAAAAAAAAAAAAAAAAAAAADc/xYA+f8EACBOAAAAAAAAAAAg
+DQD/9v8xAAAAAAADABoADwAAAAAAAAAAAAAAAAAAAAAAAAAAAGRlbGV0ZWNvbnRyYWN0cz/2/zAA
+AAAAAAMAGgAOAAAAAAAAAAAAAAAAAAAAAAAAAAAAU0ZEQ1NPQVBVcGRhdGXeBgAA+f9f/xAAAgAP
+AAcAAAAAAAAA
+</rawitemdata></item>
+<item name='$TITLE'><text>$$ViewTemplate for Entities</text></item>
+<item name='$Info' sign='true'>
+<rawitemdata type='1'>
+hhgBAIAAAAAAgAAAAQABAP///wAAAAAA
+</rawitemdata></item>
+<item name='$SubForms' sign='true'><textlist><text>Search Fields</text><text
+>Administration NavBar</text><text>AdminBackNextExpandCollapse</text><text
+>ProgressBar</text></textlist></item>
+<item name='$SubForm_RepIDs' sign='true'><textlist><text>0000000000000000</text><text
+>0000000000000000</text><text>0000000000000000</text><text>0000000000000000</text></textlist></item>
+<item name='$HTMLHeadTag' sign='true'><formula>@NewLine + "&lt;base href=\"https://" + Server_Name + "/" + DBPath + "/\" /&gt;" + @NewLine +
+"&lt;script type=\"text/javascript\" src=\"functions.js\"&gt;&lt;/script&gt;"</formula></item>
+<item name='$StyleSheetList' sign='true'>
+<rawitemdata type='1'>
+9v8vAAAAAAADACEADQAAAAAAAAAAAAAAAAAAAAAAAAAAAGdsb2JhbGFwcC5jc3M/9v8qAAAAAAAD
+ACEACAAAAAAAAAAAAAAAAAAAAAAAAAAAAHZpZXcuY3Nz9v8qAAAAAAADACEACAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAGJuZWMuY3Nz9v8vAAAAAAADACEADQAAAAAAAAAAAAAAAAAAAAAAAAAAAGFkbWlu
+bWVudS5jc3M/9v8sAAAAAAADACEACgAAAAAAAAAAAAAAAAAAAAAAAAAAAGZyYW1lcy5jc3M=
+</rawitemdata></item>
+<item name='$Flags'><text>CD</text></item>
+<item name='$WebFlags' sign='true'><text>F</text></item>
+<item name='$DesignerVersion' sign='true'><text>8.5.3</text></item>
+<item name='$Fonts'>
+<rawitemdata type='1'>
+i/8oAAEABSZBcmlhbAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==
+</rawitemdata></item>
+<item name='ArgNames' placeholder='true'>
+<rawitemdata type='0'>
+</rawitemdata></item>
+<item name='ArgValues' placeholder='true'>
+<rawitemdata type='0'>
+</rawitemdata></item>
+<item name='UserName' placeholder='true'>
+<rawitemdata type='0'>
+</rawitemdata></item>
+<item name='Date' summary='false' sign='true'>
+<rawitemdata type='400'>
+AAAAAAAAAAA=
+</rawitemdata></item>
+<item name='udocid' placeholder='true'>
+<rawitemdata type='0'>
+</rawitemdata></item>
+<item name='$Fields'><textlist><text>udocid</text><text>date</text><text>UserName</text><text
+>ArgValues</text><text>ArgNames</text></textlist></item>
+<item name='$V5ACTIONS' sign='true'>
+<rawitemdata type='1'>
+vRwPAAAAAQABAAAAAQAAAAAAAAAAAAAACAACAHn/bAABAMDAwAABAAAAAAABAAAAAAABAMDAwAAA
+AB8AAAAAAAAAAAADAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAPz/OgAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAEAAAAAAAAAAAAAAAAAAAC+/yYAAAAFAAAAnQEAAAsAAAAAAAAAQ2F0ZWdvcmlfemUM
+AQBOfL7/KAAAAAUAAACdAQAADgAAAAAAAABfRWRpdCBEb2N1bWVudAIAAgq+/ygAAAAFAAAAnQEA
+AA4AAAAAAAAAU2VuZCBEb2N1X21lbnQDAAMKvv8iAAAABQAAAJ0BAAAIAAAAAAAAAF9Gb3J3YXJk
+BAAECr7/LAAAAAUAAACdAQAAEgAAAAAAAABfTW92ZSBUbyBGb2xkZXIuLi4FAD18vv8uAAAABQAA
+AJ0BAAATAAAAAAAAAF9SZW1vdmUgRnJvbSBGb2xkZXIMBgA+fA==
+</rawitemdata></item>
+<item name='$ACTIONS' sign='true'>
+<rawitemdata type='1'>
+vRwPAAAAAQABAAAAAQAAAAAAAAAAAAAACAACAL7/JgAAAAUAAACdAQAACwAAAAAAAABDYXRlZ29y
+aV96ZQABAE58vv8oAAAABQAAAJ0BAAAOAAAAAAAAAF9FZGl0IERvY3VtZW50AgACCr7/KAAAAAUA
+AACdAQAADgAAAAAAAABTZW5kIERvY3VfbWVudAMAAwq+/yIAAAAFAAAAnQEAAAgAAAAAAAAAX0Zv
+cndhcmQEAAQKvv8sAAAABQAAAJ0BAAASAAAAAAAAAF9Nb3ZlIFRvIEZvbGRlci4uLgUAPXy+/y4A
+AAAFAAAAnQEAABMAAAAAAAAAX1JlbW92ZSBGcm9tIEZvbGRlcuEGAD58
+</rawitemdata></item>
+<item name='$$ScriptName' summary='false' sign='true'><text>$$ViewTemplate for Entities</text></item>
+<item name='$Body' sign='true'>
+<rawitemdata type='1'>
+gQKC/1oAAQAAAAAAAAAAAKAFAACgBQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAJAAAAAJSHAAAAAAAAAAAAAAAAAQAAAAQAAAC7/yAAAQCZAgoCAAD0kxIAAAAQAAAA
+AAAAAAAA8D8DAIMEAQDdBgAAhf+F/wgABQEOCNIIAQCAgIAA3gYAAIX/3QYAAK3/cf8vAAAAAAAD
+ABgADQAAAAAAAAAAAAAAAAAAAAAAAAAAAFNlYXJjaCBGaWVsZHMArf8aAA4ACAAAAA4AU2VhcmNo
+IEZpZWxkcwCuAt4GAACuAN0GAACF/4X/CAAFAQ4I0ggBAICAgADeBgAAhf+BAoL/WgACAAAAAAAA
+AAAAoAUAAKAFCADQAqAFcAhACxAO4BCwE4AWAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAA
+lISgBQoAoAUKAAAAZAABAAAABAAAAIMEAgCF/wgAAQAACt0GAACt/3H/NwAAAAAAAwAYABUAAAAA
+AAAAAAAAAAAAAAAAAAAAAABBZG1pbmlzdHJhdGlvbiBOYXZCYXIArf8iAA4ACAAAABYAQWRtaW5p
+c3RyYXRpb24gTmF2QmFyAK4C3gYAAK4Ahf8IAAEAAAqBAoMEAgCF/wgAAQAACoECgwQCAMz/CAAA
+AAAAhf8aAAEAAAo8ZGl2IGNsYXNzPSJ2aWV3IiCF/1QABQAACnN0eWxlPSJwb3NpdGlvbjphYnNv
+bHV0ZTsgbGVmdDo3cHg7IHRvcDo4M3B4O3otaW5kZXg6LTE7IHZpc2liaWxpdHk6dmlzaWJsZSKF
+/wkAAQAACj4Azf8IAAAAAACBAoL/WgADAAAAAAAAAAAAoAUAAKAFAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAlIcAAAAAAAAAAAAAAAABAAAABAAAAIMEAwCF
+/wgAAQAACt0GAACK//7/UAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAiv86AIABAAUAMAIAAAAAAAACAQAA
+CgwAAAAAAAAACgAAAAAADAAAAAoAAQAAAAMAJCRWaWV3Qm9keXr/LgAAAAAAAAAAABQAAAAAAAAA
+AAAAAAAAZGl2IGNsYXNzPXBkX21lbnVfMDFiDgEAhAAAAAAAAAAAAN4GAACK/4X/CAABAAAKgQKD
+BAIAzP8IAAAAAACF/w4AAQAACjwvZGl2Ps3/CAAAAAAAgQKC/1oABAAAAAAAAAAAAKAFAACgBQAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAJAAAAAJSEoAUAAKAFAAAA
+AAAAAQAAAAQAAACDBAQAvAYBAAQAhf8IAAEAAArdBgAArf9x/z0AAAAAAAMAGAAbAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAQWRtaW5CYWNrTmV4dEV4cGFuZENvbGxhcHNlAK3/KAAOAAgAAAAcAEFkbWlu
+QmFja05leHRFeHBhbmRDb2xsYXBzZQCuAt4GAACuAIX/CAABAAAKgQKDBAIAzP8IAAAAAACF/wgA
+AQAACt0GAACt/3H/LQAAAAAAAwAYAAsAAAAAAAAAAAAAAAAAAAAAAAAAAABQcm9ncmVzc0JhcgCt
+/xgADgAIAAAADABQcm9ncmVzc0JhcgCuAt4GAACuAIX/CAABAAAKgQKDBAIAhf8IAAEAAAqBAoME
+AgCF/wgAAQAACs3/CAAAAAAA
+</rawitemdata></item></note>
+

@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<note class='view' xmlns='http://www.lotus.com/dxl' version='11.0' maintenanceversion='1.6'
+ replicaid='8625866C004C8F85'>
+<noteinfo noteid='b9a' unid='2447FA2AC96C0BA986257671004D7903' sequence='40'>
+<created><datetime>20091117T080612,51-06</datetime></created>
+<modified><datetime dst='true'>20251029T025517,99-05</datetime></modified>
+<revised><datetime dst='true'>20251029T025517,98-05</datetime></revised>
+<lastaccessed><datetime dst='true'>20251029T025517,99-05</datetime></lastaccessed>
+<addedtofile><datetime>20210129T075659,27-06</datetime></addedtofile></noteinfo>
+<updatedby><name>CN=James M. Parman/O=Embarq</name><name>CN=Keertika Kulkarni/O=Embarq</name></updatedby>
+<wassignedby><name>CN=Keertika Kulkarni/O=Embarq</name></wassignedby>
+<item name='$FormulaClass' sign='true'><text>1</text></item>
+<item name='$TITLE' sign='true'><text>(ContractNumbers)</text></item>
+<item name='$Index' sign='true'><text>/O</text></item>
+<item name='$Formula' summary='true' sign='true'><formula compiled='true'>
+ogACABQABABGb3JtBQAEAEZvcm0DAAUAJgAiAAMACwAEAAkAQVNQQ29udHJhY3RGb3JtJENvbmZs
+aWN0BAAEAAAAQgAFAAQAZm9ybQEABwBDb250U3VtAAoCBQAEAGZvcm0BAAMASkNPAAoCHQIFAAkA
+JENvbmZsaWN0AFkBHAIDAAcAIAAaAAlMMVMyUzNTNFM1UzZTN1M4UzlTMTFTMTJT
+</formula></item>
+<item name='$Collation' summary='true'>
+<rawitemdata type='2'>
+GAABAABEAGYAAAALAEFTUENvbnRyYWN0
+</rawitemdata></item>
+<item name='$ViewFormat' summary='true' sign='true'>
+<rawitemdata type='5'>
+AQACAAIACgAAAFZDAQALAAEAAAAAAHIAAQAACgAAAAAAAAAAAAICAAAAVkMAAAQAAAAWAAAAUAAB
+AAAKAAAAAAAAAAAAAgIAAABBU1BDb250cmFjdCNGb3JtFgACABQABABGb3JtBQAEAEZvcm0DACYA
+AQAAAAEBAAkBAAAKAQEOCgAAAQCtKwEAAQABAAAAAAAAAAAAV0MBAQAJAAAAAAAAAAAAAAAAAAAA
+AAEAAAAAAAAA//8AAAAAAAAAAAAAAAAAAFdDAQEACQAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAP//
+AAAAAAAAAAAAAAAAAABCAAAAAAABAP///wAFAP///wABAAAAAAAAAAAAAAAAAAEA////AAEA////
+AAAAAQAAAAAAAQAAAAAAAQAAAAAAAAAIAAAAAAABAA==
+</rawitemdata></item>
+<item name='$Comment' sign='true'><text/></item>
+<item name='$Flags'><text>Y</text></item>
+<item name='$DesignerVersion' sign='true'><text>8.5.3</text></item></note>
+

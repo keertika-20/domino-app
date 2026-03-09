@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+<note class='view' xmlns='http://www.lotus.com/dxl' version='11.0' maintenanceversion='1.6'
+ replicaid='8625866C004C8F85'>
+<noteinfo noteid='1742' unid='AA06D614CDE7FE9F86257D51006828ED' sequence='15'>
+<created><datetime dst='true'>20140912T135742,21-05</datetime></created>
+<modified><datetime dst='true'>20251029T025520,81-05</datetime></modified>
+<revised><datetime dst='true'>20251029T025520,80-05</datetime></revised>
+<lastaccessed><datetime dst='true'>20251029T025520,81-05</datetime></lastaccessed>
+<addedtofile><datetime>20210129T075713,63-06</datetime></addedtofile></noteinfo>
+<updatedby><name>CN=James M. Parman/O=Embarq</name><name>CN=Keertika Kulkarni/O=Embarq</name></updatedby>
+<wassignedby><name>CN=Keertika Kulkarni/O=Embarq</name></wassignedby>
+<item name='$FormulaClass' sign='true'><text>1</text></item>
+<item name='$TITLE' sign='true'><text>ViewForAgents2</text></item>
+<item name='$Index' sign='true'><text/></item>
+<item name='$Formula' summary='true' sign='true'><formula compiled='true'>
+rAACABYAAwAkNDMAAAAAAAAAAADwPwMABQAeABoAAwAEAAMACQBVTklEJDQzJENvbmZsaWN0BAAE
+AAAAWgAFAAQAZm9ybQEABwBDb250U3VtAAoCBQARAFNhbGVzTWFuYWdlckVtYWlsAGIBAQAdAFNU
+RVZFLkJVQ0tMRVNAQ0VOVFVSWUxJTksuQ09NAAoCHAIDAAcAGAARAAlMMVMyUzNTNFM1UzlTMTBT
+AA==
+</formula></item>
+<item name='$Collation' summary='true'>
+<rawitemdata type='2'>
+EQABAABEgGYAAAAEAFVOSUQ=
+</rawitemdata></item>
+<item name='$Totals' sign='true'><textlist><text>0</text><text>1</text></textlist></item>
+<item name='$ViewFormat' summary='true' sign='true'>
+<rawitemdata type='5'>
+AQACACwAiwIAAFZDAQAEAAAAAAAAAOwAAQAACgAgAAAAAAAAAAICAAAAVkMAAAMAAAAYAAAAUAAB
+AAAKBAAAAAAAAAAAAgIAAABVTklEJDQzGAACABYAAwAkNDMAAAAAAAAAAADwPwMAJgABAAAAAQEA
+CQEAAAoBAQ4KAAAvAK0rAQABAAEBAAAAAAAAAABXQwEBAAkAAAAAAAAAAAAAAAAAAAAAAAAEAAAA
+AAD//wAAAAAAAAAAAAAAAAAAV0MBAQAJAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAA//8AAAAAAAAA
+AAAAAAAAAEIAEAAAAAEA////AAEA9/f3AAEAAAAAAAAAAAAAAAAAAQD///8AAQD///8AAAABAAAA
+AAABAAAAAAABAAAAAAAAAAgAAAAAAAEA
+</rawitemdata></item>
+<item name='$Comment' sign='true'><text/></item>
+<item name='$Flags'><text>Y</text></item>
+<item name='$DesignerVersion' sign='true'><text>8.5.3</text></item></note>
+
